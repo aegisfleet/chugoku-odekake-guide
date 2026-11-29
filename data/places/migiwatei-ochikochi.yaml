@@ -1,0 +1,48 @@
+slug: migiwatei-ochikochi
+name: 汀邸 遠音近音
+kind: stay
+tags: [旅館, 温泉, オーシャンビュー, 露天風呂付き客室, 鯛料理]
+area: { prefecture: 広島県, label: 福山市・鞆町 }
+summary: 鞆の浦の海際に建つ、全17室の大人の隠れ宿。すべての客室がオーシャンビューで、ウッドデッキには温泉露天風呂が付く。目の前に広がる瀬戸内海と仙酔島を眺めながら、波音に包まれて過ごす贅沢な時間。江戸時代の宿屋を前身とし、木造本瓦葺きの玄関を再生した建物も見どころ。鞆の浦名物の鯛を使った会席料理と、ラジウムを含む鞆の浦温泉が魅力。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DJTvHygSt38/"
+  author: "@hiroshima.tro"
+maps_url: "https://www.google.com/maps/search/?api=1&query=汀邸遠音近音+福山市鞆町629"
+featured: false
+status: active
+added_at: 2026-11-29
+
+official:
+  instagram: "@migiwatei_ochikochi"
+  instagram_url: "https://www.instagram.com/migiwatei_ochikochi/"
+  website: "http://www.ochikochi.co.jp/"
+  website_label: 公式サイト
+
+highlights:
+  - 全17室オーシャンビュー（ウッドデッキに温泉露天風呂付き）
+  - 鞆の浦温泉（ラジウムを含む温泉）
+  - 貸切露天風呂「南風」「東風」「真風」
+  - 鯛をはじめ瀬戸内の旬の魚介の会席料理（ダイニング「颯」）
+  - 海に面したデッキテラス「海の桟敷」
+  - 目の前で見られる鞆の浦弁天島花火大会（毎年5月末）
+
+related_posts:
+  captured_at: 2026-11-29
+  found_count: 28
+  items:
+    - { post_url: "https://www.instagram.com/reel/DJTvHygSt38/", author: "@hiroshima.tro", posted_at: 2025-05-06, likes: 5300, note: "宿泊紹介リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DKVquXOJzsC/", author: "@migiwatei_ochikochi", posted_at: 2025-05-31, likes: 165, note: "弁天島花火大会の様子" }
+    - { post_url: "https://www.instagram.com/p/DfHbM5vE8Xe/", author: "@migiwatei_ochikochi", posted_at: 2026-10-30, likes: 144, note: "創業16周年を迎える告知" }
+    - { post_url: "https://www.instagram.com/p/DXbgOxXEzeW/", author: "@migiwatei_ochikochi", posted_at: 2026-04-22, likes: 108, note: "静けさに身をゆだねる時間を伝える投稿" }
+    - { post_url: "https://www.instagram.com/reel/DACjchaSq1-/", author: "@migiwatei_ochikochi", posted_at: 2024-09-17, likes: 106, note: "中秋の名月とテラスの夜景" }
+    - { post_url: "https://www.instagram.com/p/DY83SpWE8YZ/", author: "@migiwatei_ochikochi", posted_at: 2026-05-29, likes: 103, note: "弁天島花火大会当日の様子" }
+    - { post_url: "https://www.instagram.com/reel/DY-8VxRzM9H/", author: "@migiwatei_ochikochi", posted_at: 2026-05-30, likes: 103, note: "花火大会翌日の振り返り" }
+    - { post_url: "https://www.instagram.com/reel/C7binEdSKzA/", author: "@migiwatei_ochikochi", posted_at: 2024-05-26, likes: 102, note: "2024年弁天島花火大会" }
+    - { post_url: "https://www.instagram.com/reel/C3tHCHvpaxe/", author: "@migiwatei_ochikochi", posted_at: 2024-02-23, likes: 102, note: "朝焼けの瀬戸内の風景" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-11-29
+  note: "Googleマップのピン（place_id 957312348998156、名称「Migiwatei Ochi Kochi」、福山市鞆町629）をplaces CLIで2026-11-29に確認。is_permanently_closed／is_temporarily_closedはfalse。公式アカウントの2026-11-27投稿と2026-11-01の創業16周年投稿で営業継続を確認。銀座の日本料理店「銀座遠音近音」とは別施設。出典投稿のいいね数5,300は検索結果の表示値（instagram-cliでは取得できず）。"

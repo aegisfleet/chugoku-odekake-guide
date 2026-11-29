@@ -1,0 +1,46 @@
+slug: shin-yamaguchi-illumination-2026
+name: 新山口イルミネーション2026
+kind: event
+tags: [イルミネーション, クリスマス]
+area: { prefecture: 山口県, label: 山口市・新山口駅周辺 }
+summary: 山口市の玄関口・新山口駅の南北両広場を光で彩る冬のイルミネーション。今年で10周年を迎える節目の年で、駅前広場にはチャペルや巨大モニュメントなどの光のオブジェが並び、風の並木通りまで光が続く。点灯は17時から22時までで観覧無料。12月12日には北口駅前広場で「小郡つながるクリスマスフェスタ」も開かれる。新幹線の乗り換えついでにも立ち寄りやすい冬の名所。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DfrgRTiuYpZ/"
+  author: "@kichinan_jc"
+maps_url: "https://www.google.com/maps/search/?api=1&query=新山口駅"
+featured: false
+status: active
+added_at: 2026-11-29
+period: { start: 2026-11-27, end: 2027-01-11 }
+
+official:
+  instagram: "@kichinan_jc"
+  instagram_url: "https://www.instagram.com/kichinan_jc/"
+  website: "https://xmas-city.jp"
+  website_label: 公式サイト
+
+highlights:
+  - 10周年を迎えた節目の開催
+  - 北口・南口駅前広場と風の並木通りを彩るイルミネーション
+  - チャペルや巨大モニュメントなどの光のオブジェ
+  - 点灯時間17:00〜22:00・観覧無料
+  - 12月12日「小郡つながるクリスマスフェスタ」（北口駅前広場10:00〜16:00）
+  - 駅前の紅葉コラボイルミネーション（モミジと光の共演）
+
+related_posts:
+  captured_at: 2026-11-29
+  found_count: 6
+  items:
+    - { post_url: "https://www.instagram.com/p/DfrgRTiuYpZ/", author: "@kichinan_jc", posted_at: 2026-11-13, likes: 51, note: "主催者による公式ポスターの告知（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DgHXp-jMAqI/", author: "@yamaguchi_city_official", posted_at: 2026-11-24, likes: 34, note: "山口市公式による同じポスターの告知" }
+    - { post_url: "https://www.instagram.com/reel/DgSMeZnzNlZ/", author: "@yocchanel118", posted_at: 2026-11-28, likes: 29, note: "駅前の紅葉コラボイルミネーションを歩くリール" }
+    - { post_url: "https://www.instagram.com/p/DgR51gsGCrj/", author: "@hatabow6000", posted_at: 2026-11-28, likes: 24, note: "点灯後の駅前広場を撮った夜景写真2枚" }
+    - { post_url: "https://www.instagram.com/p/DgPV4u6TcYI/", author: "@yamaguchi_grand_hotel", posted_at: 2026-11-27, likes: 14, note: "駅前ホテルによる公式ポスターの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DgPrfJAPu9K/", author: "@kiyoshi_kunimoto", posted_at: 2026-11-27, likes: 1, note: "点灯式のカウントダウンと合唱を撮ったリール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-11-29
+  note: "Googleマップのピン（place_id 1945994802582595、新山口駅、山口市小郡令和1丁目2-1）をplaces CLIで2026-11-29に確認。is_permanently_closed／is_temporarily_closedはfalse。期間2026-11-27〜2027-01-11は山口カレンダー／トライアングル／hread（実行委員会提供）／山口市公式ポスターPDFで一致確認。関連投稿3件目は駅前の紅葉コラボイルミネーション。"

@@ -1,0 +1,50 @@
+slug: soup-onigiri-crank
+name: スープとおにぎり クランク
+kind: shop
+tags: [カフェ, 古民家カフェ, スープとおにぎり, ペット同伴可]
+area: { prefecture: 広島県, label: 福山市・鞆町 }
+summary: 鞆の浦の神社参道沿いにある、古民家を改装したスープとおにぎりの専門カフェ。日替わりの手作りスープ2種と塩おにぎり・寝かせ玄米おにぎりのセットが看板で、塩麹からあげやほろ苦いクラシックプリン、季節のパフェも人気。大きな窓から庭園を望む明るい店内には駄菓子屋も併設され、テラス席はペット同伴可。子連れにもやさしい、まちの居場所のような一軒。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DF9_hm_hrPV/"
+  author: "@yuusan_fukuyama"
+maps_url: "https://www.google.com/maps/search/?api=1&query=スープとおにぎり+クランク+福山市鞆町鞆250"
+featured: false
+status: active
+added_at: 2026-11-29
+
+official:
+  instagram: "@crank_tomonoura"
+  instagram_url: "https://www.instagram.com/crank_tomonoura/"
+  website: "https://yoyaku.tabelog.com/yoyaku/net_booking_form/index?rcd=34031156"
+  website_label: 食べログ予約サイト
+
+highlights:
+  - SSスープセット（スープ2種＋おにぎり2個）
+  - 日替わりスープ4種
+  - 塩麹からあげ
+  - ほろ苦クラシックプリン
+  - 贅沢ショコラパフェ
+  - 季節のパフェとスイーツ
+  - 駄菓子屋クランク（併設）
+  - ペット同伴可のテラス席と庭園の見える店内
+
+related_posts:
+  captured_at: 2026-11-29
+  found_count: 49
+  items:
+    - { post_url: "https://www.instagram.com/reel/DHOBbV8y05c/", author: "@hppcmgn", posted_at: 2025-03-15, likes: 730, note: "贅沢ショコラパフェとスープセットを味わうリール" }
+    - { post_url: "https://www.instagram.com/reel/DTh4WohkaCq/", author: "@fukuyama.ja", posted_at: 2026-01-15, likes: 650, note: "明るい店内とスープ2種・おにぎり2個のセット、プリンをめぐるリール" }
+    - { post_url: "https://www.instagram.com/p/DHh2RYwzd7i/", author: "@kyoko_mitsu", posted_at: 2025-03-23, likes: 370, note: "セットメニューと店内を12枚で紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DDJyPGVvZ4U/", author: "@3_riri_17", posted_at: 2024-12-04, likes: 330, note: "愛犬と訪れた記録、駄菓子屋コーナーも紹介" }
+    - { post_url: "https://www.instagram.com/reel/DdD5XnYp11w/", author: "@fukuyama_osya_gourmet", posted_at: 2026-09-09, likes: 230, note: "隠れ家カフェの店内とスープセットを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DeWwiW2GAtG/", author: "@hppcmgn", posted_at: 2026-10-11, likes: 230, note: "スープ2種とおにぎり、唐揚げのセットを撮ったカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DDT_cvQTYPN/", author: "@belle__labrador__0314", posted_at: 2024-12-08, likes: 220, note: "看板犬ベルと店主家族の紹介、ペット同伴の店内とテラス" }
+    - { post_url: "https://www.instagram.com/p/DInMNxOyWhX/", author: "@snow_chiyo1107", posted_at: 2025-04-19, likes: 200, note: "犬3頭と訪れた記録、店内犬OKの様子" }
+    - { post_url: "https://www.instagram.com/reel/DF9_hm_hrPV/", author: "@yuusan_fukuyama", posted_at: 2025-02-12, likes: 162, note: "出典投稿。SSスープセットとクラシックプリンの紹介リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-11-29
+  note: "Googleマップのピン（place_id 1256472256391060、名称「Crank Soup & Rice Ball Cafe」、福山市鞆町鞆250、34.385991, 133.381594）をplaces CLIで2026-11-29に確認。is_permanently_closed／is_temporarily_closedはfalse。公式アカウントは2026-11-24にリール、2026-11-28にストーリーを投稿し営業継続を確認。出典投稿キャプションの住所「鞆町後地1336」は公式プロフィール・Tabelog・場所情報の「鞆町鞆250」と異なるが、店名・外観・メニュー・鞆の浦のエリアは一致し同一店と判断（出典投稿者の住所記載ミスとみられる）。公式の営業時間は10:00-16:30（L.O.16:00）、定休日は月・火・金。関連投稿のいいね数は検索結果の表示値（出典投稿の162は投稿URLの直接照会値）。"
