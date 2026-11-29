@@ -1,0 +1,42 @@
+slug: hiroshima-motomachi-aquarium
+name: 広島もとまち水族館
+kind: spot
+tags: [水族館, ミュージアム, 家族向け]
+area: { prefecture: 広島県, label: 広島市中区・基町 }
+summary: 広島市中区基町の基町クレド・パセーラ7階に、2025年10月31日にオープンした都市型水族館。「水といのちのミュージアム」をテーマに、洞窟や森など8つの展示シーンで約200種類・3,000点の生きものを紹介する。舞台美術の技法を取り入れた空間演出が特徴で、香りや環境音、動きのある照明で没入感を高めている。同じフロアには入館料不要のギャラリーやテイクアウトカフェ、ミュージアムショップも併設。アストラムライン県庁前駅から直結。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DfXK1TwzIou/"
+  author: "@hiroshima_kuisi"
+maps_url: "https://www.google.com/maps/search/?api=1&query=広島もとまち水族館+基町クレド・パセーラ"
+featured: false
+status: active
+added_at: 2026-11-29
+
+official:
+  instagram: "@aquarium_hiroshima"
+  instagram_url: "https://www.instagram.com/aquarium_hiroshima/"
+  website: "https://aquarium-hiroshima.com/"
+  website_label: "公式サイト"
+
+highlights: [8つの展示シーン, 約200種類の生きもの, アクアアライブギャラリー, テイクアウトカフェ, ミュージアムショップ]
+
+related_posts:
+  captured_at: 2026-11-29
+  found_count: 50
+  items:
+    - { post_url: "https://www.instagram.com/reel/DfXK1TwzIou/", author: "@hiroshima_kuisi", posted_at: 2026-11-05, likes: 1762, note: "館内の様子を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DdN4CbvFH1Y/", author: "@juns0129", posted_at: 2026-09-13, likes: 460, note: "訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DQY75uJj68s/", author: "@pii_hiroshima.gourmet", posted_at: 2025-10-29, likes: 440, note: "訪問投稿" }
+    - { post_url: "https://www.instagram.com/reel/DQOxySBk8o5/", author: "@odekake.hiroshima", posted_at: 2025-10-25, likes: 420, note: "オープン前に紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/Da7igNJk2dt/", author: "@miniko_hiroshima", posted_at: 2026-07-18, likes: 340, note: "訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DQdxD-CEpdh/", author: "@ichigo31airu", posted_at: 2025-10-31, likes: 280, note: "オープン日の訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DfdM6n3E71Q/", author: "@upas_cir.san", posted_at: 2026-11-07, likes: 190, note: "訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DQSlc2NEj5j/", author: "@tomomo_n_dayo", posted_at: 2025-10-26, likes: 190, note: "訪問投稿" }
+    - { post_url: "https://www.instagram.com/reel/DQRR7cuEpdB/", author: "@hiroshima.asobi", posted_at: 2025-10-26, likes: 150, note: "訪問リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-11-29
+  note: "Googleマップにピンあり（Hiroshima Motomachi Aquarium、基町クレド・パセーラ7F、評価4.1・レビュー291件、営業中）。公式サイトで2025-10-31オープンと本日の営業時間（10:00〜19:00）を確認。出典リールの投稿地とも整合。ユーザー依頼（2026-11-29、Instagramリール指定）で追加"
