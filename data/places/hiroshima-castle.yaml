@@ -9,7 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DeJaZGmAD-o/"
   author: "@visitjapanjp"
 maps_url: "https://www.google.com/maps/search/?api=1&query=広島城"
-featured: true
+featured: false
 status: active
 added_at: 2026-11-11
 
@@ -26,7 +26,7 @@ official:
 highlights: [ライトアップされた天守とお堀の水鏡, お堀越しに見る五層の天守, 桜の季節の天守, 二の丸・三の丸の歴史スポット]
 
 related_posts:
-  captured_at: 2026-11-16
+  captured_at: 2026-11-30
   found_count: 58
   items:
     - { post_url: "https://www.instagram.com/reel/DeJaZGmAD-o/", author: "@visitjapanjp", posted_at: 2026-10-06, likes: 1401, note: "出典投稿。夕景の中、お堀に映る五層の天守と石垣、城内を巡る映像" }
@@ -34,13 +34,13 @@ related_posts:
     - { post_url: "https://www.instagram.com/p/DSKFjsQkoba/", author: "@hiroshima_city_official", posted_at: 2025-12-12, likes: 790, note: "広島市公式。夜の天守ライトアップとお堀の反射、紅葉まじりの木々" }
     - { post_url: "https://www.instagram.com/p/DWGbocwEu9Q/", author: "@hiroshima_city_official", posted_at: 2026-03-20, likes: 760, note: "広島市公式。長時間露光で撮った夜の天守と水面に映る姿" }
     - { post_url: "https://www.instagram.com/p/DJljeSNx4zR/", author: "@kengo_miyamoto", posted_at: 2025-05-13, likes: 620, note: "上空から見たお堀と緑に包まれた城域、市街地までのパノラマ" }
+    - { post_url: "https://www.instagram.com/p/DfqjJlmGUIf/", author: "@hiroshima_castle", posted_at: 2026-11-13, likes: 450, note: "公式。広島城三の丸歴史館（2027年6月1日開館）の発表カルーセル" }
     - { post_url: "https://www.instagram.com/p/DR1YQJNE2Ch/", author: "@hiroshima_castle", posted_at: 2025-12-03, likes: 370, note: "公式。天守台石垣の発掘調査・現地説明会を知らせる投稿" }
     - { post_url: "https://www.instagram.com/p/DfHNgo1j5-6/", author: "@hiroshima_city_official", posted_at: 2026-10-30, likes: 360, note: "広島市公式。昼間、お堀の向こうに立つ天守を緑の枝越しに望む景色" }
     - { post_url: "https://www.instagram.com/p/DWKEm33kweW/", author: "@castle.collection", posted_at: 2026-03-21, likes: 330, note: "見上げる天守の外観と三代目天守の開城記念プレート" }
-    - { post_url: "https://www.instagram.com/p/Da7hd7QRJAD/", author: "@kurochandesuwawa", posted_at: 2026-07-18, likes: 230, note: "虹色にライトアップされた夜の天守を背にした記念写真" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-16
-  note: "公式プロフィールの所在地（中区基町21）が登録情報と一致。天守の閉館（2026年3月22日・老朽化のため）は2026-11-13に広島市公式サイトで確認し、notices に掲示した。二の丸・外観は見学可能なため closed_check は not_closed のまま。2026-11-16に公式サイトで閉城の継続と二の丸の開館を確認。「広島城 宵めぐり 2026」（12/18〜1/11、天守への初のプロジェクションマッピング）は公式発表に基づき notices へ追加"
+  checked_at: 2026-11-30
+  note: "公式プロフィールの所在地（中区基町21）が登録情報と一致。天守の閉館（2026年3月22日・老朽化のため）は2026-11-13に広島市公式サイトで確認し、notices に掲示した。二の丸・外観は見学可能なため closed_check は not_closed のまま。2026-11-16に公式サイトで閉城の継続と二の丸の開館を確認。「広島城 宵めぐり 2026」（12/18〜1/11、天守への初のプロジェクションマッピング）は公式発表に基づき notices へ追加。2026-11-30に公式イベントサイトで宵めぐりの期間・内容に変更がないことを再確認。三の丸歴史館は2027年6月1日開館（公式発表）"
