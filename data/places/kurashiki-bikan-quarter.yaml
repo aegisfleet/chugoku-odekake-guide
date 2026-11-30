@@ -1,0 +1,45 @@
+slug: kurashiki-bikan-quarter
+name: 倉敷美観地区
+kind: spot
+tags: [歴史的町並み, 白壁の蔵屋敷, 倉敷川, 川舟流し, 観光名所]
+area: { prefecture: 岡山県, label: 倉敷市・中央 }
+summary: 江戸時代の面影を残す倉敷川沿いの歴史的町並み。白壁の蔵屋敷となまこ壁、柳並木が続く倉敷川では、船頭が棹を操る川舟流しが行き交う。日本初の西洋美術館・大原美術館や倉敷アイビースクエアも徒歩圏内にあり、昼の散策と夜のライトアップで表情が変わる岡山を代表する観光地。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DQwBlYbkxA_/"
+  author: "@r.sato1993"
+maps_url: "https://www.google.com/maps/search/?api=1&query=倉敷美観地区"
+featured: false
+status: active
+added_at: 2026-11-30
+
+official:
+  website: "https://www.kurashiki-tabi.jp/"
+  website_label: 倉敷観光WEB
+
+highlights:
+  - 白壁の蔵屋敷となまこ壁が続く倉敷川沿いの町並み
+  - 船頭が棹を操るくらしき川舟流し
+  - 日本初の西洋美術館・大原美術館が徒歩圏内
+  - 日没後の夜間景観照明で変わる夜の表情
+  - JR倉敷駅から徒歩約15分
+
+related_posts:
+  captured_at: 2026-11-30
+  found_count: 15
+  items:
+    - { post_url: "https://www.instagram.com/p/DIVF8vYzJPP/", author: "@reico.official", posted_at: 2025-04-11, likes: 20175, note: "修学旅行以来の再訪、運河・夕景・桜と白鳥を収めたカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DQwBlYbkxA_/", author: "@r.sato1993", posted_at: 2025-11-07, likes: 1151, note: "白壁の街並みと倉敷川の散策カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DZqUA02ICPG/", author: "@jtb_jp", posted_at: 2026-06-16, likes: 541, note: "公式による柳と川舟の風景写真" }
+    - { post_url: "https://www.instagram.com/p/DfZlxven_x4/", author: "@lapislazuli1015", posted_at: 2026-11-06, likes: 86, note: "倉敷川沿いのレトロモダンな風景と白壁の蔵屋敷" }
+    - { post_url: "https://www.instagram.com/p/DfVhofTEzuN/", author: "@lapislazuli1015", posted_at: 2026-11-04, likes: 78, note: "ハートランド倉敷2026秋のライトアップとプロジェクションマッピング" }
+    - { post_url: "https://www.instagram.com/reel/DXVuLUPk1Pu/", author: "@kikuhara_ryuzo", posted_at: 2026-04-19, likes: 64, note: "初夏の美観地区を巡る日帰りリール" }
+    - { post_url: "https://www.instagram.com/p/DgD5nJES2gF/", author: "@michiko9380", posted_at: 2026-11-22, likes: 47, note: "紅葉が見頃の美観地区" }
+    - { post_url: "https://www.instagram.com/reel/DgM3hc7E2Rr/", author: "@wandar.k", posted_at: 2026-11-26, likes: 41, note: "秋の紅葉と柳・白鳥を写したカルーセル" }
+    - { post_url: "https://www.instagram.com/p/Df8IzaXS1c6/", author: "@michiko9380", posted_at: 2026-11-19, likes: 35, note: "紅葉が色づき始めた運河沿いの写真" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-11-30
+  note: "Googleマップのピン（place_id 1340517450669310、Kurashiki Bikan Historical Quarter、営業中／常時開放、住所は倉敷市中央1-4、北緯34.59575・東経133.771773）をplaces CLIで2026-11-30に確認。出典投稿は地区単独が主役の散策カルーセルで、末尾のポケふた（ポケモンマンホール）も地区内のもの。地区内の大原美術館は分館が長期休館中のため、美術館自体の利用時は開館状況の確認が必要。川舟流しの料金は2026年10月1日から大人1,000円・小人500円に改定（旧500円表記あり）。いいね数は9件すべてinstagram-cli直接確認値（@visitjapan_it 400いいねは検索表示値のためfound_countにのみ含めた）。"

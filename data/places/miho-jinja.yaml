@@ -1,0 +1,48 @@
+slug: miho-jinja
+name: 美保神社
+kind: spot
+tags: [神社, えびす様の総本宮, 御朱印]
+area: { prefecture: 島根県, label: 松江市・美保関町 }
+summary: 島根半島の東端、美保関の港町に鎮座する、全国のえびす社の総本宮。事代主神（えびす様）と三穂津姫命を祀り、二殿を並べた美保造の本殿は国の重要文化財。出雲大社とあわせて参る「両参り」の風習でも知られ、御朱印や切り絵御朱印を求める参拝者も多い。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DOtLwxuEobu/"
+  author: "@miyu_goshuin"
+maps_url: "https://www.google.com/maps/search/?api=1&query=美保神社+島根県松江市美保関町美保関608"
+featured: false
+status: active
+added_at: 2026-11-30
+
+official:
+  website: "https://mihojinja.or.jp/"
+  website_label: 公式サイト
+
+notices:
+  - { date: "2026-11-30", text: "諸手船神事が2026年12月3日（木）に開催予定（神社公式のストーリー告知による）。" }
+
+highlights:
+  - えびす様の総本宮（全国約3,300社）
+  - 美保造（比翼大社造）の本殿（国指定重要文化財）
+  - 出雲大社との両参り
+  - 御朱印と切り絵御朱印
+  - 神迎神事・諸手船神事などの特殊神事
+
+related_posts:
+  captured_at: 2026-11-30
+  found_count: 50
+  items:
+    - { post_url: "https://www.instagram.com/p/DOtLwxuEobu/", author: "@miyu_goshuin", posted_at: 2025-09-17, likes: 1030, note: "御朱印帳と本殿・石鳥居を巡る参拝記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DYGGeu8pgpy/", author: "@mihonoseki.kankou", posted_at: 2026-05-08, likes: 789, note: "神迎神事（沖ノ御前島から神霊を迎える特殊神事）" }
+    - { post_url: "https://www.instagram.com/p/DfGWmxenXqf/", author: "@mihonoseki.kankou", posted_at: 2026-10-29, likes: 553, note: "七日えびす祭（11月7日）の告知" }
+    - { post_url: "https://www.instagram.com/reel/DUSUPA8kjue/", author: "@mihonoseki.kankou", posted_at: 2026-02-02, likes: 512, note: "節分祭（古式豆撒式）の様子" }
+    - { post_url: "https://www.instagram.com/p/Dd3OvyUHeKv/", author: "@mihonoseki.kankou", posted_at: 2026-09-29, likes: 487, note: "七日えびす祭（10月7日）の告知" }
+    - { post_url: "https://www.instagram.com/p/DgJYwMmowCH/", author: "@mihonoseki.kankou", posted_at: 2026-11-24, likes: 348, note: "令和9年 美保神社祭事暦の紹介" }
+    - { post_url: "https://www.instagram.com/p/DJKK7DRyd3s/", author: "@22mory22", posted_at: 2025-05-02, likes: 211, note: "本殿と切り絵御朱印、石鳥居の参拝記録" }
+    - { post_url: "https://www.instagram.com/reel/DXPOK9kATtT/", author: "@hinokawa2726", posted_at: 2026-04-17, likes: 90, note: "石鳥居から本殿・末社を巡る参拝リール（末尾に近くの海岸の眺望あり）" }
+    - { post_url: "https://www.instagram.com/p/DeyELWyE4ey/", author: "@koguma_41", posted_at: 2026-10-21, likes: 68, note: "御朱印と拝殿の参拝記録（キャプションに住所「美保関608」を明記）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-11-30
+  note: "数値のplace_idは未取得（Instagram位置検索の「美保神社」location_id 1417428531830974 はplaces detailsで情報なし）。住所「松江市美保関町美保関608」は公式サイト・Wikipedia・まっぷるウェブ・ホトカミの4者で一致し、座標（北緯35.5623111・東経133.3060472）もWikipediaで確認。出典・関連投稿のキャプションと位置タグはいずれも島根県松江市美保関町を示し、同名の他地域の美保神社との取り違えはない。営業中は2026-11-24の参拝投稿・祭事暦投稿、2026-11-30の諸手船神事ストーリー告知、Tripadvisorの2026年7月の口コミ（評価4.4）で確認。旧大社駅の前例にならい、住所・座標の一致をもってmap_matchとした。出典投稿の1枚目の御朱印帳には同日参拝の別神社の御朱印も写っているが、写真・キャプションの主役は美保神社のみ。いいね数は全件instagram-cli直接確認値。"

@@ -1,0 +1,47 @@
+slug: totto-purin-cafe-port-akasaki
+name: Totto PURIN CAFE ポート赤碕店
+kind: shop
+tags: [カフェ, プリン専門店, 道の駅, スイーツ]
+area: { prefecture: 鳥取県, label: 琴浦町・道の駅ポート赤碕 }
+summary: 2026年10月2日に道の駅ポート赤碕内にオープンした、ご当地プリン全国1位のプリン専門店「Totto PURIN」の2号店。名物の砂プリンや岸田牧場とコラボした店舗限定のなめらかミルクプリン、飲むプリンやプリンシェイク、焼きたての塩バタークロワッサンなどを楽しめる。アンティーク家具と観葉植物に囲まれた50席以上の広い店内で、ドライブの途中にゆっくり過ごせる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DgXHYi7PGX1/"
+  author: "@otona.tottori.japan"
+maps_url: "https://www.google.com/maps/search/?api=1&query=道の駅ポート赤碕+琴浦町別所255"
+featured: false
+status: active
+added_at: 2026-11-30
+
+official:
+  instagram: "@tottopurin_cafe"
+  instagram_url: "https://www.instagram.com/tottopurin_cafe/"
+  website: "https://tottopurin.com/"
+  website_label: 公式サイト
+
+highlights:
+  - 砂プリン
+  - 岸田牧場コラボのなめらかミルクプリン
+  - 飲むプリンとプリンシェイク
+  - 塩バタークロワッサン
+  - 50席以上の広い店内
+
+related_posts:
+  captured_at: 2026-11-30
+  found_count: 11
+  items:
+    - { post_url: "https://www.instagram.com/reel/DgXHYi7PGX1/", author: "@otona.tottori.japan", posted_at: 2026-11-30, likes: 198, note: "道の駅ポート赤碕内の店内・メニューを紹介する単独主役のソロ訪問リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DerC0XLx4-c/", author: "@tottopurin_cafe", posted_at: 2026-10-19, likes: 3028, note: "プリンソフトを紹介する公式リール" }
+    - { post_url: "https://www.instagram.com/reel/De_m1qcR19d/", author: "@tottopurin_cafe", posted_at: 2026-10-27, likes: 287, note: "新定番を紹介する公式リール" }
+    - { post_url: "https://www.instagram.com/p/Ddi2trmCVXB/", author: "@tottopurin_cafe", posted_at: 2026-09-21, likes: 127, note: "2号店オープンを告知する公式カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/Debb9VZRHm5/", author: "@tottopurin_cafe", posted_at: 2026-10-13, likes: 120, note: "店舗を紹介する公式リール" }
+    - { post_url: "https://www.instagram.com/reel/Dd_Hje0Rcxp/", author: "@tottopurin_cafe", posted_at: 2026-10-02, likes: 109, note: "グランドオープンを伝える公式リール" }
+    - { post_url: "https://www.instagram.com/p/DfXBPp5H1j1/", author: "@tottorinoto", posted_at: 2026-11-05, likes: 101, note: "住所・営業時間・定休日を明記した訪問紹介カルーセル（単独主役）" }
+    - { post_url: "https://www.instagram.com/reel/DeEaT1eRkrJ/", author: "@tottopurin_cafe", posted_at: 2026-10-04, likes: 78, note: "グランドオープン3日間を伝える公式リール" }
+    - { post_url: "https://www.instagram.com/reel/Dd8icRaJ184/", author: "@tottopurin_cafe", posted_at: 2026-10-01, likes: 76, note: "オープン前日を伝える公式リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-11-30
+  note: "カフェ単体のGoogleマップのピンは未確認。道の駅ポート赤碕のピン（place_id 784922009600817、営業中、住所は琴浦町別所255）とカフェの住所（琴浦町別所255 道の駅ポート赤碕内）が一致するため、cafe space 空白の前例にならい同住所のピンで掲載。鳥取砂丘近くの本店「Totto PURIN」とは別店舗（2号店）であることを出典投稿・プレスリリースで確認。営業継続は公式ストーリー（2026-11-30「11/30 OPEN 9:30-17:00」）とTSKのグルメ記事「soupful」（2026-11-27）の訪問取材で確認。定休日は水曜日（11月以降は定休日なしとの記載もあり）。いいね数は全件instagram-cli直接確認値（出典は検索表示160に対しCLI値198を採用）。"
