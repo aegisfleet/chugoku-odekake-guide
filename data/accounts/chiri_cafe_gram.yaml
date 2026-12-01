@@ -10,12 +10,16 @@ genres:
   - グルメ
   - 観光
 note: "岡山のカフェや観光スポットを中心に、行きたい店やおでかけ先を紹介する岡山のカフェアカウント。古民家カフェのまとめ紹介も多い。"
-followers: 57286
-posts: 405
-captured_at: "2026-11-19"
+followers: 57372
+posts: 407
+captured_at: "2026-12-01"
 popular_posts:
-  captured_at: "2026-11-19"
+  captured_at: "2026-12-01"
   items:
+    - post_url: https://www.instagram.com/reel/DYooNrHTyyx/
+      likes: 4867
+      posted_at: "2026-05-22"
+      note: "岡山市のパティスリーで季節フルーツのタルトを紹介するリール"
     - post_url: https://www.instagram.com/reel/DJtjkUKSNFP/
       likes: 3962
       posted_at: "2025-05-16"
@@ -24,7 +28,3 @@ popular_posts:
       likes: 3902
       posted_at: "2026-05-02"
       note: "倉敷で一度は行きたいカフェ25選を紹介するリール"
-    - post_url: https://www.instagram.com/p/DXJqdumEysn/
-      likes: 3164
-      posted_at: "2026-04-15"
-      note: "岡山の古民家カフェ18選を紹介するカルーセル"

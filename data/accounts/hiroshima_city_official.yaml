@@ -8,12 +8,20 @@ areas:
 genres:
   - 観光スポット
 note: "広島市の公式アカウント。市内の写真や観光・イベントなどの情報を発信する。"
-followers: 33299
+followers: 33295
 posts: 674
-captured_at: "2026-11-27"
+captured_at: "2026-12-01"
 popular_posts:
-  captured_at: "2026-11-27"
+  captured_at: "2026-12-01"
   items:
+    - post_url: https://www.instagram.com/p/DaCxULAAfuI/
+      likes: 1547
+      posted_at: "2026-06-26"
+      note: "雨の日の広島駅を写した#ひろしまにあの写真投稿"
+    - post_url: https://www.instagram.com/p/Da41_PXCT6Q/
+      likes: 1526
+      posted_at: "2026-07-17"
+      note: "川霧に包まれた原爆ドームを写した#ひろしまにあの写真投稿"
     - post_url: https://www.instagram.com/p/DGSYtkJMPwS/
       likes: 1413
       posted_at: "2025-02-20"
