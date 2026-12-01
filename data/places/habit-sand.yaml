@@ -1,0 +1,49 @@
+slug: habit-sand
+name: habit SAND — COFFEE & GOODS
+kind: shop
+tags: [カフェ, サンドイッチ]
+area: { prefecture: 鳥取県, label: 米子市・東福原 }
+summary: 2026年9月26日に米子市東福原へ開いたサンドイッチカフェ。手作りサンドイッチと自家製フルーツ酵素シロップのクラフトソーダ、ハンドドリップコーヒーが看板で、韓国セレクト雑貨も並ぶ。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DfZPdfFvhdF/"
+  author: "@otona.tottori.japan"
+maps_url: "https://www.google.com/maps/search/?api=1&query=habit+SAND+米子市東福原3-8-20"
+featured: false
+status: active
+added_at: 2026-12-01
+
+official:
+  instagram: "@habit_sand"
+  instagram_url: "https://www.instagram.com/habit_sand/"
+
+highlights:
+  - 手作りサンドイッチ（たっぷりたまごサンド、エビ明太アボカドサンド、サーモンアボカドサンド、プルコギビーフサンド、テリヤキ＆たまごサンド）
+  - 朝焼き上げのクロワッサンサンド
+  - 自家製フルーツ酵素シロップのクラフトソーダ
+  - FRITZ COFFEE COMPANY の豆を使ったハンドドリップコーヒー・カフェラテ
+  - 日替わり焼き菓子
+  - 韓国セレクト雑貨
+
+notices:
+  - { date: "2026-12-01", text: "不定休。営業日は公式Instagramのハイライトで確認を。" }
+
+related_posts:
+  captured_at: 2026-12-01
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/reel/DdtGI-pTrvT/", author: "@saninmachi", posted_at: 2026-09-25, likes: 730, note: "オープン前紹介リール。住所・営業時間・駐車場を明記" }
+    - { post_url: "https://www.instagram.com/reel/Dd56DvezXDE/", author: "@tottori.gc_k3588", posted_at: 2026-09-30, likes: 630, note: "エビアボカドのクロワッサンサンド中心のオープン紹介動画" }
+    - { post_url: "https://www.instagram.com/reel/DfZPdfFvhdF/", author: "@otona.tottori.japan", posted_at: 2026-11-06, likes: 610, note: "ソロ訪問リール。サンド4種とアイスカフェラテの実食レビュー（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DeD8lyLTAhR/", author: "@tottorimagazine", posted_at: 2026-10-04, likes: 400, note: "新店紹介動画。サンドイッチ・ラテアート・韓国雑貨を紹介" }
+    - { post_url: "https://www.instagram.com/reel/Dft7ekUPZ9C/", author: "@otona.tottori.japan", posted_at: 2026-11-14, likes: 240, note: "2回目の訪問vlog。季節のスイーツを紹介" }
+    - { post_url: "https://www.instagram.com/p/Dd8e4qPE-rt/", author: "@tottori.gc_k3588", posted_at: 2026-10-01, likes: 170, note: "グランドオープン告知カルーセル。メニュー表つき" }
+    - { post_url: "https://www.instagram.com/p/Dfer72TGdDX/", author: "@mikochiyan65", posted_at: 2026-11-08, likes: 89, note: "パンプキンチーズケーキの季節メニュー訪問記" }
+    - { post_url: "https://www.instagram.com/p/De_sLeokiRE/", author: "@soup_tsk8", posted_at: 2026-10-27, likes: 60, note: "メニュー中心のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DgWE3siCZNb/", author: "@tottorizumu", posted_at: 2026-11-30, likes: 58, note: "最新の第三者紹介カルーセル。住所・営業時間・駐車場を明記" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-01
+  note: "Googleマップのピンは、とっとりずむ記事の短縮リンク（maps.app.goo.gl/tYan9N35y9cf449G9）を解決して場所ページ（名称 habit sand、座標 35.4420408, 133.345541）で確認。Dandaraの前例にならう。ただし places CLI の数値 place_id は未取得（IGロケーション未登録、Google CID の places 照会は404）。営業中ステータスの CLI 確認もできていない。営業継続は2026-11-30の第三者投稿（@tottorizumu）と2026-11-17の公式投稿で確認。住所（米子市東福原3-8-20）は出典キャプション・公式bio・とっとりずむ記事・tory記事の4者で一致。いいね数はすべて検索表示値。@saninmachi の投稿は #PR 付きのオープン前紹介のため出典には採用せず関連筆頭とした。"

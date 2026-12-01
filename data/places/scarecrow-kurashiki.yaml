@@ -1,0 +1,45 @@
+slug: scarecrow-kurashiki
+name: Coffee & more Scarecrow
+kind: shop
+tags: [カフェ, 焼き菓子]
+area: { prefecture: 岡山県, label: 倉敷市・南町 }
+summary: 倉敷市南町の小さな珈琲とおやつの店。マフィンやケーキなどの焼き菓子とラテアートのカフェラテが看板で、壁画の外観が目印。2026年11月に10周年を迎えた。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DdFOGP1E6HC/"
+  author: "@okayamafood77"
+maps_url: "https://www.google.com/maps/search/?api=1&query=Scarecrow+倉敷市南町1-37"
+featured: false
+status: active
+added_at: 2026-12-01
+
+official:
+  instagram: "@coffee_scarecrow"
+  instagram_url: "https://www.instagram.com/coffee_scarecrow/"
+
+highlights:
+  - マフィンとケーキなどの焼き菓子
+  - 瓶入りコーヒー牛乳
+  - ラテアートのカフェラテ
+  - 壁画の外観
+  - 2026年11月に10周年
+
+related_posts:
+  captured_at: 2026-12-01
+  found_count: 10
+  items:
+    - { post_url: "https://www.instagram.com/p/DdFOGP1E6HC/", author: "@okayamafood77", posted_at: 2026-09-09, likes: 240, note: "マフィンと店内・ラテを紹介する9枚カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DHf8o-sSn23/", author: "@shirakabeno_official", posted_at: 2025-03-22, likes: 240, note: "ケーキと抹茶スイーツ、壁画の外観と地図付きカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DTNYtjviTNV/", author: "@_riiiiiiiiiiy_", posted_at: 2026-01-07, likes: 210, note: "ベイクドチーズケーキと正月飾り、外観の壁画" }
+    - { post_url: "https://www.instagram.com/reel/DgHNV8HhbeR/", author: "@coffee_scarecrow", posted_at: 2026-11-23, likes: 156, note: "公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DPlgaEzkgmn/", author: "@shirakabeno_official", posted_at: 2025-10-09, likes: 130, note: "チーズケーキとアップルタルト、店内と手書きメニュー" }
+    - { post_url: "https://www.instagram.com/p/DgUarx-kovU/", author: "@_okayama_gourmet", posted_at: 2026-11-29, likes: 55, note: "10周年のパフェとラテを紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DgZjUD_CVkv/", author: "@_riiiiiiiiiiy_", posted_at: 2026-12-01, likes: 54, note: "マフィンとカフェオレ、クリスマス飾りと外観" }
+    - { post_url: "https://www.instagram.com/reel/DgRa1qKh1C4/", author: "@coffee_scarecrow", posted_at: 2026-11-27, likes: 54, note: "公式リール" }
+    - { post_url: "https://www.instagram.com/p/DgLlw03AWff/", author: "@mukochai_r", posted_at: 2026-11-25, likes: 13, note: "10周年ミニパフェとキャラメルカフェラテ" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-01
+  note: "Googleマップのピン（place_id 1635142263679323、名称・住所（倉敷市南町1-37）・座標（34.5939408, 133.7669847））をplaces CLIで2026-12-01に確認。is_permanently_closed／is_temporarily_closedはfalse。FB側に同一住所の別プレイス 4137616736465568（Coffee & More Scarecrow）も存在し重複の可能性あり。採用するplace_idはIG投稿にタグ付けされた 1635142263679323 とする。営業時間は情報源でばらつく（places/NAVITIME：10:30〜21:00、FBページ：13:00〜19:00、lemon8：10:30〜18:00）ためサイト側では保持しない。公式の最新投稿は2026-11-27のリールで、第三者による10周年記念の訪問投稿も2026-11-29にあり営業中。出典・関連投稿1〜3件目と5件目のいいね数は検索表示値、4・6〜9件目は直接確認値。"

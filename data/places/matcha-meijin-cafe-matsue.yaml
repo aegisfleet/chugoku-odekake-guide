@@ -1,0 +1,50 @@
+slug: matcha-meijin-cafe-matsue
+name: MATCHA MEIJIN Cafe 松江店
+kind: shop
+tags: [カフェ, 抹茶]
+area: { prefecture: 島根県, label: 松江市・殿町 }
+summary: 2026年8月6日に松江城近くへ開いた抹茶カフェ。築100年を超える料亭の建物を生かし、注文を受けてから焼くふわふわの抹茶パンケーキと抹茶ラテが看板。窓の外には日本庭園が広がり、同じ建物にはガチャの店も併設されている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DcasPKsjHDo/"
+  author: "@nana.media0330"
+maps_url: "https://www.google.com/maps/search/?api=1&query=MATCHA+MEIJIN+Cafe+松江店"
+featured: false
+status: active
+added_at: 2026-12-01
+
+official:
+  instagram: "@matchameijincafe_matsue"
+  instagram_url: "https://www.instagram.com/matchameijincafe_matsue/"
+
+highlights:
+  - 築100年を超える料亭「蓬莱荘」を活用した抹茶カフェ
+  - 注文を受けてから焼くふわふわの抹茶パンケーキ
+  - 別添えシロップで甘さを調整できる抹茶ラテ
+  - 窓の外に広がる日本庭園を眺めながら過ごせる空間
+  - 同じ建物にガチャが並ぶ「ガチャ名人」松江店を併設
+  - 秋の新メニュー：ベネディクトパンケーキ・ベリーパンケーキ
+
+notices:
+  - { date: "2026-12-01", text: "2026年11月1日から営業時間は11:00〜17:00（ラストオーダー16:30）に変更（公式告知）。最新情報は公式SNSで確認を。" }
+  - { date: "2026-12-01", text: "定休日は不定休。駐車場あり（店の南側に20台）。" }
+
+related_posts:
+  captured_at: 2026-12-01
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/reel/DcQl28eAElr/", author: "@matchameijincafe_matsue", posted_at: 2026-08-20, likes: 1884, note: "公式のオープン紹介リール。出雲産抹茶とふわふわの抹茶パンケーキ" }
+    - { post_url: "https://www.instagram.com/p/DbpzML_n2O7/", author: "@matchameijincafe_matsue", posted_at: 2026-08-05, likes: 816, note: "公式のグランドオープン前日告知" }
+    - { post_url: "https://www.instagram.com/reel/DbofofQTAt8/", author: "@uta.0102", posted_at: 2026-08-04, likes: 545, note: "オープン前の紹介リール。パンケーキ・抹茶ラテ・日本庭園・ガチャ" }
+    - { post_url: "https://www.instagram.com/p/DcasPKsjHDo/", author: "@nana.media0330", posted_at: 2026-08-24, likes: 432, note: "オープン紹介のカルーセル（出典投稿）。抹茶パンケーキと抹茶ラテ" }
+    - { post_url: "https://www.instagram.com/reel/DbsZXZlha5l/", author: "@sanin_cafe_trip", posted_at: 2026-08-06, likes: 426, note: "オープン当日リール。抹茶パンケーキ・抹茶ラテの調理風景" }
+    - { post_url: "https://www.instagram.com/p/DfoFldAobyi/", author: "@ackey0303", posted_at: 2026-11-11, likes: 243, note: "直近の訪問カルーセル。抹茶パンケーキ・庭園・アクセス地図付き" }
+    - { post_url: "https://www.instagram.com/p/Demu1o2j4Ko/", author: "@mohuneko5", posted_at: 2026-10-17, likes: 166, note: "訪問カルーセル。パンケーキ・庭園・店内・入口" }
+    - { post_url: "https://www.instagram.com/reel/Db4aBejhukF/", author: "@out_sense_image", posted_at: 2026-08-11, likes: 19, note: "カフェとガチャ名人の店内ツアー動画" }
+    - { post_url: "https://www.instagram.com/reel/Dbzdl8Rp12W/", author: "@cocoekomilk2", posted_at: 2026-08-09, likes: 17, note: "訪問動画。抹茶ラテ・抹茶たい焼き・パンケーキ" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-01
+  note: "Googleマップのピン（place_id 1429968268602178、名称・住所（松江市殿町72-1）・座標（35.47137067, 133.05324993））をplaces CLIで2026-12-01に確認。is_permanently_closed／is_temporarily_closedはfalse。opening_statusはCLOSEDだったが調査時刻21:39は営業時間外のため。出典キャプションの住所は公式プロフィール・日刊Lazuda・soupfulの取材記事の住所と3者一致。姉妹店の浅草店とは別店舗（公式投稿で確認）。placesの営業時間（10:00〜18:00）は公式の11月1日変更告知（11:00〜17:00）と食い違うため、営業時間はサイト側で保持せずnoticesで公式告知を案内する。抹茶の産地は出典投稿・Lazuda・公式リールで表記が分かれるため断定を避けた。関連投稿7〜9件目のいいね数は検索表示値。"

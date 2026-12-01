@@ -1,0 +1,51 @@
+slug: yamato-museum
+name: 大和ミュージアム（呉市海事歴史科学館）
+kind: spot
+tags: [博物館, 歴史]
+area: { prefecture: 広島県, label: 呉市・宝町 }
+summary: 2026年4月23日にリニューアルオープンした呉市海事歴史科学館。戦艦「大和」の10分の1模型（全長26.3m）を中心に、呉の造船と科学技術の歴史、戦争の記憶を伝える展示が約2,100点並ぶ。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/De25xAoEsro/"
+  author: "@kure_daisuki"
+maps_url: "https://www.google.com/maps/search/?api=1&query=大和ミュージアム+呉市宝町5-20"
+featured: false
+status: active
+added_at: 2026-12-01
+
+official:
+  instagram: "@yamato_museum_kure"
+  instagram_url: "https://www.instagram.com/yamato_museum_kure/"
+  website: "http://www.yamato-museum.com/"
+  website_label: 公式サイト
+
+highlights:
+  - 全長26.3mの10分の1スケール戦艦「大和」
+  - 3階「科学技術展示室」の大幅刷新
+  - デジタル・映像展示の拡充
+  - 戦没者の遺書・遺影の展示
+  - 展示点数 約2,100点
+  - 零戦などの実物資料
+
+notices:
+  - { date: "2026-12-01", text: "火曜休館（祝日の場合は翌日。4/29〜5/5、7/21〜8/31、12/29〜1/3は無休）。" }
+
+related_posts:
+  captured_at: 2026-12-01
+  found_count: 30
+  items:
+    - { post_url: "https://www.instagram.com/p/DXeAXMTAWGm/", author: "@reico.official", posted_at: 2026-04-23, likes: 15096, note: "リニューアル開館記念式典の参加報告カルーセル" }
+    - { post_url: "https://www.instagram.com/p/De25xAoEsro/", author: "@kure_daisuki", posted_at: 2026-10-24, likes: 2053, note: "1/10大和の詳細解説カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Da7uyloD4w3/", author: "@ulysses.1150", posted_at: 2026-07-18, likes: 1085, note: "ドライブ女子旅の訪問カルーセル。後半に呉基地の港の様子も含む" }
+    - { post_url: "https://www.instagram.com/p/DUHp1m3Ew6F/", author: "@yamatomuseum", posted_at: 2026-01-30, likes: 519, note: "旧公式による開館20周年記念シンポジウムの告知" }
+    - { post_url: "https://www.instagram.com/reel/DYwwnZOzU4j/", author: "@spitube_okayama", posted_at: 2026-05-25, likes: 164, note: "外観と館内の訪問リール" }
+    - { post_url: "https://www.instagram.com/reel/DYCd8qSpW4m/", author: "@ryujin.morito", posted_at: 2026-05-07, likes: 36, note: "リニューアル内容の訪問報告リール" }
+    - { post_url: "https://www.instagram.com/p/DXic6LFn979/", author: "@mimo0918", posted_at: 2026-04-25, likes: 25, note: "1/10大和と3ゾーン構成の紹介カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DfXSLL0IybE/", author: "@takkin1974", posted_at: 2026-11-05, likes: 25, note: "1/10スケール26mの大和の訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DfRWdydGF-B/", author: "@norikorino38", posted_at: 2026-11-03, likes: 5, note: "零戦・遺書・遺品展示と3階科学技術展示室の訪問記カルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-01
+  note: "Googleマップのピン（place_id 597478445106518、名称・住所（呉市宝町5-20）・座標（34.241135, 132.555864）、評価4.49）をplaces CLIで2026-12-01に確認。is_permanently_closed／is_temporarily_closedはfalse。opening_statusはCLOSEDだったが調査時刻21:40は営業時間（9:00〜18:00）外のためで、調査日は火曜休館日でもある。リニューアルオープン日（2026-04-23）は朝日新聞・時事通信・呉市KURETOで確認。旧公式 @yamatomuseum のbioにはアカウント移行の記載があるが、現在稼働中で認証済みの公式は @yamato_museum_kure のためこちらを採用。関連投稿3件目は後半に呉基地の港の様子を含む2か所構成で、キャプションの「今年2月にリニューアルオープン」は誤り（実際は2026年4月23日）のため関連投稿としての採用にとどめる。隣接する「てつのくじら館」は別施設のため関連投稿から除外した。観覧料は一般1,000円、高校生300円、小・中学生200円（呉市民は一般500円・小中高生無料）。"
