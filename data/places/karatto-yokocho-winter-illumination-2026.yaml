@@ -1,0 +1,45 @@
+slug: karatto-yokocho-winter-illumination-2026
+name: はい！からっと横丁ウィンターイルミネーション
+kind: event
+tags: [イルミネーション, クリスマス]
+area: { prefecture: 山口県, label: 下関市・あるかぽーと }
+summary: 関門海峡沿いの入園無料の遊園地で、11月30日から1月11日まで大観覧車がクリスマスツリーに変身する特別点灯。虹色に移り変わるフルカラーLEDの観覧車、光のトンネル、ハートのフォトスポットが園内を彩り、観覧車からは関門海峡の夜景も楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DgcWHk0yrEm/"
+  author: "@nanamo.moto"
+maps_url: "https://www.google.com/maps/search/?api=1&query=はい！からっと横丁"
+featured: false
+status: active
+added_at: 2026-12-02
+period: { start: 2026-11-30, end: 2027-01-11 }
+
+official:
+  instagram: "@_karatkun"
+  instagram_url: "https://www.instagram.com/_karatkun/"
+  website: "http://haikarat.com/"
+  website_label: 公式サイト
+
+highlights:
+  - 大観覧車がクリスマスツリーに変身する特別点灯
+  - 虹色に変化する観覧車のフルカラーLEDライトアップ
+  - 光のトンネル
+  - ハートのフォトスポット
+  - 観覧車から見る関門海峡の夜景
+  - 入園無料（アトラクションは別料金）
+
+related_posts:
+  captured_at: 2026-12-02
+  found_count: 5
+  items:
+    - { post_url: "https://www.instagram.com/reel/DgYplKcybag/", author: "@hirosakimisa_jewelrytrunk", posted_at: 2026-12-01, likes: 85, note: "夜の園内を巡る紹介リール（観覧車・バナナコースター・メリーゴーラウンドなど）" }
+    - { post_url: "https://www.instagram.com/reel/DgcWHk0yrEm/", author: "@nanamo.moto", posted_at: 2026-12-02, likes: 5, note: "虹色に光る観覧車の夜景動画（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DgS47_1zYcf/", author: "@suji_roku", posted_at: 2026-11-29, likes: 1, note: "車内から見た夜の観覧車" }
+    - { post_url: "https://www.threads.com/@write_yuza/post/DgUcLnTnZbz", author: "@write_yuza", posted_at: 2026-11-29, likes: 1, note: "夜の観覧車と「からっと横丁」の看板の写真（韓国語アカウント、Threads）" }
+    - { post_url: "https://www.instagram.com/p/DgThfOYk0yC/", author: "@moseki_poppo12345", posted_at: 2026-11-29, likes: 0, note: "ウィンターイルミネーションの告知カルーセル（観覧車がツリーに・光のトンネル・ハートのフォトスポット）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-02
+  note: "Googleマップのピン（place_id 1244930543008066、大観覧車、山口県下関市あるかぽーと1-40）をplaces CLIで2026-12-02に確認。is_permanently_closed／is_temporarily_closedはともにfalse。期間2026-11-30〜2027-01-11は告知カルーセル（@moseki_poppo12345）のフライヤー画像・キャプションで確認。掲載の電話番号083-229-2300は公式サイト・NAVITIMEの番号と一致。公式サイトの大観覧車ページは夜のフルカラーLEDライトアップを明記。公式Instagram @_karatkun（フォロワー780、投稿32件）は2026-12-02時点でイルミネーション関連の投稿なし（最新投稿は2026-08-03）。点灯時間は告知投稿が公式サイト・公式Instagramでの確認を促しており、今回は未確認のため記載なし。出典の@nanamo.motoリールは休園日に園外から撮影したものだが、場所タグははいからっと横丁で特別点灯期間中の虹色イルミネーションを直接写している。いいね数は全件2026-12-02の直接確認値（@hirosakimisa_jewelrytrunkは検索スナップショットでは25／69と出たが直接取得では85）。"

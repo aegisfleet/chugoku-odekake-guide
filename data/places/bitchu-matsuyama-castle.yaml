@@ -1,0 +1,50 @@
+slug: bitchu-matsuyama-castle
+name: 備中松山城
+kind: spot
+tags: [城, 天守閣, 雲海, 観光名所]
+area: { prefecture: 岡山県, label: 高梁市・内山下 }
+summary: 現存天守を持つ日本唯一の山城。標高約430mの臥牛山頂上付近に建ち、秋から春の早朝に条件がそろうと、山々の間に雲海が広がり天守だけが雲の上に浮かぶ「天空の山城」の姿を見せる。雲海の見頃は9月下旬から4月上旬で、特に10月下旬から12月上旬の早朝が狙い目。猫城主「さんじゅーろー」も人気で、石垣と岩盤が一体となった山城ならではの城造りも見どころ。雲海を眺める展望台は天守とは別の峰にあるため、雲海鑑賞は展望台へ、天守見学は登城へと目的で分けて訪れたい。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/Deys8Gnhpwi/"
+  author: "@kazuking_shrine"
+maps_url: "https://www.google.com/maps/search/?api=1&query=備中松山城"
+featured: false
+status: active
+added_at: 2026-12-02
+
+official:
+  website: "https://www.bitchumatsuyamacastle.jp/"
+  website_label: 公式サイト
+
+highlights:
+  - 雲海に浮かぶ「天空の山城」の眺め（雲海展望台から）
+  - 現存天守を持つ日本唯一の山城
+  - 天守・二重櫓・土塀などの国指定重要文化財
+  - 岩盤と石垣が一体となった山城の城造り
+  - 猫城主「さんじゅーろー」
+  - 雲海の見頃は9月下旬〜4月上旬、特に10月下旬〜12月上旬の早朝
+
+related_posts:
+  captured_at: 2026-12-02
+  found_count: 40
+  items:
+    - { post_url: "https://www.instagram.com/reel/Deys8Gnhpwi/", author: "@kazuking_shrine", posted_at: 2026-10-22, likes: 2698, note: "雲海に浮かぶ天守を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DRF3Sj8E57Y/", author: "@kazunobu_camera", posted_at: 2025-11-15, likes: 1900, note: "雲海展望台から雲海に浮かぶ城を捉えた写真" }
+    - { post_url: "https://www.instagram.com/reel/DfoeDGXBR1M/", author: "@shirocastle46", posted_at: 2026-11-12, likes: 305, note: "空撮クイズ形式で城の歴史と見どころを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DdDEq5qkpd9/", author: "@fuji_hawks_and_mlb", posted_at: 2025-09-09, likes: 199, note: "天守・石垣と猫城主さんじゅーろーの写真紀行" }
+    - { post_url: "https://www.instagram.com/reel/DQrJOjQE47J/", author: "@leon__honda", posted_at: 2025-11-05, likes: 169, note: "雲海に浮かぶ城のシネマティックな動画" }
+    - { post_url: "https://www.instagram.com/p/DR4DoGpiTf0/", author: "@masasangaiku", posted_at: 2025-12-05, likes: 169, note: "石垣と天守の建築写真集" }
+    - { post_url: "https://www.instagram.com/p/DRZ3K4hCb_V/", author: "@hiro1221nsn", posted_at: 2025-11-23, likes: 155, note: "雲海に浮かぶ城の朝の写真2枚" }
+    - { post_url: "https://www.instagram.com/reel/DRJ9vHRkqtP/", author: "@hikaridon_2828", posted_at: 2025-11-17, likes: 149, note: "雲海展望台からの眺望動画" }
+    - { post_url: "https://www.instagram.com/reel/Dcp-nzOx7Hz/", author: "@syakyo_takahashi", posted_at: 2026-08-30, likes: 143, note: "登城ルートを案内する公式リール（高梁市社会教育課公式）" }
+    - { post_url: "https://www.instagram.com/p/DOfmA2NEs0Y/", author: "@takahashi.city", posted_at: 2025-09-12, likes: 124, note: "展望台から望む城の眺め（高梁市公式）" }
+
+notices:
+  - { date: "2026-12-02", text: "12月29日〜1月3日は休城日です（公式サイトで確認）。台風・積雪などで臨時休城する場合があります。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-02
+  note: "Googleマップのピン（place_id 953600316230309、名称「備中松山城」、Active、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。places APIの住所表記は「高梁市頼久寺町」・座標34.7976,133.6190で公式住所の高梁市内山下1および天守付近の座標（34.8091,133.6223）とずれるが、名称・カテゴリ（Castle）が一致する同一施設のピンと判断。雲海展望台は天守とは別の峰にあり別ピン（place_id 247308394807257、Active）。公式サイトで開城時間（10〜3月は9:00〜16:30）と休城日（12/29〜1/3）を確認。山陽新聞が2026-12-02朝の雲海を報道しており当日も公開中。関連2件目のいいね数はCLIでlikesが返らなかったため検索表示値1.9Kを1900として採用（概数）。それ以外のいいね数はすべてCLI正確値。"

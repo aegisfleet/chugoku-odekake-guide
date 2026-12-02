@@ -1,0 +1,52 @@
+slug: tetsu-no-kujira-kan
+name: てつのくじら館（海上自衛隊呉史料館）
+kind: spot
+tags: [博物館, 潜水艦, 海上自衛隊]
+area: { prefecture: 広島県, label: 呉市・宝町 }
+summary: 大和ミュージアムの斜向かいに建つ海上自衛隊の史料館。退役した潜水艦「あきしお」が屋外に展示され、艦内に入って乗組員の生活や操縦席、潜望鏡を体験できる。掃海や海上自衛隊の歴史の展示もあり、入館は無料。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DVk-bbKgTEV/"
+  author: "@kure_musume"
+maps_url: "https://www.google.com/maps/search/?api=1&query=てつのくじら館+呉市宝町5-32"
+featured: false
+status: active
+added_at: 2026-12-02
+
+official:
+  instagram: "@jmsdf.kure.mus"
+  instagram_url: "https://www.instagram.com/jmsdf.kure.mus/"
+  website: "https://jmsdf-kure-museum.go.jp/"
+  website_label: 公式サイト
+
+highlights:
+  - 実物の潜水艦「あきしお」に乗艦できる
+  - 本物の潜望鏡で呉湾を眺められる
+  - 潜水艦の操縦疑似体験
+  - 乗組員のベッドに寝そべる体験
+  - 掃海・機雷の展示
+  - 入館無料
+  - あきしおカレー（1階カフェ）
+
+notices:
+  - { date: "2026-12-02", text: "2027年1月6日〜3月12日は潜水艦「あきしお」の全面塗装工事のため、足場により全景が見られない期間がある。館内・艦内は通常通り見学可（公式Instagram 2026-11-16発表）。" }
+
+related_posts:
+  captured_at: 2026-12-02
+  found_count: 50
+  items:
+    - { post_url: "https://www.instagram.com/reel/DYombSZvyf-/", author: "@gourmet_robin", posted_at: 2026-05-22, likes: 6040, note: "潜水艦あきしおへの乗艦や潜望鏡など館内体験を巡る訪問リール" }
+    - { post_url: "https://www.instagram.com/p/DEuECsvhZiI/", author: "@kure_daisuki", posted_at: 2025-01-12, likes: 3852, note: "あきしおの外観と艦内・時計などの展示を巡る訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DfUFb5dCmDF/", author: "@jmsdf.kure.mus", posted_at: 2026-11-04, likes: 2731, note: "あきしおの船尾とダミーのプロペラを紹介する公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DSFO43CAaVN/", author: "@bstylezero", posted_at: 2025-12-10, likes: 2156, note: "あきしおの銘板・艦内・展示資料を巡る訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DU0CIUOgX8E/", author: "@jmsdf.kure.mus", posted_at: 2026-02-16, likes: 1553, note: "あきしおの操舵席での操縦疑似体験を紹介する公式リール" }
+    - { post_url: "https://www.instagram.com/p/DVdpCVoETtQ/", author: "@maayann_", posted_at: 2026-03-04, likes: 1258, note: "あきしおの艦内見学と呉湾の停泊艦を巡る訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DfO8BeGCX0e/", author: "@jmsdf.kure.mus", posted_at: 2026-11-02, likes: 1251, note: "屋上から眺めた護衛艦かが・にほんばれ・あきしおの3隻並ぶ景色" }
+    - { post_url: "https://www.instagram.com/p/DdNDHKSkmCE/", author: "@hicoki", posted_at: 2026-09-12, likes: 855, note: "スタンプラリーや企画展とあきしおカレーを巡る訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DVk-bbKgTEV/", author: "@kure_musume", posted_at: 2026-03-07, likes: 679, note: "あきしおへの乗艦と潜望鏡体験を紹介する訪問投稿（出典投稿）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-02
+  note: "Googleマップのピン（place_id 1155299759536366、名称 Japan Maritime Self-Defense Force Kure Museum、住所 呉市宝町5-32、座標 34.24214192, 132.55525919、カテゴリ Museum）をplaces CLIで2026-12-02に確認。is_permanently_closed／is_temporarily_closedはfalse。営業時間10:00〜18:00・火曜休館で公式情報と一致。調査時点のopening_statusはCLOSEDだったが21時台で営業時間外のため。大和ミュージアム（place_id 597478445106518、宝町5-20）とは別施設。出典投稿のスマホポーチ言及はグッズ紹介で2つ目のスポットではない。公式サイト https://jmsdf-kure-museum.go.jp/ の直接取得はDNS／ネットワークエラーで失敗したため、所在地・開館情報は呉市公式PDF・防衛省ページ・Wikipedia・NAVITIME・公式Instagramで裏取りした。古い防衛省ページの開館時間9:00〜17:00とは異なるが、現行の複数情報源は10:00〜18:00で一致。"

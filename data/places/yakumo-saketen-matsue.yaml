@@ -1,0 +1,39 @@
+slug: yakumo-saketen-matsue
+name: 八雲酒店
+kind: shop
+tags: [カフェバー, クラフトビール, 地酒]
+area: { prefecture: 島根県, label: 松江市・奥谷町（塩見縄手） }
+summary: 松江城北側の塩見縄手に2026年10月1日に開いたカフェバー。松江のクラフトビール「ビアへるん」の飲み比べや島根の地酒、地元の肴を、城下町の景色とともに楽しめる。2階テラス席からの眺めも魅力。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/De0n82DoCHf/"
+  author: "@naughtys07"
+maps_url: "https://www.google.com/maps/search/?api=1&query=八雲酒店+松江市奥谷町324-6"
+featured: false
+status: active
+added_at: 2026-12-02
+
+official:
+  instagram: "@yakumosaketen"
+  instagram_url: "https://www.instagram.com/yakumosaketen/"
+
+highlights:
+  - ビアへるん飲み比べ
+  - 日本酒飲み比べ
+  - 日替わりプレート
+  - 1日10個限定のプリン
+  - 2階テラス席
+
+related_posts:
+  captured_at: 2026-12-02
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/p/De0n82DoCHf/", author: "@naughtys07", posted_at: 2026-10-23, likes: 40, note: "店頭の提灯とオープン告知看板を写したカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DfIqL6UE0MY/", author: "@energysalon", posted_at: 2026-10-31, likes: 13, note: "店内で食事とお酒を楽しむ様子を写したカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DgbKyJjMoXg/", author: "@yakumosaketen", posted_at: 2026-12-02, likes: 4, note: "12月営業カレンダーとイベント予定を告知する公式投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-02
+  note: "住所は松江市奥谷町324-6でsoupful（2026/11/12）・STROLL・公式bioが一致。電話0852-78-2754。別店は海鮮居酒屋 八雲（千鳥町20）・八雲庵（北堀町308）で区別済み。公式が2026-12-02に12月営業カレンダーを投稿し営業中。Googleマップのピンはplaces索引では未確認だったが、同日ライブブラウザでのGoogleマップ検索で「cafe bar 八雲酒店」のピン（住所一致、評価4.5・クチコミ6件、電話一致）を確認。営業時間は情報源で表記が分かれる（soupful・STROLLは10:00〜18:00・不定休、Googleマップは水・金・土・日・火 11:00〜18:00、木・月定休）ためサイト側では保持しない。"

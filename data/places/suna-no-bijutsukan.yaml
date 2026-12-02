@@ -1,0 +1,46 @@
+slug: suna-no-bijutsukan
+name: 鳥取砂丘 砂の美術館
+kind: spot
+tags: [美術館, 砂像, アート]
+area: { prefecture: 鳥取県, label: 鳥取市・福部町 }
+summary: 世界初の砂像専門美術館。砂と水だけで作られた巨大な砂像が並び、毎年テーマが変わる。第17期（2026年4月24日〜2027年1月3日）はスペイン編で、ガウディ没後100年にちなみサグラダ・ファミリアなど19体を展示。鳥取砂丘のすぐそばにあり、全作品の写真撮影ができる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DX3xl9OTmoY/"
+  author: "@tottorimagazine"
+maps_url: "https://www.google.com/maps/search/?api=1&query=鳥取砂丘+砂の美術館"
+featured: false
+status: active
+added_at: 2026-12-02
+
+official:
+  instagram: "@tottori_sandmuseum"
+  instagram_url: "https://www.instagram.com/tottori_sandmuseum/"
+  website: "http://www.sand-museum.jp/"
+  website_label: 公式サイト
+
+highlights: ["砂と水だけで作られた巨大な砂像", "第17期はスペイン編でサグラダ・ファミリアなど19体", "ガウディ没後100年の節目", "全作品の写真撮影が可能", "鳥取砂丘のすぐそば"]
+
+notices:
+  - { date: "2026-12-02", text: "第17期「砂で世界旅行・スペイン」は2027-01-03まで。会期中は無休（鳥取市・朝日新聞で確認）。第18期は2027-04-23からシルクロード編の予定" }
+  - { date: "2026-12-02", text: "砂像へのプロジェクションマッピングは2026-11-21〜12-06の期間限定（16時から30分ごと・約8分・追加料金なし）" }
+
+related_posts:
+  captured_at: 2026-12-02
+  found_count: 50
+  items:
+    - { post_url: "https://www.instagram.com/reel/DX3xl9OTmoY/", author: "@tottorimagazine", posted_at: 2026-05-03, likes: 246, note: "第17期スペイン編の開幕を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DDJt9YvTIXH/", author: "@sakuma_minami", posted_at: 2024-12-04, likes: 12537, note: "砂像の繊細さに感動した訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DQqGPX2D7fg/", author: "@kohei_h2sx_se", posted_at: 2025-11-05, likes: 1284, note: "スサノオの八岐大蛇退治の砂像の写真" }
+    - { post_url: "https://www.instagram.com/reel/DP8k-ovgTr8/", author: "@kazuking_shrine", posted_at: 2025-10-18, likes: 1256, note: "砂だけでできた巨大な砂像を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DPHKWtbk56V/", author: "@aconowa358", posted_at: 2025-09-27, likes: 541, note: "世界初の砂像専門美術館を巡るリール" }
+    - { post_url: "https://www.instagram.com/p/DIfJeBJpCUc/", author: "@tottorizumu", posted_at: 2025-04-16, likes: 271, note: "第16期「日本編」の開幕告知ポスター" }
+    - { post_url: "https://www.instagram.com/p/DIoHEjjPG22/", author: "@performance_trip", posted_at: 2025-04-19, likes: 258, note: "館内の砂像を紹介する訪問写真" }
+    - { post_url: "https://www.instagram.com/p/DXWQMboFTl1/", author: "@nikkei", posted_at: 2026-04-20, likes: 244, note: "第17期スペイン編のガウディ作品を紹介する投稿" }
+    - { post_url: "https://www.instagram.com/p/Dfx0pfikjgd/", author: "@xiaolin9943", posted_at: 2026-11-15, likes: 97, note: "第17期スペイン編の展示を巡るカルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-02
+  note: "Googleマップのピン（The Sand Museum、place_id 1853991438120446、住所 鳥取市福部町湯山2083-17、営業中）をplaces CLIで確認。第17期スペイン編の会期2026-04-24〜2027-01-03・会期中無休は鳥取市資料・朝日新聞・出典投稿のキャプションで一致。公式Instagram @tottori_sandmuseum の2026-11-27投稿で来館者700万人達成の式典を確認し営業継続を裏付け。まとめ投稿（複数スポットを巡る旅行記）は出典・関連投稿から除外"
