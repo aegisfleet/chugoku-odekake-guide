@@ -1,0 +1,40 @@
+slug: kosanji
+name: 耕三寺（耕三寺博物館）
+kind: spot
+tags: [寺院, 未来心の丘, しまなみ海道, 絶景]
+area: { prefecture: 広島県, label: 尾道市瀬戸田町 }
+summary: 尾道市瀬戸田町、生口島にある浄土真宗本願寺派の寺院。元実業家の耕三寺耕三が母への報恩感謝を込めて建立したことから「母の寺」と呼ばれる。堂塔は国宝級の建造物を手本に建てられ、15棟が国の登録有形文化財に指定されている。境内の「未来心の丘」は、イタリア・カッラーラ産の大理石で造られた約5,000平方メートルの白い庭園で、瀬戸内海を望む眺望と写真映えで知られる。千佛洞地獄峡や潮聲閣も見どころ。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/Dd_F7rihvDm/"
+  author: "@h1r0k1_ph0t0"
+maps_url: "https://www.google.com/maps/search/?api=1&query=耕三寺+尾道市瀬戸田町"
+featured: false
+status: active
+added_at: 2026-12-02
+
+official:
+  website: "https://www.kousanji.or.jp/"
+  website_label: "公式サイト"
+
+highlights: [未来心の丘, 登録有形文化財の堂塔, 千佛洞地獄峡, 潮聲閣, 瀬戸内海の眺望]
+
+related_posts:
+  captured_at: 2026-12-02
+  found_count: 46
+  items:
+    - { post_url: "https://www.instagram.com/reel/Dd_F7rihvDm/", author: "@h1r0k1_ph0t0", posted_at: 2026-10-02, likes: 17218, note: "境内の建築美を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DaquCz6zhH-/", author: "@partiremabi", posted_at: 2026-07-11, likes: 740, note: "訪問リール" }
+    - { post_url: "https://www.instagram.com/reel/DauksLNvXli/", author: "@favorite_charu", posted_at: 2026-07-13, likes: 620, note: "訪問リール" }
+    - { post_url: "https://www.instagram.com/p/DN-1BeNE1ow/", author: "@haru_natsu_huyu", posted_at: 2025-08-30, likes: 530, note: "訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DZpgZghqh3L/", author: "@haru_natsu_huyu", posted_at: 2026-06-16, likes: 520, note: "訪問投稿" }
+    - { post_url: "https://www.instagram.com/reel/DEKYMyXyv5L/", author: "@hiroshima_kids", posted_at: 2024-12-29, likes: 350, note: "訪問リール" }
+    - { post_url: "https://www.instagram.com/p/DRHXPWYkkwn/", author: "@setouchi.mory", posted_at: 2025-11-16, likes: 150, note: "訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DM00mNezx3c/", author: "@terazinja.suki", posted_at: 2025-08-01, likes: 140, note: "訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DMae5HUzl0w/", author: "@ikumin_193go", posted_at: 2025-07-22, likes: 140, note: "訪問投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-02
+  note: "Googleマップにピンあり（耕三寺博物館／未来心の丘、尾道市瀬戸田町瀬戸田553-2）。公式サイトで所在地と年中無休の開館を確認。出典リールの投稿地（耕三寺）とも整合。ユーザー依頼（2026-12-02、Instagramリール指定）で追加"
