@@ -10,6 +10,7 @@ source:
   author: "@miyu_goshuin"
 maps_url: "https://www.google.com/maps/search/?api=1&query=美保神社+島根県松江市美保関町美保関608"
 featured: false
+special: true
 status: active
 added_at: 2026-11-30
 

@@ -10,6 +10,7 @@ source:
   author: "@hiroshima_kuisi"
 maps_url: "https://www.google.com/maps/search/?api=1&query=広島もとまち水族館+基町クレド・パセーラ"
 featured: false
+special: true
 status: active
 added_at: 2026-11-29
 

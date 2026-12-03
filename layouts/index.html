@@ -131,11 +131,29 @@
   </div>
 </section>
 {{ end }}
+{{ $featuredSlugs := slice }}
+{{ range $featured }}{{ $featuredSlugs = $featuredSlugs | append .slug }}{{ end }}
+{{ $special := slice }}
+{{ range where $places "special" true }}
+  {{ if and (not (in $eventSlugs .slug)) (not (in $featuredSlugs .slug)) }}{{ $special = $special | append . }}{{ end }}
+{{ end }}
+{{ with $special }}
+<section class="home-section">
+  <div class="section-head">
+    <span class="section-bar"></span>
+    <div><h2>特集：いま注目のスポット</h2><p class="section-sub">Instagramで多く紹介されているスポットから編集部がピックアップ</p></div>
+    <span class="section-count">特集 {{ len . }}件</span>
+  </div>
+  <div class="grid grid--section">
+    {{ range . }}{{ partial "place-card.html" . }}{{ end }}
+  </div>
+</section>
+{{ end }}
 <section class="home-section">
   <div class="section-head">
     <span class="section-bar section-bar--grid"></span>
-    <div><h2>新着スポット＆イベント</h2><p class="section-sub">中国地方のキュレーションアーカイブ（最新15件 / 全{{ len $places }}件）</p></div>
-    <a class="section-more" href="{{ "search/" | relURL }}">すべて見る ›</a>
+    <div><h2>新着スポット＆イベント</h2><p class="section-sub">中国地方のキュレーションアーカイブ（最新30件 / 全{{ len $places }}件）</p></div>
+    <a class="section-more" href="{{ "all/" | relURL }}">全件リスト ›</a>
   </div>
 </section>
 <nav class="filters" aria-label="絞り込み">
@@ -146,13 +164,14 @@
 </nav>
 <p class="result-count" id="result-count" aria-live="polite" hidden></p>
 <main class="grid" id="places-grid">
-{{ range first 15 (sort $places "added_at" "desc") }}
+{{ range first 30 (sort $places "added_at" "desc") }}
   {{ partial "place-card.html" . }}
 {{ end }}
 </main>
 <p class="empty-note" id="empty-note" hidden>該当する情報はまだありません。</p>
 <div class="home-more-wrap">
   <a class="home-more-btn" id="home-more-link" href="{{ "search/" | relURL }}">すべてのスポットを検索・絞り込む（全{{ len $places }}件） →</a>
+  <a class="home-more-btn" href="{{ "all/" | relURL }}">全件リストを見る（全{{ len $places }}件） →</a>
 </div>
 <div class="ad-wrap">{{ partial "ad-unit.html" "9785561411" }}</div>
 <section class="home-section">

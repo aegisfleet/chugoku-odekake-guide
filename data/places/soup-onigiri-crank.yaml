@@ -10,6 +10,7 @@ source:
   author: "@yuusan_fukuyama"
 maps_url: "https://www.google.com/maps/search/?api=1&query=スープとおにぎり+クランク+福山市鞆町鞆250"
 featured: false
+special: true
 status: active
 added_at: 2026-11-29
 
