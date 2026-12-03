@@ -196,7 +196,9 @@
       </section>
 
       {{ with $p.maps_url }}
-      {{ $q := replaceRE "\\+" " " (replaceRE "^.*[?&]query=" "" .) }}
+      {{ $u := urls.Parse . }}
+      {{ $q := $u.Query.Get "query" }}
+      {{ if not $q }}{{ $q = replaceRE "\\+" " " (replaceRE "^.*[?&]query=" "" .) }}{{ end }}
       <section class="side-card side-card--map">
         <div class="side-map-head">
           <h2 class="side-card-title">アクセスマップ</h2>
