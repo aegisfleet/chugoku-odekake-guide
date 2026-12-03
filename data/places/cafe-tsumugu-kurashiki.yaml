@@ -1,0 +1,48 @@
+slug: cafe-tsumugu-kurashiki
+name: café つむぐ
+kind: shop
+tags: [カフェ, 和カフェ, スイーツ]
+area: { prefecture: 岡山県, label: 倉敷市・本町（美観地区） }
+summary: 美観地区の本町にある、のれんのかかる町家風の和カフェ。おにぎりランチと抹茶ラテ、バスクチーズケーキなどが人気で、中庭を望む席でゆったり過ごせる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DPpMwfAE8XU/"
+  author: "@yoshi51515151"
+maps_url: "https://www.google.com/maps/search/?api=1&query=Cafe+Tsumugu+%E5%80%89%E6%95%B7%E5%B8%82%E6%9C%AC%E7%94%BA10-3"
+featured: false
+status: active
+added_at: 2026-12-03
+
+official:
+  instagram: "@cafe__tsumugu"
+  instagram_url: "https://www.instagram.com/cafe__tsumugu/"
+  website: "https://cafetsumugu.base.shop/"
+  website_label: 公式通販（BASE）
+
+highlights:
+  - おにぎりランチ（味噌汁・玉子焼き付き）
+  - 抹茶ラテ／ほうじ茶ラテ
+  - バスクチーズケーキ（抹茶・プレーン）
+  - 団子セット（お正月限定）
+  - いちごロールケーキ
+  - ワッフル
+
+related_posts:
+  captured_at: 2026-12-03
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/p/DPpMwfAE8XU/", author: "@yoshi51515151", posted_at: 2025-10-10, likes: 1050, note: "外観（のれん・木製引戸・OPEN看板）、ウッドデッキの屋外席、おにぎりランチセットのカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DHnaRTFSUaJ/", author: "@risa_foodgram", posted_at: 2025-03-25, likes: 475, note: "いちごロールケーキとバスクチーズケーキ、抹茶・ほうじ茶ラテ" }
+    - { post_url: "https://www.instagram.com/p/DEYrzIhy9Yp/", author: "@_riiiiiiiiiiy_", posted_at: 2025-01-03, likes: 313, note: "お正月限定の団子セットと抹茶ラテ" }
+    - { post_url: "https://www.instagram.com/reel/DDRYVuay8Xa/", author: "@mokamokamoka108", posted_at: 2024-12-07, likes: 289, note: "おにぎりランチとほうじ茶、美観地区の紅葉" }
+    - { post_url: "https://www.instagram.com/p/DVar7mzEk-g/", author: "@takeuchi_kazuhiro", posted_at: 2026-03-03, likes: 172, note: "いちごスイーツ3種とラテ" }
+    - { post_url: "https://www.instagram.com/p/DTP9-Gtj2PP/", author: "@citrine___00", posted_at: 2026-01-08, likes: 149, note: "お正月限定団子と抹茶ラテ、店内・外観" }
+    - { post_url: "https://www.instagram.com/p/DGVRi79PFWT/", author: "@brkojima", posted_at: 2025-02-21, likes: 115, note: "おにぎりランチといちごロールケーキ" }
+    - { post_url: "https://www.instagram.com/p/DHkhdHwSrEc/", author: "@ramen_cheesecake", posted_at: 2025-03-23, likes: 110, note: "バスクチーズケーキとアイスコーヒー" }
+    - { post_url: "https://www.instagram.com/p/Ddv0CI8GaH-/", author: "@cafemeguri0615", posted_at: 2026-09-26, likes: 81, note: "抹茶とプレーンのバスクチーズケーキ" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-03
+  note: "Googleマップのピン（place_id 1990919328965022、名称「Cafe Tsumugu」、倉敷市本町10-3、営業中、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。Instagramリンクも@cafe__tsumuguと一致。@citrine___00の投稿に「Cafe 2MUG」という別名のロケーションが付いていたが、写真・タグ・公式タグ付けから本体と判断。2026-09-26と2026-11-16の第三者訪問投稿で営業継続を確認。"

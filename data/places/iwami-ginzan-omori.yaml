@@ -1,0 +1,49 @@
+slug: iwami-ginzan-omori
+name: 石見銀山（大森の町並み）
+kind: spot
+tags: [世界遺産, 歴史的町並み, 散策]
+area: { prefecture: 島根県, label: 大田市・大森町 }
+summary: 2007年に世界遺産に登録された銀山の町。江戸時代の面影を残す武家屋敷や町家が並ぶ大森の町並みを、徒歩やレンタサイクルで巡る。赤いポストや代官所跡、熊谷家住宅など見どころが1kmほどの通りに集まり、龍源寺間歩へも足を延ばせる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/De33xrGRggm/"
+  author: "@mari_p_tripdays"
+maps_url: "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E8%A6%8B%E9%8A%80%E5%B1%B1%E5%A4%A7%E6%A3%AE%E5%9C%B0%E5%8C%BA"
+featured: false
+status: active
+added_at: 2026-12-03
+
+official:
+  website: "https://ginzan.city.oda.lg.jp/"
+  website_label: 公式サイト
+
+highlights:
+  - 大森の町並み（江戸時代の武家屋敷・町家）
+  - 赤いポスト
+  - 大森代官所跡
+  - 熊谷家住宅
+  - 龍源寺間歩
+  - レンタサイクル
+
+related_posts:
+  captured_at: 2026-12-03
+  found_count: 36
+  items:
+    - { post_url: "https://www.instagram.com/p/DQdOyVvjaCS/", author: "@junya_quebeccity", posted_at: 2025-10-30, likes: 497, note: "雨上がりの大森の町並みを歩く写真集" }
+    - { post_url: "https://www.instagram.com/p/DPR9JUiEpnu/", author: "@junya_quebeccity", posted_at: 2025-10-01, likes: 411, note: "晴天の大森の町並み散策と小川のある街角" }
+    - { post_url: "https://www.instagram.com/reel/De33xrGRggm/", author: "@mari_p_tripdays", posted_at: 2026-10-24, likes: 283, note: "黄金色の光の中で大森の町並みを巡るリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DHnWvGJvluN/", author: "@shin_sekai_ryoko", posted_at: 2025-03-25, likes: 184, note: "熊谷家・有馬光栄堂などを含む大森地区の旅ガイド" }
+    - { post_url: "https://www.instagram.com/p/DYrGFxwGhvz/", author: "@gungendo_jp", posted_at: 2026-05-23, likes: 172, note: "町なかポスター巡りと企画展の案内（町内の店舗アカウント）" }
+    - { post_url: "https://www.instagram.com/p/DDIgDeRT7Ta/", author: "@aoki.takaaki", posted_at: 2024-12-03, likes: 128, note: "町並みの建築写真（位置情報タグは投稿者の会社名のため内容で照合）" }
+    - { post_url: "https://www.instagram.com/p/DDLGtmTzjP1/", author: "@aoki.takaaki", posted_at: 2024-12-04, likes: 119, note: "町家と自転車のある昼下がりの街角" }
+    - { post_url: "https://www.instagram.com/p/DeIlevDGQps/", author: "@iwami.kazan.japanheritage", posted_at: 2026-10-05, likes: 70, note: "昼・ドローン・夜景で見る大森銀山の町並み" }
+    - { post_url: "https://www.instagram.com/p/DeY1vFuEf1k/", author: "@212ayumi", posted_at: 2026-10-12, likes: 45, note: "旧代官所・旧河島家など町並み巡りと猫" }
+
+notices:
+  - { date: "2026-12-03", text: "石見銀山世界遺産センターの有料展示室は展示更新工事のため2026年10月〜2027年3月（予定）休止中。町並み自体は見学できます。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-03
+  note: "Googleマップのピン（place_id 5719027098109959、名称「石見銀山遺跡」、島根県大田市大森町イ824-3、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。map.geocodeは市レベルまでの一致のため、NAVITIMEの住所・座標（35.118645, 132.445265）で補強。龍源寺間歩は公開中（じゃらん2026-10-15時点の記事で確認）。2026-11-29には大田市主催の発掘調査現地公開も実施。"

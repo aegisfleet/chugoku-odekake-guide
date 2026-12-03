@@ -1,0 +1,45 @@
+slug: keys-cafe-tottori-koyama
+name: KEY'S CAFÉ 鳥取湖山店
+kind: shop
+tags: [カフェ, コーヒー, スイーツ]
+area: { prefecture: 鳥取県, label: 鳥取市・湖山町東 }
+summary: 湖山駅から徒歩5分のガラス張りのカフェ。キーコーヒーの「氷温熟成珈琲」をネルドリップで味わえ、鳥取限定の二十世紀梨のドリンクやスイーツ、スフレパンケーキ、オムライスなどの食事メニューもそろう。天井が高く開放的な店内で、ローソファ席もありゆっくり過ごせる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DKLS3qQuyis/"
+  author: "@tottorizumu"
+maps_url: "https://www.google.com/maps/search/?api=1&query=KEY%27S+CAFE+%E9%B3%A5%E5%8F%96%E6%B9%96%E5%B1%B1%E5%BA%97"
+featured: false
+status: active
+added_at: 2026-12-03
+
+official:
+  instagram: "@keyscafe0502"
+  instagram_url: "https://www.instagram.com/keyscafe0502/"
+
+highlights:
+  - 氷温熟成珈琲
+  - 二十世紀梨のドリンク・スイーツ（鳥取限定）
+  - スフレパンケーキ
+  - ふわとろたまごのオムライス
+  - 鉄板ナポリタン
+
+related_posts:
+  captured_at: 2026-12-03
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/DKLS3qQuyis/", author: "@tottorizumu", posted_at: 2025-05-27, likes: 698, note: "新規オープンの紹介。ナスとベーコンのトマトソースパスタとドリンクの写真（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DKEhxw6JGM4/", author: "@tottori_trip_", posted_at: 2025-05-25, likes: 576, note: "スフレパンケーキと紅茶の写真で開店を紹介" }
+    - { post_url: "https://www.instagram.com/p/DJSnul_z86p/", author: "@tottori.gc_k3588", posted_at: 2025-05-05, likes: 259, note: "二十世紀梨のドリンクとアイスコーヒー2杯のテーブル写真" }
+    - { post_url: "https://www.instagram.com/p/DJLWywZzaKJ/", author: "@keyscafe0502", posted_at: 2025-05-02, likes: 161, note: "店頭のメニュー看板。オムライスや梨メニューの写真付き価格表示（公式）" }
+    - { post_url: "https://www.instagram.com/p/DI6ZABAz0Ya/", author: "@keyscafe0502", posted_at: 2025-04-26, likes: 158, note: "グランドオープンの告知カルーセル。外観・店内入口・ロゴ（公式）" }
+    - { post_url: "https://www.instagram.com/p/DX0OEq9E6He/", author: "@keyscafe0502", posted_at: 2026-05-01, likes: 139, note: "開店1周年の外観写真。ガラス張りの2階建て店舗（公式）" }
+    - { post_url: "https://www.instagram.com/p/DYECCbMIB3A/", author: "@keyscafe0502", posted_at: 2026-05-07, likes: 118, note: "店内のメニュー看板。ナポリタンやパスタ、パンケーキなどの一覧（公式）" }
+    - { post_url: "https://www.instagram.com/p/DLEQdqgBgZL/", author: "@usamimi_gram", posted_at: 2025-06-18, likes: 115, note: "アイスコーヒーとパフェ2種の写真で開店を紹介" }
+    - { post_url: "https://www.instagram.com/p/DJWN2kkTzDp/", author: "@keyscafe0502", posted_at: 2025-05-07, likes: 105, note: "カウンターとペストリーのショーケースの店内写真（公式）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-03
+  note: "Googleマップのピン（place_id 1361563309111885、名称「Key’S CafÉ 鳥取湖山店」、鳥取市湖山町東2-171-1、営業中、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。Instagramリンクも@keyscafe0502と一致。同ブランドの2号店「KEY'S CAFÉ 鳥取丸山店」（2025-10-21オープン）は別店舗で、関連投稿から除外済み。定休日は2026-09-01から毎週火・水に変更（公式告知）。"

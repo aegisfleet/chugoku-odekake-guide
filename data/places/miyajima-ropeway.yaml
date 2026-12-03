@@ -1,0 +1,50 @@
+slug: miyajima-ropeway
+name: 宮島ロープウェー
+kind: activity
+tags: [ロープウェー, 展望, 弥山]
+area: { prefecture: 広島県, label: 廿日市市・宮島町（紅葉谷公園） }
+summary: 2026年3月に17年ぶりに新客車へ生まれ変わった宮島のロープウェー。紅葉谷駅から榧谷駅を経て獅子岩駅まで約15分で結び、ゴンドラからは原生林と瀬戸内海の島々を見渡せる。獅子岩展望台は駅のすぐそばで、弥山山頂までは徒歩約30分。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DdLqmQCyfWx/"
+  author: "@mogx2club"
+maps_url: "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%83%BC"
+featured: false
+status: active
+added_at: 2026-12-03
+
+official:
+  instagram: "@miyajimaropeway"
+  instagram_url: "https://www.instagram.com/miyajimaropeway/"
+  website: "https://miyajima-ropeway.info/"
+  website_label: 公式サイト
+
+highlights:
+  - 2026年3月に17年ぶりリニューアルした新客車「空号」「海号」
+  - 獅子岩駅からの瀬戸内海の絶景
+  - 紅葉谷駅〜榧谷駅〜獅子岩駅の2区間・約15分
+  - 無料送迎バス（紅葉谷公園入口〜紅葉谷駅）
+  - 弥山山頂まで徒歩約30分
+
+related_posts:
+  captured_at: 2026-12-03
+  found_count: 45
+  items:
+    - { post_url: "https://www.instagram.com/reel/DbIbHYBxDhx/", author: "@miefromhawaii", posted_at: 2026-07-23, likes: 1815, note: "弥山登山の記録。ロープウェーの車窓と山頂の巨岩・瀬戸内海の眺望" }
+    - { post_url: "https://www.instagram.com/p/DQePZNjj-ky/", author: "@yoshioka__urara", posted_at: 2025-10-31, likes: 1311, note: "弥山登山カルーセル。ロープウェー車内の自撮りと山頂からの瀬戸内海パノラマ" }
+    - { post_url: "https://www.instagram.com/p/DK_XcQaNajk/", author: "@miyajima_tourist_association", posted_at: 2025-06-17, likes: 800, note: "弥山山頂の岩場と海の写真。キャプションでロープウェーの点検運休を案内（宮島観光協会）" }
+    - { post_url: "https://www.instagram.com/reel/DDg4lmjS4bh/", author: "@miniko_hiroshima", posted_at: 2024-12-13, likes: 504, note: "ゴンドラ車内からの瀬戸内海と島々、獅子岩展望台（リニューアル前の旧客車の映像）" }
+    - { post_url: "https://www.instagram.com/reel/DdLqmQCyfWx/", author: "@mogx2club", posted_at: 2026-09-12, likes: 476, note: "新客車に乗る親子旅。ゴンドラからの緑と海、獅子岩展望台からの眺め（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DV7CFYdk8NK/", author: "@moka.reopapa", posted_at: 2026-03-16, likes: 98, note: "リニューアル直後のゴンドラと瀬戸内海の車窓、紅葉谷駅の外観" }
+    - { post_url: "https://www.instagram.com/p/DTh_NIVgayW/", author: "@teranishiya", posted_at: 2026-01-15, likes: 51, note: "2026年1〜3月の運休告知カルーセル（リニューアル工事のため全線運休）" }
+    - { post_url: "https://www.instagram.com/reel/DD4ZQEGSTFb/", author: "@p_chanworld88", posted_at: 2024-12-22, likes: 43, note: "獅子岩の石碑と紅葉のロープウェー車窓、山頂からの眺望" }
+    - { post_url: "https://www.instagram.com/reel/DU2ho9ugCqP/", author: "@munyu_disney", posted_at: 2026-02-17, likes: 40, note: "ロープウェー車内からの眺めと獅子岩展望台、弥山山頂への案内板" }
+
+notices:
+  - { date: "2026-12-03", text: "定期点検のため2027年1月18日〜3月1日は全線運休（公式サイトのお知らせ、2026年11月24日掲載）。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-03
+  note: "Googleマップ検索結果で「Miyajima Ropeway」のピン（廿日市市宮島町 紅葉谷公園、営業中、公式サイト miyajima-ropeway.info、電話 +81 829-44-0316）を確認。FB側のplaceエントリはplaces detailsで未確認のため、Googleマップの検索結果での確認を根拠とする。次回運休は定期点検による全線運休 2027-01-18〜2027-03-01（公式のお知らせ、2026-11-24掲載）。弥山の霊火堂・受付所は2026-05-20の火災で焼失し再建対応中（ロープウェー自体への影響なし）。found_countは弥山登山が主役でロープウェーが登場する投稿を含む。"

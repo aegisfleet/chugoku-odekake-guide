@@ -1,0 +1,45 @@
+slug: rurikoji-temple
+name: 瑠璃光寺
+kind: spot
+tags: [国宝, 五重塔, 寺院, 桜・紅葉]
+area: { prefecture: 山口県, label: 山口市・香山町 }
+summary: 1442年頃に建立された国宝の五重塔を中心とする曹洞宗の寺院。法隆寺・醍醐寺と並ぶ日本三名塔の一つで、約70年ぶりとなる檜皮葺屋根の大改修を終え、美しい姿がよみがえった。境内は香山公園と呼ばれ、桜や紅葉の名所としても親しまれ、夜は22時までライトアップされる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DQ7xkYiE2QM/"
+  author: "@mori.chiharu"
+maps_url: "https://www.google.com/maps/search/?api=1&query=%E7%91%A0%E7%92%83%E5%85%89%E5%AF%BA+%E5%B1%B1%E5%8F%A3%E5%B8%82%E9%A6%99%E5%B1%B1%E7%94%BA"
+featured: false
+status: active
+added_at: 2026-12-03
+
+official:
+  website: "http://yamaguchi-city.jp/details/aa_ruri_tou.html"
+  website_label: 山口市観光情報サイト「西の京 やまぐち」
+
+highlights:
+  - 国宝五重塔（日本三名塔の一つ）
+  - 檜皮葺の屋根（令和の大改修で全面葺き替え）
+  - 香山公園の桜・紅葉
+  - 夜のライトアップ（日没〜22:00）
+  - 瑠璃光寺資料館
+
+related_posts:
+  captured_at: 2026-12-03
+  found_count: 14
+  items:
+    - { post_url: "https://www.instagram.com/p/DQ7xkYiE2QM/", author: "@mori.chiharu", posted_at: 2025-11-11, likes: 7395, note: "大改修を終えた五重塔と県マスコット「ちょるる」の訪問カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DcA3eXKhTvs/", author: "@tetsuya_am", posted_at: 2026-08-14, likes: 2168, note: "五重塔と池のある庭園のリール" }
+    - { post_url: "https://www.instagram.com/p/DX-97VLj5B_/", author: "@sahomichishige", posted_at: 2026-05-05, likes: 1802, note: "大改修後の五重塔の姿を紹介" }
+    - { post_url: "https://www.instagram.com/reel/DR6q-O1CXq6/", author: "@__ann13a", posted_at: 2025-12-06, likes: 312, note: "紅葉と五重塔のポートレート" }
+    - { post_url: "https://www.instagram.com/reel/DdxfS5-TG7O/", author: "@since2022tranquillo", posted_at: 2026-09-26, likes: 301, note: "日暮れ時の五重塔" }
+    - { post_url: "https://www.instagram.com/p/DE4YEe6TDGd/", author: "@oneok.cak", posted_at: 2025-01-16, likes: 277, note: "改修中のプロジェクションマッピング（工事期間中の記録）" }
+    - { post_url: "https://www.instagram.com/p/DJgKU1DTfd3/", author: "@reafcafe", posted_at: 2025-05-10, likes: 141, note: "シート撤去後の五重塔" }
+    - { post_url: "https://www.instagram.com/reel/DIJCbD9vK-7/", author: "@torikai_yuya", posted_at: 2025-04-07, likes: 123, note: "雪の五重塔とライトアップ" }
+    - { post_url: "https://www.instagram.com/p/Dd3WfTSlO1S/", author: "@s_yutty", posted_at: 2026-09-29, likes: 48, note: "五重塔と山門のカルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-03
+  note: "Googleマップのピン（place_id 397888138918985、名称「瑠璃光寺」、山口市香山町7-7、営業中、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。placesの番地表記は7-7で出典キャプション・Wikipediaの7-1と異なるが、緯度経度（34.189801, 131.471867）で同一施設と判断。令和の大改修は2025年12月に完了、2026年4月23日に落慶法要・記念式典を実施（TBS NEWS DIG／毎日新聞）。寺自身の公式サイトは完全なURLが未確認のため、山口市観光情報サイトを公式情報として記載。"
