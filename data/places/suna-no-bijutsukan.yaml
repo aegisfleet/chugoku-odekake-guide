@@ -9,7 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DX3xl9OTmoY/"
   author: "@tottorimagazine"
 maps_url: "https://www.google.com/maps/search/?api=1&query=鳥取砂丘+砂の美術館"
-featured: false
+featured: true
 status: active
 added_at: 2026-12-02
 
