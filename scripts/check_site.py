@@ -17,6 +17,10 @@
    post_url が Instagram の投稿URL形式であること。
    （著者本人かどうかの照合は認証が要るため CI ではできない。
    そちらは scripts/check_accounts.py を日次・月次ジョブ側で実行する）
+5. データと生成ページの対応: data/accounts/*.yaml 全件に詳細ページ
+   /accounts/<username>/ が生成され、アカウント一覧ページから
+   全件へリンクされていること。同様に data/places/*.yaml 全件に
+   詳細ページ /places/<slug>/ が生成されていること。
 
 終了コード: 問題があれば 1、なければ 0。
 """
@@ -101,12 +105,30 @@ def main() -> int:
         if likes != sorted(likes, reverse=True):
             problems.append(f"popular_posts が likes 降順でない: {y.name}")
 
+    # 5) データと生成ページの対応（全件そろっているか）
+    usernames = sorted(p.stem for p in (root / "data" / "accounts").glob("*.yaml"))
+    for name in usernames:
+        if not (public / "accounts" / name / "index.html").exists():
+            problems.append(f"アカウント詳細ページが生成されていない: /accounts/{name}/")
+    idx = public / "accounts" / "index.html"
+    if not idx.exists():
+        problems.append("アカウント一覧ページが生成されていない")
+    else:
+        idx_text = idx.read_text(encoding="utf-8", errors="ignore")
+        for name in usernames:
+            if f"{BASE}accounts/{name}/" not in idx_text:
+                problems.append(f"アカウント一覧からリンクされていない: {name}")
+    place_slugs = sorted(p.stem for p in (root / "data" / "places").glob("*.yaml"))
+    for slug in place_slugs:
+        if not (public / "places" / slug / "index.html").exists():
+            problems.append(f"スポット詳細ページが生成されていない: /places/{slug}/")
+
     if problems:
         print(f"NG: {len(problems)} 件の問題")
         for p in problems:
             print(f" - {p}")
         return 1
-    print(f"OK: HTML {len(html_files)} 件 / マップ埋め込み {checked} 件 / アカウント {accounts} 件を検査")
+    print(f"OK: HTML {len(html_files)} 件 / マップ埋め込み {checked} 件 / アカウント {accounts} 件 / スポット {len(place_slugs)} 件を検査")
     return 0
 
 
