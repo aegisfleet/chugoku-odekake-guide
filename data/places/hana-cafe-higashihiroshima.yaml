@@ -1,0 +1,47 @@
+slug: hana-cafe-higashihiroshima
+name: hana cafe
+kind: shop
+tags: [カフェ, パン, ランチ]
+area: { prefecture: 広島県, label: 東広島市・西条町 }
+summary: 西条の住宅街にある、焼きたてパンが人気のカフェ。パン食べ放題の日替わりランチやパスタランチが名物で、テラス席もある。2007年創業で、2026年11月に19周年を迎えた。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DQU7wDpE7hj/"
+  author: "@gourmet_robin"
+maps_url: "https://www.google.com/maps/search/?api=1&query=hana+cafe+%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82%E8%A5%BF%E6%9D%A1%E7%94%BA%E5%BE%A1%E8%96%97%E5%AE%87865-2"
+featured: false
+status: active
+added_at: 2026-12-04
+
+official:
+  instagram: "@hanacafe_2007"
+  instagram_url: "https://www.instagram.com/hanacafe_2007/"
+
+highlights:
+  - 焼きたてパン
+  - パン食べ放題のランチ
+  - 日替わりランチ
+  - パスタランチ
+  - ダッチベイビー
+  - 季節のパフェ
+  - テラス席
+
+related_posts:
+  captured_at: 2026-12-04
+  found_count: 9
+  items:
+    - { post_url: "https://www.instagram.com/reel/DQU7wDpE7hj/", author: "@gourmet_robin", posted_at: 2025-10-27, likes: 762, note: "焼きたてパンの香りとテラス席のある西条の人気カフェとして紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DVS5_8bk1K2/", author: "@yurpon", posted_at: 2026-02-28, likes: 310, note: "手作りパン食べ放題の日替わりランチ・パスタランチ・前菜盛り合わせ" }
+    - { post_url: "https://www.instagram.com/p/DfZoqPXBhmL/", author: "@hanacafe_2007", posted_at: 2026-11-06, likes: 171, note: "19周年記念のイラスト投稿（公式）" }
+    - { post_url: "https://www.instagram.com/p/DeHLeNAyLW4/", author: "@hanacafe_2007", posted_at: 2026-10-05, likes: 162, note: "11/8開催「hana Soraマルシェ」のお知らせ（公式）" }
+    - { post_url: "https://www.instagram.com/p/DfR8UN-mLJR/", author: "@hanacafe_2007", posted_at: 2026-11-03, likes: 148, note: "クリスマスオードブル両日完売のお知らせ（公式）" }
+    - { post_url: "https://www.instagram.com/reel/DVyEzMlgapi/", author: "@and_foto_", posted_at: 2026-03-12, likes: 146, note: "パン焼きの様子とランチプレートの紹介" }
+    - { post_url: "https://www.instagram.com/p/DdOLoNyATu3/", author: "@hanacafe_2007", posted_at: 2026-09-13, likes: 139, note: "店内で開催した「注文をまちがえる料理店 まいっかカフェ」の報告（公式）" }
+    - { post_url: "https://www.instagram.com/p/De8835Qn7EP/", author: "@hanacafe_2007", posted_at: 2026-10-26, likes: 124, note: "hana Soraマルシェ＆編み会1周年イベント情報（公式）" }
+    - { post_url: "https://www.instagram.com/p/DJ5n3XfBkhu/", author: "@_hkz1110", posted_at: 2025-05-20, likes: 105, note: "ブラッドオレンジとせとかのダッチベイビーと紅茶" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-04
+  note: "Googleマップのピン（place_id 1435700833603299、名称「hana cafe」、東広島市西条町御薗宇865-2、営業中、評価4.8、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。出典キャプションの住所と一致。同名の別店「Hana coffee」（place_id 387844950101879）は無関係。@yurpon の投稿はInstagram CLIでいいね数が取得できず（likes null）、いいね数310は検索表示値のため概数として採用。@tanu0518112 の投稿はいいね数が未確認のため関連投稿には不採用。姉妹店 Sora Coffee & Sweets とは同一住所・同一敷地内の別店舗。火・木・金は hana vege（青果販売）でカフェ営業は基本水・土曜のため、営業形態はサイト側で保持しない。公式は2026-12-03に12月の営業日を投稿し営業継続。"

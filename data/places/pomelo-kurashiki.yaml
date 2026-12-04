@@ -1,0 +1,50 @@
+slug: pomelo-kurashiki
+name: Pomelo
+kind: shop
+tags: [カフェ, スイーツ, アフタヌーンティー]
+area: { prefecture: 岡山県, label: 倉敷市・東町 }
+summary: 美観地区はずれにある、こぢんまりとしたスイーツカフェ。季節の果物を使ったスイーツとラテアートが人気で、倉敷アフタヌーンティーにも参加している。ねこモチーフのスイーツが目印。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DeMFpQfEpsi/"
+  author: "@ozte_s2"
+maps_url: "https://www.google.com/maps/search/?api=1&query=Pomelo+%E5%80%89%E6%95%B7%E5%B8%82%E6%9D%B1%E7%94%BA2-24"
+featured: false
+status: active
+added_at: 2026-12-04
+
+official:
+  instagram: "@pomelooo_cafe"
+  instagram_url: "https://www.instagram.com/pomelooo_cafe/"
+  website: "https://airrsv.net/pomelo-/calendar"
+  website_label: 予約サイト
+
+highlights:
+  - 季節の果物を使ったスイーツ
+  - ラテアート
+  - 倉敷アフタヌーンティー
+  - ねこクッキー／ねこモチーフのスイーツ
+  - 季節替わりのチーズケーキ
+  - 季節のスイーツプレート
+  - 季節のホットドリンク
+
+notices:
+  - { date: "2026-12-04", text: "12月は10:00〜16:00の短縮営業で、12月31日〜1月6日は年末年始休業（公式ストーリーより）。" }
+
+related_posts:
+  captured_at: 2026-12-04
+  found_count: 8
+  items:
+    - { post_url: "https://www.instagram.com/p/DgMsYDCSVRY/", author: "@pomelooo_cafe", posted_at: 2026-11-26, likes: 165, note: "いちごの丸いショートケーキ（公式）" }
+    - { post_url: "https://www.instagram.com/p/DeMFpQfEpsi/", author: "@ozte_s2", posted_at: 2026-10-07, likes: 128, note: "芋・栗・南瓜の季節のスイーツとホットドリンク、ラテアート（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DeBF8gwSz79/", author: "@pomelooo_cafe", posted_at: 2026-10-02, likes: 122, note: "かぼちゃのチーズケーキ（公式）" }
+    - { post_url: "https://www.instagram.com/p/DdQxnYVko4Z/", author: "@pomelooo_cafe", posted_at: 2026-09-14, likes: 107, note: "ハロウィンアフタヌーンティーの予約方法（公式）" }
+    - { post_url: "https://www.instagram.com/p/Dd8mmshoxPM/", author: "@kurashiki_afternoon_tea", posted_at: 2026-10-01, likes: 98, note: "ハロウィンアフタヌーンティー特集（シャインマスカット・ブドウ・柿・和梨、ねこクッキー）" }
+    - { post_url: "https://www.instagram.com/reel/De1Ym9CMt6f/", author: "@kurashiki_afternoon_tea", posted_at: 2026-10-23, likes: 74, note: "ハロウィンアフタヌーンティー特集の動画版" }
+    - { post_url: "https://www.instagram.com/reel/DcUyxCVOqNq/", author: "@kurashiki_afternoon_tea", posted_at: 2026-08-21, likes: 55, note: "夏のアフタヌーンティー特集（桃とすもも、ネコのクッキー）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-04
+  note: "Googleマップのピン（place_id 1451082049723635、名称「Pomelo」、倉敷市東町2-24、営業中、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。2026-01-15に東町へ移転しグランドオープン（2025年までは西中新田467-11の「IRODORI CAFE 花音」内で水曜限定の間借り営業）。関連投稿は現店舗（移転後）の投稿に限定し、移転前の投稿と複数店まとめ投稿は除外。プール記載の「@hiroko3166 440いいね」は同アカウントの全投稿376件を全文検索しても見つからず不採用。火曜日は東町店舗ではなく西中新田での間借り営業のため、公式bioとplacesの営業日が一致。公式ストーリーは2026-12-04当日も更新あり営業継続。"

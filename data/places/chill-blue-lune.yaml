@@ -1,0 +1,47 @@
+slug: chill-blue-lune
+name: CHILL BLUE Luné
+kind: shop
+tags: [カフェ, 夜カフェ, アサイーボウル]
+area: { prefecture: 鳥取県, label: 鳥取市・弥生町 }
+summary: 鳥取駅前に2026年1月にオープンした夜カフェ。アサイーボウル、焼きたてクロッフル、バスクチーズケーキが名物で、韓国っぽい淡色の店内でゆったり過ごせる。テイクアウトやデリバリーにも対応する。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DTwIDTFEwNx/"
+  author: "@tottorizumu"
+maps_url: "https://www.google.com/maps/search/?api=1&query=CHILL+BLUE+Lun%C3%A9+%E9%B3%A5%E5%8F%96%E5%B8%82%E5%BC%A5%E7%94%9F%E7%94%BA325"
+featured: false
+status: active
+added_at: 2026-12-04
+
+official:
+  instagram: "@chillbluelune"
+  instagram_url: "https://www.instagram.com/chillbluelune"
+
+highlights:
+  - アサイーボウル
+  - 焼きたてクロッフル
+  - バスクチーズケーキ
+  - 夜カフェ
+  - 韓国っぽい淡色空間
+  - テイクアウト可
+
+related_posts:
+  captured_at: 2026-12-04
+  found_count: 15
+  items:
+    - { post_url: "https://www.instagram.com/p/DTwIDTFEwNx/", author: "@tottorizumu", posted_at: 2026-01-21, likes: 523, note: "夜カフェ誕生の紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DTeBCGCE4yc/", author: "@tottori.gc_k3588", posted_at: 2026-01-14, likes: 433, note: "グランドオープン当日の紹介（住所・営業時間・クロッフルを明記）" }
+    - { post_url: "https://www.instagram.com/reel/DU-VN4EkuJA/", author: "@nana.media0330", posted_at: 2026-02-20, likes: 388, note: "na-naによる新店リール（アサイーボウルとおしゃれな店内）" }
+    - { post_url: "https://www.instagram.com/p/DWX0Vfwijwu/", author: "@tj_lazuda", posted_at: 2026-03-27, likes: 275, note: "ラズダによる紹介（淡色空間・アサイーボウル・焼きたてクロッフル）" }
+    - { post_url: "https://www.instagram.com/reel/DUnNZ5mEggA/", author: "@tottori_lovers", posted_at: 2026-02-11, likes: 197, note: "若桜街道沿いの夜カフェ紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DUm6PvHE9uD/", author: "@tottori.gc_k3588", posted_at: 2026-02-11, likes: 160, note: "バレンタイン限定スイーツの紹介" }
+    - { post_url: "https://www.instagram.com/p/DZSSUlrpmJI/", author: "@tottori_sandstorm", posted_at: 2026-06-07, likes: 152, note: "カフェオレとバスクチーズケーキの夜カフェ訪問記" }
+    - { post_url: "https://www.instagram.com/reel/DUk1J8oE3fx/", author: "@tottori.gc_k3588", posted_at: 2026-02-10, likes: 98, note: "バレンタイン限定スモアココアとチョコバスクのリール" }
+    - { post_url: "https://www.instagram.com/p/DWB5DRQE5Ea/", author: "@sak_n02", posted_at: 2026-03-18, likes: 76, note: "オリジナルボウルとクロッフルの訪問記" }
+    - { post_url: "https://www.instagram.com/p/DWlYaIeFdzj/", author: "@sanin_cafe_trip", posted_at: 2026-04-01, likes: 75, note: "韓国っぽい淡色空間・デート向け夜カフェの紹介" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-04
+  note: "Googleマップのピン（place_id 2444402946053876、名称「CHILL BLUE Luné」、鳥取市弥生町325、営業中、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。同系列の別店「Chill Blue」（シーシャラウンジ、弥生町265、place_id 1220037452128407）とは住所・業態・営業時間が異なり、対象投稿はすべて弥生町325の夜カフェを指すことを確認。プールの出典候補（@ogaharu.0106124 のリール、41いいね）は直接確認したところ紹介対象が別店 @kazycoffee だったため出典を @tottorizumu の投稿（523いいね）に差し替え。@tottori.gc_k3588 の3件（433／160／98いいね）はInstagram CLIでいいね数が取得できず（likes null）、social.searchの投稿URL直接照会で確認した値。バレンタイン限定メニューは2026-02-28で終了済み。公式は2026-11-26に投稿、2026-12-03にストーリー更新あり営業継続。"

@@ -1,0 +1,51 @@
+slug: izumo-hinomisaki-lighthouse
+name: 出雲日御碕灯台
+kind: spot
+tags: [灯台, 絶景, 夕日, 重要文化財]
+area: { prefecture: 島根県, label: 出雲市・大社町日御碕 }
+summary: 日本一の高さを誇る白亜の石造灯台。163段の螺旋階段を登ると日本海の絶景が広がり、夕日の聖地としても知られる。1903年に初点灯し、国の重要文化財に指定されている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DIvjgkYJC2R/"
+  author: "@shimane_trip_"
+maps_url: "https://www.google.com/maps/search/?api=1&query=%E5%87%BA%E9%9B%B2%E6%97%A5%E5%BE%A1%E7%A2%95%E7%81%AF%E5%8F%B0+%E5%87%BA%E9%9B%B2%E5%B8%82%E5%A4%A7%E7%A4%BE%E7%94%BA%E6%97%A5%E5%BE%A1%E7%A2%95"
+featured: false
+status: active
+added_at: 2026-12-04
+
+official:
+  website: "https://www.tokokai.org/tourlight/tourlight12/"
+  website_label: 燈光会（参観灯台の案内）
+
+highlights:
+  - 日本一の高さの石造灯台
+  - 白亜の石造灯台
+  - 世界灯台100選
+  - 国の重要文化財
+  - 163段の螺旋階段
+  - 日本海の絶景
+  - 夕日の聖地
+
+notices:
+  - { date: "2026-12-04", text: "参観は昼12:00〜13:00休業あり（2026年3月1日から。燈光会公式ページより）。" }
+
+related_posts:
+  captured_at: 2026-12-04
+  found_count: 12
+  items:
+    - { post_url: "https://www.instagram.com/reel/DTgn7CtE-x-/", author: "@jakusui63", posted_at: 2026-01-14, likes: 1294, note: "160段の螺旋階段を登り、日御碕の夕暮れと断崖の絶景を紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DGGDBPiPttT/", author: "@88san", posted_at: 2025-02-15, likes: 461, note: "断崖にそびえる白亜の石造灯台のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DLzBPW2xIVl/", author: "@izumo_in_english", posted_at: 2025-07-06, likes: 342, note: "夜・夕暮れの灯台を巡るカルーセル（出雲観光協会の公式英語アカウント）" }
+    - { post_url: "https://www.instagram.com/p/DL2DMcESZB5/", author: "@snow.drop03210204", posted_at: 2025-07-08, likes: 250, note: "晴天の灯台を低アングルで撮ったカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DdbN25RRRcK/", author: "@sora1965sep", posted_at: 2026-09-18, likes: 223, note: "石造り日本一の高さを誇る白亜の灯台の見上げ写真" }
+    - { post_url: "https://www.instagram.com/p/DHa1YdrvY0G/", author: "@mrlonely783", posted_at: 2025-03-20, likes: 213, note: "マジックアワーに映える白亜の灯台" }
+    - { post_url: "https://www.instagram.com/reel/DNyTHQz5BiV/", author: "@runawayfree.1228", posted_at: 2025-08-25, likes: 173, note: "灯台と天の川の夜景写真" }
+    - { post_url: "https://www.instagram.com/p/DJtN5lAySzd/", author: "@ads_yonago", posted_at: 2025-05-16, likes: 156, note: "青空にそびえる白亜の灯台の低アングル写真" }
+    - { post_url: "https://www.instagram.com/p/DcAUxL8mv72/", author: "@olumel_photo", posted_at: 2026-08-13, likes: 144, note: "島根半島最西端の灯台訪問カルーセル（螺旋階段・半島の眺望）" }
+    - { post_url: "https://www.instagram.com/p/DOLay8BEuSo/", author: "@sunset20621", posted_at: 2025-09-04, likes: 125, note: "岩礁の岬に立つ白亜の灯台の広角写真" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-04
+  note: "Googleマップのピン（place_id 975287510371073、名称「Izumo Hinomisaki Lighthouse」、出雲市大社町日御碕1478、営業中、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。出典投稿の住所と一致。千葉県・犬吠埼灯台の投稿は同名の別灯台として除外。出典投稿（2025-04-22）の参観時間「9:00〜16:30」は古く、現在は昼12:00〜13:00休業のためサイト側では参観時間を保持せず notices にのみ記載。参観寄付金300円は出典投稿と燈光会公式ページで一致。@azuanzu_mama のリール（検索表示で約1,100いいね）は直接確認でいいね数が非表示のため関連投稿には不採用。"
