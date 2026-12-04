@@ -12,6 +12,11 @@
    パーセントエンコード済みでも生の日本語でも正しく表示されるための検証。
 3. data/places/*.yaml の maps_url がすべて query パラメータを持ち、
    デコードすると空でない文字列になること。
+4. data/accounts/*.yaml の構造: ファイル名と username の一致、
+   popular_posts が3件以内・likes 降順・captured_at 付きであること、
+   post_url が Instagram の投稿URL形式であること。
+   （著者本人かどうかの照合は認証が要るため CI ではできない。
+   そちらは scripts/check_accounts.py を日次・月次ジョブ側で実行する）
 
 終了コード: 問題があれば 1、なければ 0。
 """
@@ -71,12 +76,37 @@ def main() -> int:
         if not q.strip():
             problems.append(f"maps_url の query が空: {y.name}")
 
+    # 4) 情報源アカウントYAMLの構造検査
+    accounts = 0
+    for y in sorted((root / "data" / "accounts").glob("*.yaml")):
+        accounts += 1
+        text = y.read_text(encoding="utf-8")
+        m = re.search(r"^username:\s*(\S+)", text, re.M)
+        if not m or m.group(1) != y.stem:
+            problems.append(f"アカウントのファイル名と username が不一致: {y.name}")
+            continue
+        pm = re.search(r"^popular_posts:\n((?:[ ].*\n?)+)", text, re.M)
+        if not pm:
+            continue
+        block = pm.group(1)
+        if not re.search(r'captured_at:\s*"?\d{4}-\d{2}-\d{2}"?', block):
+            problems.append(f"popular_posts に captured_at がない: {y.name}")
+        urls = re.findall(r"post_url:\s*(\S+)", block)
+        likes = [int(x) for x in re.findall(r"likes:\s*(\d+)", block)]
+        if len(urls) > 3:
+            problems.append(f"popular_posts が3件を超えている: {y.name} ({len(urls)}件)")
+        for u in urls:
+            if not re.match(r"https://www\.instagram\.com/(p|reel)/[\w-]+/$", u):
+                problems.append(f"post_url の形式が不正: {y.name} {u}")
+        if likes != sorted(likes, reverse=True):
+            problems.append(f"popular_posts が likes 降順でない: {y.name}")
+
     if problems:
         print(f"NG: {len(problems)} 件の問題")
         for p in problems:
             print(f" - {p}")
         return 1
-    print(f"OK: HTML {len(html_files)} 件 / マップ埋め込み {checked} 件を検査")
+    print(f"OK: HTML {len(html_files)} 件 / マップ埋め込み {checked} 件 / アカウント {accounts} 件を検査")
     return 0
 
 

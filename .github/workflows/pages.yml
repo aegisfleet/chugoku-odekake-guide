@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       - name: Install Hugo (extended, pinned + checksum)
         run: |
@@ -32,6 +34,9 @@ jobs:
 
       - name: Validate built site (links / map embeds)
         run: python3 scripts/check_site.py public
+
+      - name: Require author-check refresh when popular_posts change
+        run: python3 scripts/check_accounts_diff.py "${{ github.event.before }}"
 
       - name: Setup Pages
         uses: actions/configure-pages@v6
