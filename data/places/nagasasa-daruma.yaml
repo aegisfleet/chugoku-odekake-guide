@@ -1,0 +1,42 @@
+slug: nagasasa-daruma
+name: 手打ち蕎麦 長笹達磨
+kind: shop
+tags: [そば, 手打ちそば, ランチ]
+area: { prefecture: 広島県, label: 山県郡北広島町・長笹 }
+summary: 「そば打ちの神様」と呼ばれた高橋邦弘名人の弟子・中川さんが技を受け継ぎ、2026年11月28日に北広島町長笹に開いた手打ち蕎麦の店。名人が営み、2015年に閉店した伝説の店「達磨」の系譜を継ぐ一軒で、冷たいせいろそばと温かいかけそばの両方が楽しめる。宿泊施設「長笹 樂山」と同じ敷地にある。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DgQ0znezR3Z/"
+  author: "@aiiro_hiroshima"
+maps_url: "https://www.google.com/maps/search/?api=1&query=手打ち蕎麦+長笹達磨+北広島町長笹"
+featured: false
+status: active
+added_at: 2026-12-05
+
+official:
+  instagram: "@nagasasa_daruma"
+  instagram_url: "https://www.instagram.com/nagasasa_daruma/"
+
+highlights:
+  - 高橋名人の弟子が打つ手打ちそば
+  - せいろそば
+  - 温かいかけそば
+  - 鴨せいろ・鴨南蛮
+  - 天ぷら盛り合わせ
+
+related_posts:
+  captured_at: 2026-12-05
+  found_count: 21
+  items:
+    - { post_url: "https://www.instagram.com/reel/DgQ0znezR3Z/", author: "@aiiro_hiroshima", posted_at: 2026-11-27, likes: 928, note: "開店を伝える訪問リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DgMvvnFtElW/", author: "@hiroshima_grmzn", posted_at: 2026-11-26, likes: 767, note: "店舗情報とあわせて紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DgPOaq8SnRn/", author: "@sui_hiroshimagourmet", posted_at: 2026-11-27, likes: 624, note: "蕎麦打ちの様子とメニューを紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DgSDIvazp9s/", author: "@seina_meshi", posted_at: 2026-11-28, likes: 554, note: "開店日に訪れた訪問リール" }
+    - { post_url: "https://www.instagram.com/reel/DgR9BQWhhzL/", author: "@yuta_hiroshima_gourmet", posted_at: 2026-11-28, likes: 529, note: "かけそばを紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DgFaVvLSc-O/", author: "@nagasasa_daruma", posted_at: 2026-11-23, likes: 181, note: "公式のプレオープン告知リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-05
+  note: "出典キャプションの住所（山県郡北広島町長笹10636-1）・電話（0826-85-0770）が、同住所の宿泊施設「長笹 樂山」（place_id 920560546487822）の登録情報と一致し、タグ付け位置も樂山だった。西日本ウォーカーの開店記事でも2026-11-28グランドオープンを確認。公式Instagram @nagasasa_daruma（フォロワー1,653、公開、開店告知あり）を確認。高橋名人の旧店「達磨 雪花山房」（長笹636-1）は2015年に閉店し大分へ移転した別店舗で、本店はその系譜を受け継ぐ新店。関連投稿は全件キャプションで本店の内容を確認済み（近隣の別そば店の投稿は除外）。"
