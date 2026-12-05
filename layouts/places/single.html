@@ -199,12 +199,13 @@
       {{ $u := urls.Parse . }}
       {{ $q := $u.Query.Get "query" }}
       {{ if not $q }}{{ $q = replaceRE "\\+" " " (replaceRE "^.*[?&]query=" "" .) }}{{ end }}
+      {{ $cid := $p.maps_cid | default "" }}
       <section class="side-card side-card--map">
         <div class="side-map-head">
           <h2 class="side-card-title">アクセスマップ</h2>
           <span>{{ $p.area.label }}周辺</span>
         </div>
-        <iframe class="map-embed" src="https://maps.google.com/maps?q={{ $q }}&z=16&output=embed" loading="lazy" title="{{ $p.name }}の地図" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe class="map-embed" src="https://maps.google.com/maps?q={{ $q }}&z=16&output=embed{{ if $cid }}&cid={{ $cid }}{{ end }}" loading="lazy" title="{{ $p.name }}の地図" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
         <p class="note">地図はGoogleマップの埋め込み表示です。住所・営業時間などの最新情報はマップ側でご確認ください。</p>
         <a class="side-map-link" href="{{ . }}" rel="noopener" target="_blank">フルスクリーンマップで開く</a>
       </section>

@@ -79,6 +79,9 @@ def main() -> int:
         q = qs.get("query", [""])[0]
         if not q.strip():
             problems.append(f"maps_url の query が空: {y.name}")
+        cm = re.search(r'^maps_cid:\s*"?(\S+?)"?\s*$', y.read_text(encoding="utf-8"), re.M)
+        if cm and not cm.group(1).isdigit():
+            problems.append(f"maps_cid が数値でない: {y.name}")
 
     # 4) 情報源アカウントYAMLの構造検査
     accounts = 0
