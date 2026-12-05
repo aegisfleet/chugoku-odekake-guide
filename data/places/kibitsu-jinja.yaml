@@ -1,0 +1,47 @@
+slug: kibitsu-jinja
+name: 吉備津神社
+kind: spot
+tags: [神社, 国宝, 桃太郎伝説, 廻廊, 御朱印]
+area: { prefecture: 岡山県, label: 岡山市北区 }
+summary: 国宝の本殿・拝殿と、本殿から続く長い木造の廻廊で知られる備中国一宮。桃太郎伝説のモデルとされる吉備津彦命を祀り、桃をかたどったおみくじや御守も頒布されている。吉備津駅から徒歩約10分。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DEtnQG5TihE/"
+  author: "@jinja.travelers"
+maps_url: "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E5%82%99%E6%B4%A5%E7%A5%9E%E7%A4%BE+%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA"
+featured: false
+status: active
+added_at: 2026-12-05
+
+official:
+  instagram: "@kibitsujinja"
+  instagram_url: "https://www.instagram.com/kibitsujinja/"
+  website: "http://www.kibitujinja.com/"
+  website_label: 公式サイト
+
+highlights:
+  - 国宝の本殿・拝殿
+  - 長い木造の廻廊
+  - 桃太郎伝説ゆかりの地
+  - 桃のおみくじ・御守
+  - 御朱印
+
+related_posts:
+  captured_at: 2026-12-05
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/reel/DHN-BRoPTU7/", author: "@masafilm_jp", posted_at: 2025-03-15, likes: 810, note: "廻廊と本殿を巡る映像リール（いいね数は検索表示値のため概数）" }
+    - { post_url: "https://www.instagram.com/reel/DKEBXXxTRdh/", author: "@happy_red_seal", posted_at: 2025-05-24, likes: 567, note: "提灯と廻廊、御朱印を紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DEtnQG5TihE/", author: "@jinja.travelers", posted_at: 2025-01-11, likes: 543, note: "廻廊・御朱印・御守を紹介するカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DMgoNdRT1cd/", author: "@mamico0527", posted_at: 2025-07-24, likes: 233, note: "廻廊を中心とした参拝カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DPQz1tXE6Z0/", author: "@chika_s228", posted_at: 2025-10-01, likes: 160, note: "境内と御朱印を紹介するカルーセル（いいね数は検索表示値のため概数）" }
+    - { post_url: "https://www.instagram.com/p/DN2uhlL3vPa/", author: "@aki.dsj", posted_at: 2025-08-27, likes: 142, note: "本殿・廻廊・祈りのトンネルを紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DRW2HKkE6Lc/", author: "@yuki_takami", posted_at: 2025-11-22, likes: 86, note: "夜間ライトアップされた本殿の写真" }
+    - { post_url: "https://www.instagram.com/p/DRbtPYlCTL7/", author: "@nonomama929", posted_at: 2025-11-24, likes: 14, note: "本殿・拝殿再建600年を伝えるカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DK9EmeRpdb9/", author: "@yuya.okayama", posted_at: 2025-06-16, likes: 9, note: "紫陽花シーズンの境内リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-05
+  note: "Googleマップのピン（place_id 1071309817095934、名称「吉備津神社」、岡山市北区吉備津931、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。公式サイトと公式Instagramを確認済み。廻廊の長さは出典投稿では398mとされているが一般には360mとも言われるため、数値はsummary／highlightsに入れていない。同名の別施設との混同なし（備中国一宮の吉備津神社で住所も一致）。@masafilm_jp と @chika_s228 の投稿はInstagram CLIでいいね数が取得できず、いいね数810・160は検索表示値のため概数として採用。@okayama_tw・@okayama_city_kanko（観光当局の公式発信）と @kinto_jp（企業アカウント）は関連投稿から除外。4.7Kいいね表示の1件は検索結果の要約が無関係な食品投稿と混線しており内容を確認できなかったため不採用。"

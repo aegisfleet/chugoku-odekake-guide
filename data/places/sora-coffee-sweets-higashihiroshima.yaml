@@ -1,0 +1,46 @@
+slug: sora-coffee-sweets-higashihiroshima
+name: Sora Coffee & Sweets
+kind: shop
+tags: [カフェ, スイーツ, 古民家カフェ, パフェ]
+area: { prefecture: 広島県, label: 東広島市・西条町 }
+summary: 西条の住宅街にある古民家カフェ。hana cafe の姉妹店で同じ敷地内にあり、ケーキにアイスや焼き菓子、フルーツを添えた盛り合わせプレートや季節のパフェが人気。木の温もりを感じる落ち着いた店内で、2022年11月にオープンした。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DQXgiB_Ew2m/"
+  author: "@gourmet_robin"
+maps_url: "https://www.google.com/maps/search/?api=1&query=Sora+Coffee+%26+Sweets+%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82%E8%A5%BF%E6%9D%A1%E7%94%BA%E5%BE%A1%E8%96%97%E5%AE%87865-2"
+featured: false
+status: active
+added_at: 2026-12-05
+
+official:
+  instagram: "@sora_cs.2022"
+  instagram_url: "https://www.instagram.com/sora_cs.2022/"
+
+highlights:
+  - 盛り合わせプレート
+  - 季節のパフェ
+  - いちごのロールケーキ
+  - プリン
+  - 焼き菓子
+  - ショーケースのケーキ
+
+related_posts:
+  captured_at: 2026-12-05
+  found_count: 26
+  items:
+    - { post_url: "https://www.instagram.com/reel/DQXgiB_Ew2m/", author: "@gourmet_robin", posted_at: 2025-10-28, likes: 718, note: "盛り合わせプレートとカフェラテ、落ち着いた店内の紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DV50xDhAZtV/", author: "@and_foto_", posted_at: 2026-03-15, likes: 338, note: "いちごのロールケーキとコーヒー、焼き菓子の棚の紹介" }
+    - { post_url: "https://www.instagram.com/p/DGkQkRlSTmX/", author: "@kuishinbou_chan_k", posted_at: 2025-02-26, likes: 250, note: "抹茶プリンのアフォガードやショーケースのケーキ類の紹介（いいね数は検索表示値のため概数）" }
+    - { post_url: "https://www.instagram.com/reel/DI51_59SZml/", author: "@yurpon", posted_at: 2025-04-26, likes: 200, note: "いちごのロールケーキやパフェ、和室を改装した店内の紹介（いいね数は検索表示値のため概数）" }
+    - { post_url: "https://www.instagram.com/p/DThyAzPCcD5/", author: "@oishiii_pakupaku", posted_at: 2026-01-15, likes: 165, note: "いちごタルトとアイスコーヒー、焼き菓子の棚の紹介" }
+    - { post_url: "https://www.instagram.com/p/DRbSMVQCW62/", author: "@chiduru_drops", posted_at: 2025-11-23, likes: 130, note: "3周年記念のロールケーキと焼き菓子、割引クーポンの紹介" }
+    - { post_url: "https://www.instagram.com/p/DESDUBBS-3o/", author: "@mika_gourmet_1201", posted_at: 2025-01-01, likes: 122, note: "シャインマスカットのパフェとパンナコッタドリンクの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DO-tRM2E570/", author: "@hiroshimakara_odekake", posted_at: 2025-09-24, likes: 91, note: "プリンアラモードのパフェと古民家の店内の紹介" }
+    - { post_url: "https://www.instagram.com/p/Dfy_S-Pk0oX/", author: "@mii_78_mii", posted_at: 2026-11-16, likes: 87, note: "モンブランロールとチャイラテ、読書のひとときの紹介" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-05
+  note: "Googleマップのピン（place_id 1558977678052237、名称「Sora Coffee & Sweets」、東広島市西条町御薗宇865-2、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。出典キャプションの住所と一致。hana cafe との別店舗の根拠: 公式プロフィール（@sora_cs.2022）のbioに「hanacafe（@hanacafe_2007）の姉妹店で同じ敷地内に店舗を構えています」と明記。電話番号が異なる（Sora 082-496-8192／hana 082-430-5500）。place_id も異なる（Sora 1558977678052237／hana 1435700833603299）。公式は2026-12-02に12月の営業日カレンダーを投稿、2026-12-04のストーリーで当日のケーキメニューを案内し営業継続。@kuishinbou_chan_k と @yurpon の投稿はInstagram CLIでいいね数が取得できず（likes null）、いいね数250・200は検索表示値のため概数として採用。posted_at は instagram-cli の created_at の日付部分で、検索側のUTC時刻とは最大1日ずれる場合がある。"

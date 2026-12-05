@@ -1,0 +1,46 @@
+slug: beppu-benten-pond
+name: 別府弁天池
+kind: spot
+tags: [名水百選, 湧水, パワースポット, 絶景]
+area: { prefecture: 山口県, label: 美祢市・秋芳町別府 }
+summary: 別府厳島神社の境内にある、環境省の日本名水百選に選ばれた湧水池。カルスト台地の地下水が湧き出す透明度の高い水は、光の加減でコバルトブルーやエメラルドグリーンに輝く。水温は年間約14度で、専用の給水所で湧き水を汲むこともできる。隣接する養鱒場ではニジマス釣りも楽しめる。見学無料・年中無休。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DY4OSkGphRQ/"
+  author: "@films_pindy"
+maps_url: "https://www.google.com/maps/search/?api=1&query=%E5%88%A5%E5%BA%9C%E5%BC%81%E5%A4%A9%E6%B1%A0+%E7%BE%8E%E7%A5%A2%E5%B8%82%E7%A7%8B%E8%8A%B3%E7%94%BA%E5%88%A5%E5%BA%9C1591-2"
+maps_cid: "12922280221843237335"
+featured: false
+status: active
+added_at: 2026-12-05
+
+official:
+  website: "https://yamaguchi-tourism.jp/spot/detail_14478.html"
+  website_label: おいでませ山口へ（山口県観光公式）
+
+highlights:
+  - 日本名水百選の湧水
+  - コバルトブルーの池
+  - 給水所で湧き水を汲める
+  - ニジマス釣り（隣接の養鱒場）
+
+related_posts:
+  captured_at: 2026-12-05
+  found_count: 50
+  items:
+    - { post_url: "https://www.instagram.com/reel/DY4OSkGphRQ/", author: "@films_pindy", posted_at: 2026-05-28, likes: 1171, note: "コバルトブルーの池と隣の食堂のニジマス塩焼きを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DPw89H1E4aW/", author: "@tumiki0331", posted_at: 2025-10-13, likes: 1331, note: "名水百選の石碑と赤い橋、池をめぐるカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DQNnQQZEk5w/", author: "@nonrunfami", posted_at: 2025-10-24, likes: 1257, note: "池と弁財天像、紅葉の小川を写した訪問記録" }
+    - { post_url: "https://www.instagram.com/p/DZSvTkjiSTV/", author: "@yoshikawachika_1116", posted_at: 2026-06-07, likes: 815, note: "山口旅行で池を訪ねた記録" }
+    - { post_url: "https://www.instagram.com/p/Dd0-Tk-Cdo5/", author: "@yonechan_man_sukisuki", posted_at: 2026-09-28, likes: 573, note: "湧水量や水深など池の特徴を解説する投稿" }
+    - { post_url: "https://www.instagram.com/reel/DdoKO3sTANE/", author: "@masafilm_jp", posted_at: 2026-09-23, likes: 528, note: "青く澄んだ池の映像リール" }
+    - { post_url: "https://www.instagram.com/p/DMWi_6YJ_km/", author: "@energia.jp", posted_at: 2025-07-20, likes: 431, note: "名水百選の湧水池としての紹介（中国電力の公式アカウントによる紹介投稿）" }
+    - { post_url: "https://www.instagram.com/p/DRJ-XFCEcPc/", author: "@sawaganiwasabi", posted_at: 2025-11-17, likes: 236, note: "名水百選めぐりの訪問記録" }
+    - { post_url: "https://www.instagram.com/p/DarZlXoAYwU/", author: "@do_pri3099", posted_at: 2026-07-11, likes: 72, note: "池と鳥居を写した写真カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DgaR9kzBw8A/", author: "@moto.smiley", posted_at: 2026-12-01, likes: 25, note: "池の写真コラージュのリール（最新の来訪確認）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-05
+  note: "Googleマップの場所ページ「Beppu Benten Pond」（緯度経度 34.2551327, 131.2448656、CID 12922280221843237335＝0xb35529658705a9d7の10進変換）を確認。Metaプレイス「Bentenike Parking Lot」place_id 965487721515749（Active・OPEN・閉店フラグfalse、同敷地）、IGロケーション「別府弁天池」210442885816177。公式ページ（おいでませ山口へ）で年中無休・無料を確認し、最新来訪投稿は2026-12-01。留保2点: (1) 出典投稿キャプションの住所表記は「別府1578」だが、NAVITIME・マピオン・観光公式は「秋芳町別府1591-2」（公式ページ自体は番地なしの「秋芳町別府」）のため、maps_url は1591-2を採用。(2) 山陽小野田市小野田赤崎にも同名「別府弁天池」があるため、美祢市秋芳町別府・別府厳島神社境内であることをもって区別する。@aconowa358 のリール（検索表示720いいね）は post --url の直接照会で likes が取得不可だったため関連投稿から除外。"

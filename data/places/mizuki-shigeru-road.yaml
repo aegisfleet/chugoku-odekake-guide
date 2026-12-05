@@ -1,0 +1,47 @@
+slug: mizuki-shigeru-road
+name: 水木しげるロード
+kind: spot
+tags: [妖怪, 鬼太郎, 商店街, 散策, フォトスポット]
+area: { prefecture: 鳥取県, label: 境港市・大正町 }
+summary: 境港駅から水木しげる記念館まで約800m続く妖怪の通り。『ゲゲゲの鬼太郎』の妖怪たちのブロンズ像が沿道に並び、夜は路面に妖怪の影絵が映し出される。妖怪神社や記念館、土産店も点在し、スタンプラリーをしながら散策できる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DKLhXH5TvTy/"
+  author: "@miyatadai_official"
+maps_url: "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E6%9C%A8%E3%81%97%E3%81%92%E3%82%8B%E3%83%AD%E3%83%BC%E3%83%89+%E5%A2%83%E6%B8%AF%E5%B8%82%E5%A4%A7%E6%AD%A3%E7%94%BA"
+featured: false
+status: active
+added_at: 2026-12-05
+
+official:
+  instagram: "@mizuki.shinkoukai"
+  instagram_url: "https://www.instagram.com/mizuki.shinkoukai/"
+  website: "https://mizuki.sakaiminato.net/road/"
+  website_label: 水木しげるロード公式サイト
+
+highlights:
+  - 妖怪ブロンズ像
+  - 妖怪影絵（夜の路面投影）
+  - 妖怪神社
+  - 水木しげる記念館
+  - 妖怪スタンプラリー
+
+related_posts:
+  captured_at: 2026-12-05
+  found_count: 31
+  items:
+    - { post_url: "https://www.instagram.com/p/DKLhXH5TvTy/", author: "@miyatadai_official", posted_at: 2025-05-28, likes: 1956, note: "GWクルーズ途中下船で訪れたロードの18枚カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DbDZNwWy2zo/", author: "@menchicho", posted_at: 2026-07-21, likes: 237, note: "愛犬と夜の妖怪影絵をめぐるリール" }
+    - { post_url: "https://www.instagram.com/p/DeYXmRNk1DJ/", author: "@chii_cameniko0594", posted_at: 2026-10-12, likes: 101, note: "ぬいぐるみと巡るロードと夜の影絵・妖怪ラテのカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DTjUcKwE1tf/", author: "@daizu_official", posted_at: 2026-01-16, likes: 74, note: "ビーグルと散策するリール（2025-10-27訪問）" }
+    - { post_url: "https://www.instagram.com/p/DVITw0ECSOq/", author: "@travelermizuki", posted_at: 2026-02-24, likes: 68, note: "ロード入口の案内標識の写真" }
+    - { post_url: "https://www.instagram.com/p/DQvRIXcj1fR/", author: "@akimigakidosns", posted_at: 2025-11-07, likes: 36, note: "利用者シェア写真によるロード紹介（目玉おやじ像）" }
+    - { post_url: "https://www.instagram.com/p/DRbAa_6Elg5/", author: "@piyonosuke", posted_at: 2025-11-24, likes: 35, note: "目玉おやじ像の写真" }
+    - { post_url: "https://www.instagram.com/p/DbPmrBuJ5Ar/", author: "@kobesanda_er", posted_at: 2026-07-26, likes: 24, note: "家族旅行で立ち寄った銅像前の写真" }
+    - { post_url: "https://www.instagram.com/p/DLlVCjRTkFt/", author: "@sato2irie", posted_at: 2025-07-01, likes: 11, note: "ロード標識と人物の写真" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-05
+  note: "Googleマップのピン（place_id 915069676144271、Tourist Attraction、opening_status OPEN、is_permanently_closed／is_temporarily_closedはfalse）をplaces CLIで確認。住所は〒684-0004 鳥取県境港市大正町で公式サイトと一致。出典投稿のキャプションに「2025ゴールデンウィークに船内演奏旅行で乗船した【にっぽん丸】…途中下船した境港で訪れた『水木しげるロード』」とあり、エリア・施設の一致を確認。関連投稿の @akimigakidosns は「利用者さんからのシェア写真」の再掲である旨をキャプションに明記（第三者の訪問写真として採用）。@menchicho と @daizu_official は愛犬が主役寄りの内容だが、ロードの影絵・散策が主題のため関連投稿として採用（出典には使わず）。"

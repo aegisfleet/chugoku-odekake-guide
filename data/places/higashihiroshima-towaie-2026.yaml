@@ -1,0 +1,46 @@
+slug: higashihiroshima-towaie-2026
+name: Higashihiroshima トワイエ2026
+kind: event
+tags: [イルミネーション, 冬, 夜景, クリスマス]
+area: { prefecture: 広島県, label: 東広島市・西条中央公園 }
+summary: 東広島ロータリークラブの創立40周年記念事業として、西条中央公園で開かれる冬のイルミネーション。約10万球の光が園内を彩り、青い円すい形のツリーや虹色のアーチ、ハートや天使の羽のオブジェが並ぶ。12月12・13・19日にはクリスマスマーケット、12日と19日には温かいうどんの提供もあり、冬の夜のおでかけにちょうどいい。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DgR68n2D1tT/"
+  author: "@hirosima_ryu"
+maps_url: "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E6%9D%A1%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92+%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82"
+featured: false
+status: active
+added_at: 2026-12-05
+period: { start: 2026-11-27, end: 2027-01-11 }
+
+official:
+  instagram: "@higashihiroshima_towaie"
+  instagram_url: "https://www.instagram.com/higashihiroshima_towaie/"
+  website: "https://higashihiroshima-rc.jp/"
+  website_label: 東広島ロータリークラブ
+
+highlights:
+  - 約10万球の光が彩る園内イルミネーション
+  - 青い光のツリーと虹色のアーチ
+  - 天使の羽やハートのフォトスポット
+  - クリスマスマーケット（12月12・13・19日）
+  - あったかゴチうどん（12月12・19日、各日300食限定）
+
+related_posts:
+  captured_at: 2026-12-05
+  found_count: 8
+  items:
+    - { post_url: "https://www.instagram.com/p/DgR68n2D1tT/", author: "@hirosima_ryu", posted_at: 2026-11-28, likes: 175, note: "点灯式翌日の園内を巡るカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DgZj3-4vLp1/", author: "@hirosima_ryu", posted_at: 2026-12-01, likes: 124, note: "同作者による動画編。園内の光のオブジェを巡る" }
+    - { post_url: "https://www.instagram.com/p/DgPc6vJkrm9/", author: "@hironori.takagaki", posted_at: 2026-11-27, likes: 64, note: "点灯式当日の様子。式典と点灯の瞬間を記録" }
+    - { post_url: "https://www.instagram.com/reel/Dgc0bqJT247/", author: "@tochichi0509", posted_at: 2026-12-02, likes: 28, note: "犬連れの夜散歩。園内のイルミネーションを背景に" }
+    - { post_url: "https://www.instagram.com/p/DgPUNcMkZYQ/", author: "@t.ywazky1", posted_at: 2026-11-27, likes: 7, note: "点灯式当日の園内の様子" }
+    - { post_url: "https://www.instagram.com/reel/DgDA93TKZCq/", author: "@musubi.since2026", posted_at: 2026-11-22, likes: 4, note: "開催告知ポスターの紹介（出店者による投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DgbhOiUBNSr/", author: "@umahiro_umami", posted_at: 2026-12-01, likes: 0, note: "イベントのマスコットによる告知動画" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-05
+  note: "Googleマップのピン（place_id 1229222881386816、名称「西条中央公園」、東広島市西条岡町7、is_permanently_closedはfalse、評価4）をplaces CLIで確認。期間2026-11-27〜2027-01-11は東広島デジタル記事（点灯17時〜21時）と出典投稿のキャプション、ポスター画像の3点一致。クリスマスマーケットは12月12・13・19日、ゴチうどんは12月12・19日。出典投稿のいいね数は social.search では170と表示されたが、instagram-cli の直接照会では175だったため直接照会の175を採用。備北イルミ・ドリミネーション・ポポロとは別イベント。"
