@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>{{ partial "head.html" . }}</head>
+<body>
+{{ partial "header.html" . }}
+{{ $illumi := partial "illumination-data.html" . }}
+
+<section class="illumi-hero">
+  <div class="illumi-hero-inner">
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="{{ site.Home.RelPermalink }}">ホーム</a><span class="breadcrumb-sep">›</span><span>イルミネーション特集</span>
+    </nav>
+    <span class="illumi-eyebrow">Winter Illumination</span>
+    <h1>イルミネーション特集 2026-2027</h1>
+    <p>中国地方5県で開催中・開催予定のイルミネーションとライトアップをまとめました。Instagramの投稿をもとにAIがキュレーションしています。点灯時間や料金などの最新情報は、各スポットのGoogleマップでご確認ください。</p>
+    <div class="illumi-stats">
+      <span class="illumi-stat">開催中<strong>{{ len $illumi.ongoing }}件</strong></span>
+      {{ if $illumi.upcoming }}<span class="illumi-stat">開催予定<strong>{{ len $illumi.upcoming }}件</strong></span>{{ end }}
+      {{ if $illumi.spots }}<span class="illumi-stat">イルミも楽しめるスポット<strong>{{ len $illumi.spots }}件</strong></span>{{ end }}
+    </div>
+  </div>
+</section>
+
+{{ with $illumi.ongoing }}
+<section class="home-section">
+  <div class="section-head">
+    <span class="section-bar section-bar--event"></span>
+    <div><h2>開催中のイルミネーション</h2><p class="section-sub">終了日が近い順に表示しています</p></div>
+    <span class="section-count">{{ len . }}件</span>
+  </div>
+  <div class="grid grid--section">
+    {{ range . }}{{ partial "place-card.html" . }}{{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{ with $illumi.upcoming }}
+<section class="home-section">
+  <div class="section-head">
+    <span class="section-bar section-bar--event"></span>
+    <div><h2>開催予定のイルミネーション</h2><p class="section-sub">開始日が近い順に表示しています</p></div>
+    <span class="section-count">{{ len . }}件</span>
+  </div>
+  <div class="grid grid--section">
+    {{ range . }}{{ partial "place-card.html" . }}{{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{ with $illumi.spots }}
+<section class="home-section">
+  <div class="section-head">
+    <span class="section-bar"></span>
+    <div><h2>イルミネーションも楽しめるスポット</h2><p class="section-sub">通年スポットのうち、冬のライトアップやイルミネーションがある場所</p></div>
+    <span class="section-count">{{ len . }}件</span>
+  </div>
+  <div class="grid grid--section">
+    {{ range . }}{{ partial "place-card.html" . }}{{ end }}
+  </div>
+</section>
+{{ end }}
+
+<section class="home-section">
+  <div class="home-more-wrap">
+    <a class="home-more-btn" href="{{ "search/" | relURL }}?tag={{ "イルミネーション" | urlquery }}">検索ページで「イルミネーション」を絞り込む →</a>
+  </div>
+  <div class="ad-wrap">{{ partial "ad-unit.html" "9785561411" }}</div>
+</section>
+
+{{ partial "footer.html" . }}
+</body>
+</html>

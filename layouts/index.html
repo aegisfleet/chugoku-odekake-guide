@@ -22,6 +22,11 @@
 {{ $ongoing = sort $ongoing "period.end" "asc" }}
 {{ $upcoming = sort $upcoming "period.start" "asc" }}
 {{ $events := $ongoing | append $upcoming }}
+{{ $illumi := partial "illumination-data.html" . }}
+{{ $illumiSlugs := slice }}
+{{ range $illumi.events }}{{ $illumiSlugs = $illumiSlugs | append .slug }}{{ end }}
+{{ $plainEvents := slice }}
+{{ range $events }}{{ if not (in $illumiSlugs .slug) }}{{ $plainEvents = $plainEvents | append . }}{{ end }}{{ end }}
 
 <section class="hero">
   <div class="hero-grid">
@@ -97,7 +102,25 @@
   </div>
 </section>
 
-{{ with $events }}
+{{ with $illumi.events }}
+<section class="home-section">
+  <div class="section-head">
+    <span class="section-bar section-bar--event"></span>
+    <div><h2>イルミネーション特集</h2><p class="section-sub">この冬、中国地方で開催中のライトアップを特設ページにまとめました</p></div>
+    <a class="section-more" href="{{ "illumination/" | relURL }}">特集ページへ ›</a>
+  </div>
+  {{ range first 1 . }}{{ partial "place-feature.html" . }}{{ end }}
+  {{ if gt (len .) 1 }}
+  <div class="grid grid--section">
+    {{ range first 2 (after 1 .) }}{{ partial "place-card.html" . }}{{ end }}
+  </div>
+  {{ end }}
+  <div class="home-more-wrap">
+    <a class="home-more-btn" href="{{ "illumination/" | relURL }}">イルミネーション全{{ len . }}件を特集ページで見る →</a>
+  </div>
+</section>
+{{ end }}
+{{ with $plainEvents }}
 <section class="home-section">
   <div class="section-head">
     <span class="section-bar section-bar--event"></span>
@@ -164,7 +187,9 @@
 </nav>
 <p class="result-count" id="result-count" aria-live="polite" hidden></p>
 <main class="grid" id="places-grid">
-{{ range first 30 (sort $places "added_at" "desc") }}
+{{ $newPlaces := slice }}
+{{ range sort $places "added_at" "desc" }}{{ if not (in $illumiSlugs .slug) }}{{ $newPlaces = $newPlaces | append . }}{{ end }}{{ end }}
+{{ range first 30 $newPlaces }}
   {{ partial "place-card.html" . }}
 {{ end }}
 </main>

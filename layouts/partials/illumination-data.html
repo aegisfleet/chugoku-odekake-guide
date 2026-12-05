@@ -1,0 +1,30 @@
+{{- /* イルミネーション特集の対象データを返す。対象は tags に「イルミネーション」を含むもの。
+       イベントは終了したものを除き、開催中（終了日が近い順）→開催予定（開始日順）。
+       イベント以外のスポットは「イルミネーションも楽しめるスポット」として found_count 順。 */ -}}
+{{- $places := slice }}
+{{- range hugo.Data.places }}{{ $places = $places | append . }}{{ end }}
+{{- $today := partial "jst-today.html" . }}
+{{- $ongoing := slice }}
+{{- $upcoming := slice }}
+{{- $spots := slice }}
+{{- range $places }}
+  {{- $p := . }}
+  {{- if eq .kind "event" }}
+    {{- if in .tags "イルミネーション" }}
+      {{- $start := .period.start | time.AsTime }}
+      {{- $end := .period.end | time.AsTime }}
+      {{- if not ($today.After $end) }}
+        {{- if le $start $today }}{{ $ongoing = $ongoing | append . }}
+        {{- else }}{{ $upcoming = $upcoming | append . }}{{ end }}
+      {{- end }}
+    {{- end }}
+  {{- else }}
+    {{- $hit := false }}
+    {{- range .tags }}{{ if or (eq . "イルミネーション") (strings.Contains . "ライトアップ") }}{{ $hit = true }}{{ end }}{{ end }}
+    {{- if $hit }}{{ $spots = $spots | append $p }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- $ongoing = sort $ongoing "period.end" "asc" }}
+{{- $upcoming = sort $upcoming "period.start" "asc" }}
+{{- $spots = sort $spots "related_posts.found_count" "desc" }}
+{{- return (dict "ongoing" $ongoing "upcoming" $upcoming "events" ($ongoing | append $upcoming) "spots" $spots) }}
