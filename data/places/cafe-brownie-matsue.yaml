@@ -1,0 +1,46 @@
+slug: cafe-brownie-matsue
+name: Cafe Brownie（カフェブラウニー）
+kind: shop
+tags: [カフェ, スイーツ, ハンバーガー]
+area: { prefecture: 島根県, label: 松江市・上乃木 }
+summary: 松江市上乃木にある9席だけの小さなカフェ。島根県産小麦「出雲阿麦」を使った季節のスイーツや焼き菓子と、自家製ハンバーガーが看板で、金曜・土曜は夜まで営業する。ひとりでゆっくり過ごす時間に向いた店。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DeJwP_2lMBw/"
+  author: "@ackey0303"
+maps_url: "https://www.google.com/maps/search/?api=1&query=Cafe+Brownie+松江市上乃木4-8-22"
+featured: false
+status: active
+added_at: 2026-12-06
+
+official:
+  instagram: "@cafe_brownie_"
+  instagram_url: "https://www.instagram.com/cafe_brownie_/"
+  website: "https://cafe-brownie.jp/"
+  website_label: 公式サイト
+
+highlights:
+  - 9席だけの小さな店内でひとり時間を楽しめる
+  - 島根県産小麦「出雲阿麦」で作る季節のスイーツと焼き菓子
+  - 肉球の焼き印が入ったバンズの自家製ハンバーガー
+  - 金曜・土曜は夜まで開く夜カフェ営業
+
+related_posts:
+  captured_at: 2026-12-06
+  found_count: 14
+  items:
+    - { post_url: "https://www.instagram.com/p/Db5p_GFBiPk/", author: "@cafe_brownie_", posted_at: 2026-08-11, likes: 293, note: "公式の店舗外観。赤い日よけと店先の席" }
+    - { post_url: "https://www.instagram.com/p/DMzIDIdBjte/", author: "@cafe_brownie_", posted_at: 2025-08-01, likes: 215, note: "公式のバスク風ベイクドチーズケーキ" }
+    - { post_url: "https://www.instagram.com/p/DeJwP_2lMBw/", author: "@ackey0303", posted_at: 2026-10-06, likes: 165, note: "エッグバーガーの訪問カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Dga4HcmibnH/", author: "@cafe_brownie_", posted_at: 2026-12-02, likes: 136, note: "公式のクリスマスオードブル告知" }
+    - { post_url: "https://www.instagram.com/p/De6jpaaAYwN/", author: "@cafe___m_k", posted_at: 2026-10-25, likes: 131, note: "ケーキとコーヒー、店内・外観の訪問記録" }
+    - { post_url: "https://www.instagram.com/reel/DTelGtBgdpm/", author: "@cafe_brownie_", posted_at: 2026-01-14, likes: 131, note: "公式のいちごシーズン告知リール" }
+    - { post_url: "https://www.instagram.com/reel/DQopOgSgSAO/", author: "@cafe_brownie_", posted_at: 2025-11-04, likes: 127, note: "公式の料理盛り合わせ紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DM42vgehXcP/", author: "@cafe_brownie_", posted_at: 2025-08-03, likes: 122, note: "公式の料理・ドリンク紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DaPbfk6gSPC/", author: "@cafe_brownie_", posted_at: 2026-07-01, likes: 111, note: "公式の7月営業カレンダーと金曜ごはん・パスタ告知" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-06
+  note: "出典キャプション・公式プロフィール・Googleマップのピン住所が松江市上乃木4-8-22で一致。places detailsで閉店フラグ両方false（調査日は日曜定休のためCLOSED表示）。公式の直近投稿は2026-12-02。関連投稿のいいね数は全件投稿URL直接照会値。"

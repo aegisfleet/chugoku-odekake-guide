@@ -1,0 +1,40 @@
+slug: makido-cave
+name: 満奇洞
+kind: spot
+tags: [鍾乳洞, 天然記念物, ライトアップ, 地底湖, 八つ墓村ロケ地]
+area: { prefecture: 岡山県, label: 新見市 }
+summary: 新見市のカルスト台地にある全長約450mの横穴鍾乳洞で、岡山県の天然記念物。歌人・与謝野鉄幹・晶子夫妻が「奇に満ちた洞」と称えたことが名前の由来と伝わる。洞内はカラーLEDでライトアップされ、静かな地底湖の水面に鍾乳石が映り込む光景が見どころ。最奥の「恋人の泉」や赤い竜宮橋など見どころが点在し、映画『八つ墓村』のロケ地としても知られる。洞内は年間を通して15℃前後で、夏は涼しく冬は暖かく感じられる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DWdtxSIAZU5/"
+  author: "@kazuking_shrine"
+maps_url: "https://www.google.com/maps/search/?api=1&query=満奇洞+新見市豊永赤馬2276-2"
+featured: false
+status: active
+added_at: 2026-12-06
+
+official:
+  website: "https://www.city.niimi.okayama.jp/kanko/spot/spot_detail/index/77.html"
+  website_label: "新見市公式観光サイト"
+
+highlights: [カラーLEDライトアップ, 地底湖の水鏡, 恋人の泉, 赤い竜宮橋, 千枚田, 八つ墓村ロケ地]
+
+related_posts:
+  captured_at: 2026-12-06
+  found_count: 40
+  items:
+    - { post_url: "https://www.instagram.com/reel/DWdtxSIAZU5/", author: "@kazuking_shrine", posted_at: 2026-03-29, likes: 1077, note: "洞内のライトアップを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DdvDstCzuKP/", author: "@jin.naturefilm", posted_at: 2026-09-26, likes: 274, note: "千枚田・水鏡・恋人の泉を映すシネマティックなリール" }
+    - { post_url: "https://www.instagram.com/reel/DNIlRLgzvOX/", author: "@fitness_yumi", posted_at: 2025-08-09, likes: 222, note: "真夏に涼を求めて訪れた旅記録リール" }
+    - { post_url: "https://www.instagram.com/p/DFhntz9v_rd/", author: "@__r_grm", posted_at: 2025-02-01, likes: 170, note: "赤い橋と紫のライトアップの風景写真" }
+    - { post_url: "https://www.instagram.com/reel/DdazqQpJr_3/", author: "@zen_culture_hiro", posted_at: 2026-09-18, likes: 154, note: "水鏡に映る洞窟を切り取るリール" }
+    - { post_url: "https://www.instagram.com/reel/Da8ikeAyLXT/", author: "@tadamouichido_channel", posted_at: 2026-07-19, likes: 149, note: "夏の避暑先として紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DNQPse8zynD/", author: "@izukurakomame", posted_at: 2025-08-12, likes: 107, note: "竜宮橋など洞内各所の写真カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DdBt9OnBvcU/", author: "@anpanman2546", posted_at: 2026-09-08, likes: 64, note: "地底の幻想世界を探検するリール" }
+    - { post_url: "https://www.instagram.com/p/DNUDS2kyogOM581d06G_zY-73mnwGWbI7e3frc0/", author: "@maaaaaaya_2468", posted_at: 2025-08-14, likes: 61, note: "恋人の泉や赤い橋を含む訪問カルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-06
+  note: "Googleマップにピンあり（Makidō Cave、新見市豊永赤馬2276-2、Cave/Tourist Attraction、閉業フラグなし）。出典キャプションの住所と一致。岡山観光WEB公式・山陽新聞2026年11月記事で未公開ゾーンツアー「CAVING at 満奇洞」（2026-11-12〜2027-03-14）開催中を確認し営業継続を裏取り。冬季休業なし。関連4件目（170いいね）は直接照会でlikes取得不可のため検索表示値、他は直接照会値。"

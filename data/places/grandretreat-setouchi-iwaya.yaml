@@ -1,0 +1,42 @@
+slug: grandretreat-setouchi-iwaya
+name: グランリトリート瀬戸内岩屋
+kind: stay
+tags: [ヴィラリゾート, オールインクルーシブ, 海が見える宿, プライベートヴィラ]
+area: { prefecture: 山口県, label: 山口市・秋穂二島 }
+summary: 瀬戸内海に面した秋穂の海岸に建つ、1日3組限定のオールインクルーシブ・ヴィラリゾート。全ての客室に海とつながる水盤テラスがあり、食事・飲み物・アクティビティまで宿泊料金に含まれる。夕日を眺めるルーフトップバーや焚火など、静かな海辺でゆっくり過ごすための宿。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DNVhLYUyX1K/"
+  author: "@cube5215"
+maps_url: "https://www.google.com/maps/search/?api=1&query=グランリトリート瀬戸内岩屋+山口市秋穂二島10430-1"
+featured: false
+status: active
+added_at: 2026-12-06
+
+official:
+  instagram: "@grandretreat_setouchi"
+  instagram_url: "https://www.instagram.com/grandretreat_setouchi/"
+  website: "https://www.grandretreat-setouchi.com/"
+  website_label: 公式サイト
+
+highlights: [1日3組限定のプライベートヴィラ, 全室インフィニティテラス, オールインクルーシブ, ルーフトップバー, クラブルーム, 山口県産食材のコース料理]
+
+related_posts:
+  captured_at: 2026-12-06
+  found_count: 30
+  items:
+    - { post_url: "https://www.instagram.com/p/DJbvH9Ty_iW/", author: "@grandretreat_setouchi", posted_at: 2025-05-09, likes: 77, note: "ルーフトップバーから眺める海・夕空・星空のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DIdN5MGSXW1/", author: "@grandretreat_setouchi", posted_at: 2025-04-15, likes: 50, note: "リビングから望む瀬戸内海と水盤の眺め" }
+    - { post_url: "https://www.instagram.com/p/DLT1BgrvsV2/", author: "@grandretreat_setouchi", posted_at: 2025-06-25, likes: 42, note: "コンクリート造の建物外観" }
+    - { post_url: "https://www.instagram.com/p/DIdPvE5yNlb/", author: "@grandretreat_setouchi", posted_at: 2025-04-15, likes: 41, note: "オーガニックアメニティと大型浴室のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/Df9jX73n2sT/", author: "@grandretreat_setouchi", posted_at: 2026-11-20, likes: 37, note: "チェックインから夜までの過ごし方を紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DIdO3-USrCF/", author: "@grandretreat_setouchi", posted_at: 2025-04-15, likes: 37, note: "海を眺めながら飲食できるクラブルームのカルーセル" }
+    - { post_url: "https://www.instagram.com/p/Dfy6x3lszRC/", author: "@grandretreat_setouchi", posted_at: 2026-11-16, likes: 29, note: "夕食コースの一皿（リゾット）" }
+    - { post_url: "https://www.instagram.com/p/DIdM1z7yaOA/", author: "@grandretreat_setouchi", posted_at: 2025-04-15, likes: 29, note: "プールデッキに面した客室の眺め" }
+    - { post_url: "https://www.instagram.com/p/DNVhLYUyX1K/", author: "@cube5215", posted_at: 2025-08-14, likes: 10, note: "海に面した建物外観の写真（出典投稿）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-06
+  note: "Googleマップのピン（place_id 1653502682752261、山口市秋穂二島10430-1、閉店フラグ両方false）をplaces CLIで確認。公式Instagramプロフィールの住所・公式サイトURLとも一致。公式の最新投稿は2026-12-05で営業継続。出典は第三者 @cube5215 の外観写真1枚のみで、宿泊・客室・食事の描写はない。関連投稿のいいね数は全件2026-12-06に投稿URL直接照会で確認。"

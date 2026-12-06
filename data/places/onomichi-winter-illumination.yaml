@@ -1,0 +1,47 @@
+slug: onomichi-winter-illumination
+name: おのみちウィンターイルミネーション
+kind: event
+tags: [イルミネーション, 冬, 夜景, 桜色の光]
+area: { prefecture: 広島県, label: 尾道市・尾道駅前緑地／黒崎水路 }
+summary: JR尾道駅前の緑地と東尾道駅近くの黒崎水路、2か所で開かれる冬のイルミネーション。駅前では桜並木が桜色の光に包まれ、冬に夜桜が咲いたような景色が尾道水道沿いに広がる。黒崎水路では暖かな色合いの光のオブジェが遊歩道を彩り、どちらも日没から21時まで無料で楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DgaEzjKoFVv/"
+  author: "@hirokaz9"
+maps_url: "https://www.google.com/maps/search/?api=1&query=尾道駅前緑地+広島県尾道市東御所町8"
+featured: false
+status: active
+added_at: 2026-12-06
+period: { start: 2026-12-01, end: 2027-02-28 }
+
+official:
+  instagram: "@ononavi_japan"
+  instagram_url: "https://www.instagram.com/ononavi_japan/"
+  website: "https://syamanami.jp/event/detail.php?id=4542"
+  website_label: イベント情報（しゃまなみ／尾道観光協会）
+
+highlights:
+  - 尾道駅前緑地の桜色に光る並木「おのみち冬桜イルミネーション」
+  - 黒崎水路の暖かな「ひかりのオブジェ」（東尾道駅から徒歩1分）
+  - 日没から21時まで点灯・観覧無料
+  - 尾道水道と対岸のクレーンを背景にした水辺の夜景
+
+related_posts:
+  captured_at: 2026-12-06
+  found_count: 12
+  items:
+    - { post_url: "https://www.instagram.com/p/DgaEzjKoFVv/", author: "@hirokaz9", posted_at: 2026-12-01, likes: 184, note: "点灯初日の駅前緑地。桜色の並木と尾道水道の夕景〜夜景カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DDTKPkDT7FO/", author: "@takahito_1207", posted_at: 2024-12-08, likes: 122, note: "海岸通りのイルミネーションを背景にした愛車写真" }
+    - { post_url: "https://www.instagram.com/reel/DSILOllgX_R/", author: "@balloonshop_bunbun", posted_at: 2025-12-12, likes: 112, note: "着ぐるみバルーンのサンタと駅前ウッドデッキの桜色イルミ" }
+    - { post_url: "https://www.instagram.com/p/Dgkdqk2oG27/", author: "@hirokaz9", posted_at: 2026-12-05, likes: 106, note: "雨上がりの駅前イルミを歩く様子。位置タグは尾道駅前ウッドデッキ" }
+    - { post_url: "https://www.instagram.com/reel/DSdxNtqEuMv/", author: "@kawakunsan", posted_at: 2025-12-20, likes: 59, note: "海岸通りのイルミネーションを巡る動画" }
+    - { post_url: "https://www.instagram.com/p/DSY1KK5DxUz/", author: "@a_k_i_2525", posted_at: 2025-12-18, likes: 44, note: "駅前から市役所方向へ、ピンク色の桜並木沿いの散策" }
+    - { post_url: "https://www.instagram.com/p/DSKH6TMlVds/", author: "@yoshikokeima", posted_at: 2025-12-12, likes: 34, note: "駅前デッキの冬桜イルミネーション紹介（地元商店による投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DD-pDMZS1LU/", author: "@nihonisan_onomichi", posted_at: 2024-12-25, likes: 19, note: "日本遺産・尾道市公式によるイベント紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DEcOGmJvjTY/", author: "@23zgg3s", posted_at: 2025-01-05, likes: 15, note: "駅近くのイルミネーションと対岸クレーンの夜景" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-06
+  note: "期間2026-12-01〜2027-02-28・日没〜21時・無料、会場は尾道駅前緑地（東御所町8）と黒崎水路（高須町4735-2付近）をしゃまなみイベントページ（尾道観光協会おのなび引用、id=4542）で確認。2025-26年版は別ID（id=4080）。ピンはlocal-search/placesで「尾道駅前」（place_id 2413479535525936）と「黒崎憩いの遊歩道」（place_id 7734692526552895）を確認。出典は点灯初日2026-12-01。いいね数は全件直接照会値。関連投稿には過年度分を含む。"

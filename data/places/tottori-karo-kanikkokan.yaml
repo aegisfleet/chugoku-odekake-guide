@@ -1,0 +1,42 @@
+slug: tottori-karo-kanikkokan
+name: 鳥取県立とっとり賀露かにっこ館
+kind: activity
+tags: [水族館, 体験, 子連れ, カニ]
+area: { prefecture: 鳥取県, label: 鳥取市・賀露 }
+summary: 賀露港のそばにある、入館無料の小さな水族館。松葉がにやタカアシガニなどカニの展示を中心に、魚へのえさやりや生き物に触れる体験、季節の工作イベントも行われ、雨の日でも子どもと楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DNeHIgnzI1M/"
+  author: "@shinichi0401"
+maps_url: "https://www.google.com/maps/search/?api=1&query=鳥取県立とっとり賀露かにっこ館+鳥取市賀露町西3-27-2"
+featured: false
+status: active
+added_at: 2026-12-06
+
+official:
+  instagram: "@kanikkokan_official"
+  instagram_url: "https://www.instagram.com/kanikkokan_official/"
+  website: "https://kanikko.jp/"
+  website_label: 公式サイト
+
+highlights: [入館無料, 松葉がに・タカアシガニの展示, えさやり体験, 生き物タッチング, 季節の工作イベント]
+
+related_posts:
+  captured_at: 2026-12-06
+  found_count: 40
+  items:
+    - { post_url: "https://www.instagram.com/p/DNeHIgnzI1M/", author: "@shinichi0401", posted_at: 2025-08-17, likes: 476, note: "無料の小さな水族館として館内の魚たちを紹介するカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DNkQ9wmAun5/", author: "@ta1010da", posted_at: 2025-08-20, likes: 423, note: "かろいち隣接の立地とえさやり体験を紹介する家族訪問の投稿" }
+    - { post_url: "https://www.instagram.com/reel/DHYAdiipPZv/", author: "@sanin_kitakinki", posted_at: 2025-03-19, likes: 404, note: "入館無料の子連れスポットとして館内体験を紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DNy3kDrJ6kS/", author: "@mlaalm88", posted_at: 2025-08-26, likes: 325, note: "松葉ガニ展示とタッチングプール、えさやり体験を紹介する投稿" }
+    - { post_url: "https://www.instagram.com/p/DNIABtxPfZX/", author: "@kanikkokan_official", posted_at: 2025-08-09, likes: 135, note: "屋外プール開設を知らせる公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DOZ8NamD_ln/", author: "@kanikkokan_official", posted_at: 2025-09-10, likes: 70, note: "館内工事に伴うえさやり・タイドプール休止を知らせる公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DfnZoeWk13V/", author: "@matsuekankoumomoen", posted_at: 2026-11-11, likes: 61, note: "入館無料だったと伝える訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DdydBDBDCth/", author: "@kanikkokan_official", posted_at: 2026-09-27, likes: 52, note: "かにっこマルシェ開催を知らせる公式投稿" }
+    - { post_url: "https://www.instagram.com/p/Dc-9D2BCCWp/", author: "@kanikkokan_official", posted_at: 2026-09-07, likes: 48, note: "秋のえさやり・タッチング等イベント案内の公式投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-06
+  note: "Googleマップにピンあり（Tottori Karo Crab Aquarium、鳥取市賀露町西3丁目27-2、閉業フラグ両方false）。公式Instagram @kanikkokan_official が2026-12-06当日も投稿し、公式サイトに12月・1月のイベント掲載あり。冬季休業なし。いいね数は全件直接照会値。"
