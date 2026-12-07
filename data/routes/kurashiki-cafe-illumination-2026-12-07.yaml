@@ -1,0 +1,25 @@
+slug: kurashiki-cafe-illumination-2026-12-07
+title: 倉敷美観地区カフェ巡りと冬のイルミネーション
+theme: 今週のおすすめ観光ルート
+area:
+  prefecture: 岡山県
+  label: 倉敷市
+week_of: 2026-12-07
+transport: walking
+intro: 白壁の町並みが残る美観地区を歩きながら、町家カフェとスイーツのお店を巡る日帰りコースです。夕方からは倉敷駅周辺のイルミネーション「くらしき きらめきのみち」で締めくくります。移動はすべて徒歩で、各スポット間は15分ほどです。
+stops:
+  - place: kurashiki-bikan-quarter
+    time: "10:00"
+    note: 倉敷川沿いの白壁の蔵屋敷となまこ壁、柳並木を散策。午前中は人出も少なく、川舟流しを眺めながらゆっくり歩けます。
+  - place: cafe-tsumugu-kurashiki
+    time: "12:00"
+    note: 美観地区・本町の町家風和カフェでおにぎりランチ。中庭を望む席で一息ついて。
+  - place: scarecrow-kurashiki
+    time: "13:30"
+    note: 南町の小さな珈琲とおやつの店へ。マフィンやケーキなどの焼き菓子とラテアートのカフェラテが看板です。
+  - place: pomelo-kurashiki
+    time: "15:00"
+    note: 美観地区はずれのスイーツカフェ。季節の果物を使ったスイーツと、ねこモチーフのスイーツが目印です。
+  - place: kurashiki-kirameki-no-michi
+    time: "17:30"
+    note: 日が落ちたら倉敷駅周辺へ。約15万球のLEDでつなぐ冬のイルミネーション「あなたと 奏でる 光のみち」を楽しんで帰路に。

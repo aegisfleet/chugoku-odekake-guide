@@ -129,6 +129,21 @@ def main() -> int:
         if not (public / "places" / slug / "index.html").exists():
             problems.append(f"スポット詳細ページが生成されていない: /places/{slug}/")
 
+    # 6) 観光ルートYAMLの検査（stops の参照先とページ生成）
+    route_slugs = []
+    routes_dir = root / "data" / "routes"
+    if routes_dir.exists():
+        for y in sorted(routes_dir.glob("*.yaml")):
+            route_slugs.append(y.stem)
+            text = y.read_text(encoding="utf-8")
+            for ref in re.findall(r"^\s+- place:\s*(\S+)", text, re.M):
+                if ref not in place_slugs:
+                    problems.append(f"ルートの参照先スポットが存在しない: {y.name} -> {ref}")
+            if not (public / "routes" / y.stem / "index.html").exists():
+                problems.append(f"ルート詳細ページが生成されていない: /routes/{y.stem}/")
+        if route_slugs and not (public / "routes" / "index.html").exists():
+            problems.append("ルート一覧ページが生成されていない")
+
     if problems:
         print(f"NG: {len(problems)} 件の問題")
         for p in problems:

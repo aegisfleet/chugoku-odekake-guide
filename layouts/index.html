@@ -120,6 +120,21 @@
   </div>
 </section>
 {{ end }}
+{{ $routes := slice }}
+{{ range hugo.Data.routes }}{{ $routes = $routes | append . }}{{ end }}
+{{ $routes = sort $routes "week_of" "desc" }}
+{{ with first 1 $routes }}
+<section class="home-section">
+  <div class="section-head">
+    <span class="section-bar section-bar--grid"></span>
+    <div><h2>今週のおすすめ観光ルート</h2><p class="section-sub">掲載スポットを1日の行程に束ねたモデルコース</p></div>
+    <a class="section-more" href="{{ "routes/" | relURL }}">ルート一覧へ ›</a>
+  </div>
+  <div class="route-grid">
+    {{ range . }}{{ partial "route-card.html" . }}{{ end }}
+  </div>
+</section>
+{{ end }}
 {{ with $plainEvents }}
 <section class="home-section">
   <div class="section-head">

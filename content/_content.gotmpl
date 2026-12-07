@@ -21,3 +21,14 @@
   }}
   {{ $.AddPage $page }}
 {{ end }}
+{{ range hugo.Data.routes }}
+  {{ $content := dict "mediaType" "text/markdown" "value" "" }}
+  {{ $page := dict
+      "content" $content
+      "kind" "page"
+      "path" (printf "routes/%s" .slug)
+      "title" .title
+      "params" .
+  }}
+  {{ $.AddPage $page }}
+{{ end }}

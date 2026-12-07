@@ -1,0 +1,18 @@
+{{- /* 観光ルートのカード。引数は data/routes の1件 */ -}}
+{{- $r := . -}}
+{{- $places := hugo.Data.places -}}
+<a class="route-card" href="{{ printf "routes/%s/" $r.slug | relURL }}">
+  <div class="route-card-head">
+    <span class="route-card-week">{{ $r.week_of }} の週</span>
+    <span class="route-card-area">{{ $r.area.prefecture }}・{{ $r.area.label }}</span>
+  </div>
+  <h3 class="route-card-title">{{ $r.title }}</h3>
+  <p class="route-card-intro">{{ $r.intro }}</p>
+  <ol class="route-card-stops">
+    {{ range $r.stops }}
+    {{ $p := index $places .place }}
+    <li><span class="route-card-stop-time">{{ .time }}</span>{{ $p.name }}</li>
+    {{ end }}
+  </ol>
+  <span class="route-card-more">ルートの詳細を見る ›</span>
+</a>

@@ -135,3 +135,24 @@ popular_posts:
 
 - 選定方法: 投稿を取得し、いいね数が確認できたものの中から数の多い順に最大3件。多くのアカウントはいいね数を非公開にしているため、対象は一部の投稿に限られる旨をページに明記する。
 - 月次運用でフォロワー数などとあわせて再選定する。
+
+## 観光ルート（data/routes/）
+
+1ルート1ファイル。ファイル名は slug と一致させる。週次ジョブ（月曜）が新しいルートを1件編成し、過去分も蓄積する。
+
+```yaml
+slug: kurashiki-cafe-illumination-2026-12-07
+title: 倉敷美観地区カフェ巡りと冬のイルミネーション
+theme: 今週のおすすめ観光ルート
+area: { prefecture: 岡山県, label: 倉敷市 }
+week_of: 2026-12-07          # その週の月曜
+transport: walking           # walking | driving
+intro: 自分の言葉でのコース紹介
+stops:                       # 5〜6件。place は data/places の slug
+  - place: kurashiki-bikan-quarter
+    time: "10:00"            # 目安の時刻
+    note: 自分の言葉での一言
+```
+
+- 選定ルール: エリア集約、ジャンルを混ぜる、開催中のイベントは1つまで、季節テーマを意識する。移動時間は Google Maps MCP の compute_routes で内部検証し、無理のない行程にする（所要時間の数値はサイトに保存しない）。
+- Googleマップのルートリンクはテンプレートが stops のプレイスIDから組み立てる。

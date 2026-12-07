@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>{{ partial "head.html" . }}</head>
+<body>
+{{ partial "header.html" . }}
+{{ $r := .Params }}
+{{ $places := hugo.Data.places }}
+
+{{/* Googleマップのルートリンクを組み立てる（経由地はプレイスIDで固定） */}}
+{{ $stops := $r.stops }}
+{{ $first := index $places (index $stops 0).place }}
+{{ $last := index $places (index $stops (sub (len $stops) 1)).place }}
+{{ $waypoints := slice }}
+{{ $waypointIds := slice }}
+{{ range $i, $s := $stops }}
+  {{ if and (gt $i 0) (lt $i (sub (len $stops) 1)) }}
+    {{ $p := index $places $s.place }}
+    {{ $waypoints = $waypoints | append ($p.name | urlquery) }}
+    {{ if $p.maps_place_id }}{{ $waypointIds = $waypointIds | append $p.maps_place_id }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ $dirUrl := printf "https://www.google.com/maps/dir/?api=1&origin=%s&destination=%s" ($first.name | urlquery) ($last.name | urlquery) }}
+{{ if $first.maps_place_id }}{{ $dirUrl = printf "%s&origin_place_id=%s" $dirUrl $first.maps_place_id }}{{ end }}
+{{ if $last.maps_place_id }}{{ $dirUrl = printf "%s&destination_place_id=%s" $dirUrl $last.maps_place_id }}{{ end }}
+{{ if $waypoints }}{{ $dirUrl = printf "%s&waypoints=%s" $dirUrl (delimit $waypoints "%7C") }}{{ end }}
+{{ if $waypointIds }}{{ $dirUrl = printf "%s&waypoint_place_ids=%s" $dirUrl (delimit $waypointIds "%7C") }}{{ end }}
+{{ $dirUrl = printf "%s&travelmode=%s" $dirUrl ($r.transport | default "walking") }}
+
+<section class="route-hero">
+  <div class="route-hero-inner">
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="{{ site.Home.RelPermalink }}">ホーム</a><span class="breadcrumb-sep">›</span><a href="{{ "routes/" | relURL }}">観光ルート</a><span class="breadcrumb-sep">›</span><span>{{ $r.title }}</span>
+    </nav>
+    <span class="route-eyebrow">{{ $r.theme }}</span>
+    <h1>{{ $r.title }}</h1>
+    <p>{{ $r.intro }}</p>
+    <div class="route-meta">
+      <span class="route-meta-item">{{ $r.area.prefecture }}・{{ $r.area.label }}</span>
+      <span class="route-meta-item">{{ if eq $r.transport "driving" }}車で巡るコース{{ else }}徒歩で巡るコース{{ end }}</span>
+      <span class="route-meta-item">{{ len $stops }}スポット</span>
+      <span class="route-meta-item">{{ $r.week_of }} の週</span>
+    </div>
+    <a class="btn-detail btn-detail--maps route-dir-btn" href="{{ $dirUrl }}" rel="noopener" target="_blank">{{ partial "icon-pin.html" . }}<span>Googleマップでこのルートを開く</span></a>
+  </div>
+</section>
+
+<section class="home-section">
+  <ol class="route-timeline">
+    {{ range $i, $s := $stops }}
+    {{ $p := index $places $s.place }}
+    <li class="route-stop">
+      <div class="route-stop-time">{{ $s.time }}</div>
+      <div class="route-stop-body">
+        <div class="route-stop-head">
+          <span class="route-stop-num">{{ add $i 1 }}</span>
+          <a class="route-stop-name" href="{{ printf "places/%s/" $p.slug | relURL }}">{{ $p.name }}</a>
+          <span class="badge {{ index site.Params.kindClass $p.kind }}">{{ index site.Params.kindLabel $p.kind }}</span>
+        </div>
+        <p class="route-stop-area">{{ $p.area.label }}</p>
+        <p class="route-stop-note">{{ $s.note }}</p>
+        <a class="route-stop-link" href="{{ printf "places/%s/" $p.slug | relURL }}">スポットの詳細を見る ›</a>
+      </div>
+    </li>
+    {{ end }}
+  </ol>
+  <p class="note">行程の時刻は目安です。営業時間・定休日・開催状況などの最新情報は、各スポットの詳細ページからGoogleマップでご確認ください。</p>
+  <div class="ad-wrap">{{ partial "ad-unit.html" "9785561411" }}</div>
+</section>
+
+{{ partial "footer.html" . }}
+</body>
+</html>
