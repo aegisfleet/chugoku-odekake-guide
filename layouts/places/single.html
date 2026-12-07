@@ -208,7 +208,7 @@
           <h2 class="side-card-title">アクセスマップ</h2>
           <span>{{ $p.area.label }}周辺</span>
         </div>
-        <iframe class="map-embed" src="https://maps.google.com/maps?{{ if $placeId }}q=place_id:{{ $placeId }}{{ else }}q={{ $q }}{{ if $cid }}&cid={{ $cid }}{{ end }}{{ end }}&z=16&output=embed" loading="lazy" title="{{ $p.name }}の地図" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe class="map-embed" src="https://maps.google.com/maps?q={{ $q }}&z=16&output=embed{{ if $cid }}&cid={{ $cid }}{{ end }}" loading="lazy" title="{{ $p.name }}の地図" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
         <p class="note">地図はGoogleマップの埋め込み表示です。住所・営業時間などの最新情報はマップ側でご確認ください。</p>
         <a class="side-map-link" href="{{ $mapLink }}" rel="noopener" target="_blank">フルスクリーンマップで開く</a>
       </section>
