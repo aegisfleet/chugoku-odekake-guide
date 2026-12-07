@@ -1,0 +1,30 @@
+{{- $places := slice -}}
+{{- range hugo.Data.places }}{{ $places = $places | append . }}{{ end -}}
+# {{ site.Title }}
+
+> 広島を中心に中国地方5県（鳥取・島根・岡山・広島・山口）のお店・観光スポット・イベント・温泉宿泊・体験施設を、Instagramの投稿をもとにAIがキュレーションして紹介するおでかけガイドです。掲載スポットは{{ len $places }}件で、毎日追加しています。各スポットの営業時間・定休日・料金などの最新情報は、詳細ページからリンクするGoogleマップや公式情報で確認してください。
+
+## 主要ページ
+
+- [ホーム]({{ site.Home.Permalink }}): 今週のおすすめ、開催中イベント、新着スポット
+- [スポット検索]({{ "search/" | absURL }}): 県・エリア・ジャンル・タグで絞り込み
+- [観光ルート]({{ "routes/" | absURL }}): 掲載スポットを1日の行程に束ねた週替わりモデルコース
+- [イルミネーション特集]({{ "illumination/" | absURL }}): 開催中・開催予定のイルミネーションとライトアップ
+- [情報源アカウント]({{ "accounts/" | absURL }}): 紹介の出典となっているInstagramアカウント一覧
+
+## 観光ルート
+{{ range sort hugo.Data.routes "week_of" "desc" }}
+- [{{ .title }}]({{ printf "routes/%s/" .slug | absURL }}): {{ .area.prefecture }}・{{ .area.label }}、{{ len .stops }}スポット（{{ .week_of }}の週）
+{{- end }}
+
+## 掲載スポット
+{{ range slice "広島県" "岡山県" "山口県" "島根県" "鳥取県" }}
+### {{ . }}
+{{ range where $places "area.prefecture" . }}
+- [{{ .name }}]({{ printf "places/%s/" .slug | absURL }}): {{ .area.label }}、{{ index site.Params.kindLabel .kind }}。{{ .summary }}
+{{- end }}
+{{ end }}
+## 情報源アカウント
+{{ range sort hugo.Data.accounts "username" }}
+- [{{ .name }}]({{ printf "accounts/%s/" .username | absURL }}): @{{ .username }}
+{{- end }}

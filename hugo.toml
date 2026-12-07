@@ -24,5 +24,10 @@ event = "badge--event"
 stay = "badge--stay"
 activity = "badge--activity"
 
+[outputFormats.LLMS]
+mediaType = "text/plain"
+baseName = "llms"
+isPlainText = true
+
 [outputs]
-home = ["HTML", "JSON"]
+home = ["HTML", "JSON", "LLMS"]
