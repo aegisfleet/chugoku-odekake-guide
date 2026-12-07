@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DgXHYi7PGX1/"
   author: "@otona.tottori.japan"
 maps_url: "https://www.google.com/maps/search/?api=1&query=道の駅ポート赤碕+琴浦町別所255"
+maps_place_id: "ChIJ__kmJbxxVjUROXl_Rf9Vstw"
 featured: false
 status: active
 added_at: 2026-11-30

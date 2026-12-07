@@ -82,6 +82,9 @@ def main() -> int:
         cm = re.search(r'^maps_cid:\s*"?(\S+?)"?\s*$', y.read_text(encoding="utf-8"), re.M)
         if cm and not cm.group(1).isdigit():
             problems.append(f"maps_cid が数値でない: {y.name}")
+        pm = re.search(r'^maps_place_id:\s*"?(\S+?)"?\s*$', y.read_text(encoding="utf-8"), re.M)
+        if pm and not re.fullmatch(r"[A-Za-z0-9_-]{10,}", pm.group(1)):
+            problems.append(f"maps_place_id の形式不正: {y.name}")
 
     # 4) 情報源アカウントYAMLの構造検査
     accounts = 0

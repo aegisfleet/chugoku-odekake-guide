@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DM_4ZhDy_oC/"
   author: "@shockeye_official"
 maps_url: "https://www.google.com/maps/search/?api=1&query=原爆ドーム+広島市中区大手町1-10"
+maps_place_id: "ChIJqYAn2wyiWjURlsDG4Hpn5jQ"
 featured: false
 status: active
 added_at: 2026-11-27

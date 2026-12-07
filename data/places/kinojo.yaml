@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DaEBowBzu91/"
   author: "@hidehidehide184"
 maps_url: "https://www.google.com/maps/search/?api=1&query=鬼ノ城+総社市"
+maps_place_id: "ChIJp-DdcAOrVjUR8RLbKvlj6Nk"
 featured: false
 status: active
 added_at: 2026-12-02

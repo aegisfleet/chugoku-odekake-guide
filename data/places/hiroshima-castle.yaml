@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DeJaZGmAD-o/"
   author: "@visitjapanjp"
 maps_url: "https://www.google.com/maps/search/?api=1&query=広島城"
+maps_place_id: "ChIJw-f36qaYWjURMpYztSzpe_U"
 featured: true
 status: active
 added_at: 2026-11-11

@@ -10,6 +10,7 @@ source:
   author: "@aiiro_hiroshima"
 maps_url: "https://www.google.com/maps/search/?api=1&query=手打ちそば+長笹達磨+北広島町長笹"
 maps_cid: "17373034303886188527"
+maps_place_id: "ChIJqeX1CwCPWjUR79_PMadqGfE"
 featured: false
 status: active
 added_at: 2026-12-05

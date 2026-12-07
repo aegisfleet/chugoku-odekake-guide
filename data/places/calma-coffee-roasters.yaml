@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DJ3tbitzCMI/"
   author: "@goodcoffeeme"
 maps_url: "https://www.google.com/maps/search/?api=1&query=Calma+Coffee+Roasters+倉敷市"
+maps_place_id: "ChIJja89vBviUzUReAESIjIeTkw"
 featured: false
 status: active
 added_at: 2026-11-21

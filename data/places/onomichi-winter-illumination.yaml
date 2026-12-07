@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DgaEzjKoFVv/"
   author: "@hirokaz9"
 maps_url: "https://www.google.com/maps/search/?api=1&query=尾道駅前緑地+広島県尾道市東御所町8"
+maps_place_id: "ChIJI9DbAUoAUTURFO4022bV5Fg"
 featured: false
 status: active
 added_at: 2026-12-06

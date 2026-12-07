@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DgR68n2D1tT/"
   author: "@hirosima_ryu"
 maps_url: "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E6%9D%A1%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92+%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82"
+maps_place_id: "ChIJn7htsX5lUDURFP-_8R8a4XU"
 featured: false
 status: active
 added_at: 2026-12-05

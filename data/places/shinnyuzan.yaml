@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DfR8wdAzjf4/"
   author: "@hiroshima_kuisi"
 maps_url: "https://www.google.com/maps/search/?api=1&query=深入山+安芸太田町"
+maps_place_id: "ChIJOaYFLWPtWjURubarKM6BoK0"
 featured: false
 status: active
 added_at: 2026-11-29

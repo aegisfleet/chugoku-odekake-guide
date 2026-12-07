@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DTScAsTjflS/"
   author: "@tottori_mitsuki_mama"
 maps_url: "https://www.google.com/maps/search/?api=1&query=大山乗馬センター+大山町赤松2459-130"
+maps_place_id: "ChIJtUzR4-xfVjURwaR3rdyB5zM"
 featured: false
 status: active
 added_at: 2026-11-27

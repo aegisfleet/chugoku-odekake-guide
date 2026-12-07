@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DfrgRTiuYpZ/"
   author: "@kichinan_jc"
 maps_url: "https://www.google.com/maps/search/?api=1&query=新山口駅"
+maps_place_id: "ChIJCXCOgN6ERDURuDNG6OLYFso"
 featured: false
 status: active
 added_at: 2026-11-29

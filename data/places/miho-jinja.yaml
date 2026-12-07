@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DOtLwxuEobu/"
   author: "@miyu_goshuin"
 maps_url: "https://www.google.com/maps/search/?api=1&query=美保神社+島根県松江市美保関町美保関608"
+maps_place_id: "ChIJC1yC78FQVjURS-cGv6wgQNI"
 featured: false
 special: true
 status: active

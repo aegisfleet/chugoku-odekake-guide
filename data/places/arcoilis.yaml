@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DfeGNqBRUhU/"
   author: "@arcoilis.cafe"
 maps_url: "https://www.google.com/maps/search/?api=1&query=ARCOILIS+アルコイリス+広島市安佐南区緑井4-24-1"
+maps_place_id: "ChIJuTJaCWKdWjURFIsz6O687WM"
 featured: false
 status: active
 added_at: 2026-11-22

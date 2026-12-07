@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DeCEySkTvGN/"
   author: "@tottori.gc_k3588"
 maps_url: "https://www.google.com/maps/search/?api=1&query=Dining%26Cafe+Bar+Break"
+maps_place_id: "ChIJ0buVy_yPVTURc33lWQp9TLw"
 featured: false
 status: active
 added_at: 2026-11-24

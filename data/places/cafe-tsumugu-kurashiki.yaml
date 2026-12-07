@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DPpMwfAE8XU/"
   author: "@yoshi51515151"
 maps_url: "https://www.google.com/maps/search/?api=1&query=Cafe+Tsumugu+%E5%80%89%E6%95%B7%E5%B8%82%E6%9C%AC%E7%94%BA10-3"
+maps_place_id: "ChIJA04uZgZXUTURWN1nxKbPg4c"
 featured: false
 status: active
 added_at: 2026-12-03

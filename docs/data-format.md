@@ -20,7 +20,8 @@ source:
   post_url: "https://www.instagram.com/p/xxxx/"
   author: "@example"
 maps_url: "https://www.google.com/maps/search/?api=1&query=..."   # Googleマップ検索リンク（詳細ページの地図埋め込みもこの query から生成する）
-maps_cid: "17373034303886188527"   # 任意。検索ベースの埋め込みピンの位置が店舗のプレイスとズレる場合に、GoogleプレイスのCID（10進数、共有リンクの data 内 0x… の後半を10進変換したもの）を指定すると埋め込みが正確なピンに寄る
+maps_cid: "17373034303886188527"   # 任意（旧方式）。検索ベースの埋め込みピンの位置が店舗のプレイスとズレる場合に、GoogleプレイスのCID（10進数）を指定すると埋め込みが正確なピンに寄る。maps_place_id がある場合はそちらが優先される
+maps_place_id: "ChIJqeX1CwCPWjUR79_PMadqGfE"   # 任意。GoogleプレイスID。指定すると地図埋め込み（q=place_id:…）とマップリンク（query_place_id）が正確なピンに固定される。取得は Google Maps MCP（custom.maps-tools）の resolve_names / resolve_maps_urls / search_places で行い、名前・住所の一致を確認してから記録する
 featured: false                    # true のとき一覧で強調表示（意味だけ持ち、装飾はCSS側）
 status: active                     # active | needs_review | closed_suspected | removed
 added_at: 2026-11-13               # 追加日 (YYYY-MM-DD)

@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DMfPWBJTyxn/"
   author: "@munipan_cafelife"
 maps_url: "https://www.google.com/maps/search/?api=1&query=野の花カフェ+北広島町都志見"
+maps_place_id: "ChIJq5UCa0OGWjURLcWjY5vdVdw"
 featured: false
 status: active
 added_at: 2026-11-23

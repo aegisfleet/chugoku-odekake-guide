@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DfMqD0Gn76b/"
   author: "@kaho__nakano"
 maps_url: "https://www.google.com/maps/search/?api=1&query=国営備北丘陵公園"
+maps_place_id: "ChIJrfE4DuvEUDURL2slA2zy3v0"
 featured: false
 status: active
 added_at: 2026-11-24

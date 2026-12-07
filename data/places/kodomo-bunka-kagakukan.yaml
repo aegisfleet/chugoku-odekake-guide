@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DTfF-uikmDD/"
   author: "@hiroshima_yuki_trip"
 maps_url: "https://www.google.com/maps/search/?api=1&query=5-Daysこども文化科学館"
+maps_place_id: "ChIJJUrGPguiWjUR13ixgAoXM8g"
 featured: false
 status: active
 added_at: 2026-11-08

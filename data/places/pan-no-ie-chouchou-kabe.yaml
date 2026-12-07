@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DevuPd3FHYx/"
   author: "@miiiko.osanpo"
 maps_url: "https://www.google.com/maps/search/?api=1&query=ぱんのいえ+シュシュ+可部店"
+maps_place_id: "ChIJvwqsl9acWjURqQp5Jra4fns"
 featured: false
 status: active
 added_at: 2026-11-14

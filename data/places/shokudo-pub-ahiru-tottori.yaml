@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DYTF4kYkkmT/"
   author: "@tottorizumu"
 maps_url: "https://www.google.com/maps/search/?api=1&query=食堂%26PUB+あひる"
+maps_place_id: "ChIJDfjMGfGPVTURD5A72xjR6JI"
 featured: false
 status: active
 added_at: 2026-11-23

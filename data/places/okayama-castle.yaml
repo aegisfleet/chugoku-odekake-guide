@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DMjUVEryglI/"
   author: "@yazhij"
 maps_url: "https://www.google.com/maps/search/?api=1&query=岡山城"
+maps_place_id: "ChIJER_WDSUGVDURujV4pMtef44"
 featured: false
 status: active
 added_at: 2026-11-28

@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DKLS3qQuyis/"
   author: "@tottorizumu"
 maps_url: "https://www.google.com/maps/search/?api=1&query=KEY%27S+CAFE+%E9%B3%A5%E5%8F%96%E6%B9%96%E5%B1%B1%E5%BA%97"
+maps_place_id: "ChIJ_8ZQfwCPVTURsB2TxSjxzNk"
 featured: false
 status: active
 added_at: 2026-12-03

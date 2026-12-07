@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DNa5hCYSNRS/"
   author: "@_manishlifestyle"
 maps_url: "https://www.google.com/maps/search/?api=1&query=鞆の浦+福山市鞆町"
+maps_place_id: "ChIJI-cJv-sOUTURw0wiuDb8kB0"
 featured: false
 status: active
 added_at: 2026-11-28

@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DImuYnjTDWI/"
   author: "@1101yukorin"
 maps_url: "https://www.google.com/maps/search/?api=1&query=海峡ゆめタワー+下関市"
+maps_place_id: "ChIJq6pauLm9QzURAoSHbHuk_1A"
 featured: false
 status: active
 added_at: 2026-11-21

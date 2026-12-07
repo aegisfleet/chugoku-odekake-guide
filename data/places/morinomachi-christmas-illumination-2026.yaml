@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DeyZf9UzZQs/"
   author: "@morimachigrace"
 maps_url: "https://www.google.com/maps/search/?api=1&query=杜の街グレース+岡山市北区下石井"
+maps_place_id: "ChIJC06KIEgHVDURE4hK7sFDawA"
 featured: false
 status: active
 added_at: 2026-11-14

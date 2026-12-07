@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DIvjgkYJC2R/"
   author: "@shimane_trip_"
 maps_url: "https://www.google.com/maps/search/?api=1&query=%E5%87%BA%E9%9B%B2%E6%97%A5%E5%BE%A1%E7%A2%95%E7%81%AF%E5%8F%B0+%E5%87%BA%E9%9B%B2%E5%B8%82%E5%A4%A7%E7%A4%BE%E7%94%BA%E6%97%A5%E5%BE%A1%E7%A2%95"
+maps_place_id: "ChIJy_1inSBcVzURvlBxk8uxSP8"
 featured: false
 status: active
 added_at: 2026-12-04

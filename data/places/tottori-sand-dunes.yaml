@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DYcHrJjiFYC/"
   author: "@journey.withnami"
 maps_url: "https://www.google.com/maps/search/?api=1&query=鳥取砂丘+鳥取市福部町湯山"
+maps_place_id: "ChIJbx8cHUSPVTURazEAdQKsetg"
 featured: false
 status: active
 added_at: 2026-11-18

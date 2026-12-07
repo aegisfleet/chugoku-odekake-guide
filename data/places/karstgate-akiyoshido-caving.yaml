@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DeLNKudCcFk/"
   author: "@karstgate"
 maps_url: "https://www.google.com/maps/search/?api=1&query=KarstGate+秋吉台"
+maps_place_id: "ChIJHVbpPF6fRDURuLq6qrHoyEA"
 featured: false
 status: active
 added_at: 2026-11-20

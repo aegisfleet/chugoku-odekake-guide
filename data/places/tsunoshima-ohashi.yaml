@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DLM2DxuywC9/"
   author: "@kyoko1903"
 maps_url: "https://www.google.com/maps/search/?api=1&query=角島大橋+下関市豊北町神田"
+maps_place_id: "ChIJlyxJOY8TQzURdl2pDhhvhZQ"
 featured: false
 status: active
 added_at: 2026-11-16

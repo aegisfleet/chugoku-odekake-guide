@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DehVK8rj_5R/"
   author: "@sakemayo"
 maps_url: "https://www.google.com/maps/search/?api=1&query=ローズ+津山市京町28"
+maps_place_id: "ChIJXUGztSMxVDUR4D1qnSpKEn8"
 featured: false
 status: active
 added_at: 2026-11-17

@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/Df1W1M8Cchk/"
   author: "@wild_satoshi_"
 maps_url: "https://www.google.com/maps/search/?api=1&query=岡山後楽園"
+maps_place_id: "ChIJT4gQ5SQGVDURFzjloTQOH5A"
 featured: false
 status: active
 added_at: 2026-11-27

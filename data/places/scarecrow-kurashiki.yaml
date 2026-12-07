@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DdFOGP1E6HC/"
   author: "@okayamafood77"
 maps_url: "https://www.google.com/maps/search/?api=1&query=Scarecrow+倉敷市南町1-37"
+maps_place_id: "ChIJBTk8K0lWUTURlEa5ktm_iPA"
 featured: false
 status: active
 added_at: 2026-12-01

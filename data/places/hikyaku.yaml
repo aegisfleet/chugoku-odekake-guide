@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DerEu0opcZI/"
   author: "@hikyaku.2026"
 maps_url: "https://www.google.com/maps/search/?api=1&query=飛脚+安芸高田市+甲田町"
+maps_place_id: "ChIJ70o4AXaRUDURBg9ZnzfJbDQ"
 featured: false
 status: active
 added_at: 2026-11-14

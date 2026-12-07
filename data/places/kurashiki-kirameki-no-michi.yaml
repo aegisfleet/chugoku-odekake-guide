@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/Deq-GmnT_FY/"
   author: "@chiri_cafe_gram"
 maps_url: "https://www.google.com/maps/search/?api=1&query=倉敷みらい公園+倉敷市寿町12-1"
+maps_place_id: "ChIJS7r7pkRWUTURUXtaWxaikYc"
 featured: false
 status: active
 added_at: 2026-11-19

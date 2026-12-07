@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DT2O54VAcS2/"
   author: "@tottori_trip_"
 maps_url: "https://www.google.com/maps/search/?api=1&query=小鳥のcafe+Quince+智頭町"
+maps_place_id: "ChIJJY7cjPujVTURdV2AAZwhfzg"
 featured: false
 status: active
 added_at: 2026-11-21

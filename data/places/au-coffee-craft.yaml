@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DfRT5B2nQR8/"
   author: "@gokuhima"
 maps_url: "https://www.google.com/maps/search/?api=1&query=AU+COFFEE+CRAFT+広島市西区横川町"
+maps_place_id: "ChIJmcy61KyZWjURIM3XppIp-Ss"
 featured: false
 status: active
 added_at: 2026-11-14

@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DfZPdfFvhdF/"
   author: "@otona.tottori.japan"
 maps_url: "https://www.google.com/maps/search/?api=1&query=habit+SAND+米子市東福原3-8-20"
+maps_place_id: "ChIJY8qCCwD3VjUROydkoXDv6zw"
 featured: false
 status: active
 added_at: 2026-12-01

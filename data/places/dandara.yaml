@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/Dd-tOjRzIvU/"
   author: "@tottorimagazine"
 maps_url: "https://www.google.com/maps/search/?api=1&query=DANDARA+境港市相生町127"
+maps_place_id: "ChIJLZ7_rzlVVjURisubSnlj3nw"
 featured: false
 status: active
 added_at: 2026-11-26

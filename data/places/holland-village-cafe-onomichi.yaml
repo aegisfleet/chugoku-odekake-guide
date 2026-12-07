@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/Dfqmmz-vMfo/"
   author: "@hollandvillage_namina"
 maps_url: "https://www.google.com/maps/search/?api=1&query=ホーランドビレッジカフェ尾道"
+maps_place_id: "ChIJiWCC2ZIBUTURkbcYgAf7lf0"
 featured: false
 status: active
 added_at: 2026-11-25

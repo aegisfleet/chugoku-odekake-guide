@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DbRc6vFzcQl/"
   author: "@amateras.yuu"
 maps_url: "https://www.google.com/maps/search/?api=1&query=秋吉台+美祢市秋芳町秋吉"
+maps_place_id: "ChIJY5fhAOCdRDUR7tNVapcQbb4"
 featured: false
 status: active
 added_at: 2026-11-18

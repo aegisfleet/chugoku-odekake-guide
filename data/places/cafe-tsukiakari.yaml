@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DgKGRiDBhXe/"
   author: "@yamaguchi_mikke"
 maps_url: "https://www.google.com/maps/search/?api=1&query=カフェ月灯り+山口市朝田1077-3"
+maps_place_id: "ChIJ1XwcoPabRDURgEAYknBRqcw"
 featured: false
 status: active
 added_at: 2026-11-26

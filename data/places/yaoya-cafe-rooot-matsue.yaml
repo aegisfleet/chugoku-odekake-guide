@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/Detzghfp2Tp/"
   author: "@yuu_shimane"
 maps_url: "https://www.google.com/maps/search/?api=1&query=八百屋カフェ+rooot"
+maps_place_id: "ChIJv8mtJQAFVzURESUchSR76-8"
 featured: false
 status: active
 added_at: 2026-11-20

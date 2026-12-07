@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DfvT2icINSc/"
   author: "@jp.travelers.pic"
 maps_url: "https://www.google.com/maps/search/?api=1&query=錦帯橋+岩国市"
+maps_place_id: "ChIJHWZuaz40RTURCJfwPHOzVGY"
 featured: false
 status: active
 added_at: 2026-11-24

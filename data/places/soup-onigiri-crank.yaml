@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DF9_hm_hrPV/"
   author: "@yuusan_fukuyama"
 maps_url: "https://www.google.com/maps/search/?api=1&query=スープとおにぎり+クランク+福山市鞆町鞆250"
+maps_place_id: "ChIJ5bNIE0EPUTURDJ2s2bAP8hA"
 featured: false
 special: true
 status: active
