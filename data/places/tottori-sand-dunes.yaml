@@ -20,8 +20,8 @@ official:
 highlights: [馬の背, ラクダ乗り, 砂のアート体験, 見晴らしの丘]
 
 related_posts:
-  captured_at: 2026-11-18
-  found_count: 12
+  captured_at: 2026-12-07
+  found_count: 17
   items:
     - { post_url: "https://www.instagram.com/reel/DIX3AATJvYE/", author: "@h.minami1116", posted_at: 2025-04-13, likes: 680, note: "砂丘道路をバイクで走るPOV動画" }
     - { post_url: "https://www.instagram.com/p/DdmQZSySw6j/", author: "@kazuyochannel", posted_at: 2026-09-22, likes: 540, note: "砂丘の稜線と海を背景にした写真" }
@@ -30,11 +30,11 @@ related_posts:
     - { post_url: "https://www.instagram.com/p/DR4HXb_jeEt/", author: "@visitjapanhk", posted_at: 2025-12-05, likes: 240, note: "砂丘の風景を写したカルーセル" }
     - { post_url: "https://www.instagram.com/p/DeWMbuRkYa1/", author: "@mee.hitsujichan", posted_at: 2026-10-11, likes: 230, note: "砂のアート作りとラクダをめぐるカルーセル" }
     - { post_url: "https://www.instagram.com/reel/DPOsMGOAaKD/", author: "@keishiro9", posted_at: 2025-09-30, likes: 110, note: "砂丘に立つ人物を写したリール" }
-    - { post_url: "https://www.instagram.com/p/DEMX_Tsv7M_/", author: "@shin.inaba.gallery", posted_at: 2024-12-30, likes: 61, note: "ライトアップされた砂丘の階段の写真" }
-    - { post_url: "https://www.instagram.com/reel/DfdNFGvypiD/", author: "@anne.ykg", posted_at: 2026-11-07, likes: 42, note: "空から見た砂丘と海岸を紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DKMWKkjz-zC/", author: "@lee_haku", posted_at: 2025-05-28, note: "ラクダ乗りと砂丘（いいね数は2.2Kと表示）" }
+    - { post_url: "https://www.instagram.com/reel/DeIvuKhA3-c/", author: "@n_a_m_i_co", posted_at: 2026-10-06, likes: 810, note: "ラクダと砂丘体験のリール" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-18
-  note: "Googleマップにピンあり（place_id 1078135732907461、営業中）。住所は鳥取市福部町湯山で鳥取県の公式ページと一致"
+  checked_at: 2026-12-07
+  note: "Googleマップにピンあり（place_id 1078135732907461、営業中）。住所は鳥取市福部町湯山で鳥取県の公式ページと一致。2026-12-07再確認: 砂丘自体の閉鎖・立入規制の根拠なし（2026-12-04の訪問投稿あり）。県公式ページ直接取得は失敗し検索で存在確認にとどまる"

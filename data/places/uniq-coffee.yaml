@@ -17,11 +17,11 @@ official:
   instagram: "@uniqcoffee_"
   instagram_url: "https://www.instagram.com/uniqcoffee_/"
 
-highlights: [とろけるモワルーショコラ, パリ風カフェ, 中庭のある明るい店内, ティラミス]
+highlights: [とろけるモワルーショコラ, パリ風カフェ, 中庭のある明るい店内, ティラミス, 犬同伴できるテラス席]
 
 related_posts:
-  captured_at: 2026-11-16
-  found_count: 18
+  captured_at: 2026-12-07
+  found_count: 27
   items:
     - { post_url: "https://www.instagram.com/reel/Daz_td5vz7g/", author: "@__i6cafegram__", posted_at: 2026-07-15, likes: 1900, note: "2026年7月オープンの新店を紹介する動画（出典投稿）" }
     - { post_url: "https://www.instagram.com/reel/Ded8PDUygY7/", author: "@mickey_okayama.gourmet", posted_at: 2026-10-14, likes: 1700, note: "店舗の外観と店内、住所を紹介する動画" }
@@ -30,11 +30,11 @@ related_posts:
     - { post_url: "https://www.instagram.com/p/DelBlReH4QZ/", author: "@risa_foodgram", posted_at: 2026-10-17, likes: 360, note: "新保エリアの新店として紹介するカルーセル" }
     - { post_url: "https://www.instagram.com/reel/DdQGkG_OCRs/", author: "@mutex_mutex", posted_at: 2026-09-14, likes: 310, note: "グランドオープンを告知する動画" }
     - { post_url: "https://www.instagram.com/p/DauEfzNj3iI/", author: "@okayamaoimo", posted_at: 2026-07-13, likes: 240, note: "オープン直後の訪問記録カルーセル" }
-    - { post_url: "https://www.instagram.com/p/Da2NQ91j14I/", author: "@yuriiiiiii2443", posted_at: 2026-07-16, likes: 120, note: "パリ風カフェとして紹介するカルーセル" }
-    - { post_url: "https://www.instagram.com/reel/DbQX7piSiaJ/", author: "@uniqcoffee_", posted_at: 2026-07-26, likes: 75, note: "とろけるモワルーショコラを紹介する公式動画" }
+    - { post_url: "https://www.instagram.com/p/De-TImok_AU/", author: "@hiroko3166", posted_at: 2026-10-27, likes: 430, note: "店内とスイーツを紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DgKOLERSmRL/", author: "@uniqcoffee_", posted_at: 2026-11-25, likes: 110, note: "屋外席のトイプードル2匹（公式、犬同伴テラス席の紹介）" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-16
-  note: "Googleマップにピンあり（place_id 1398068195504215、営業中）。住所は複数投稿が岡山市南区新保1602-2と明記（マップの表示は北区だが、新保は南区のため投稿側を採用）。2026-07-11グランドオープン、2026-10-28の公式投稿で営業継続を確認"
+  checked_at: 2026-12-07
+  note: "Googleマップにピンあり（place_id 1398068195504215、営業中）。住所は複数投稿が岡山市南区新保1602-2と明記（マップの表示は北区だが、新保は南区のため投稿側を採用）。2026-07-11グランドオープン、2026-10-28の公式投稿で営業継続を確認。2026-12-07再確認: 公式Instagram最新2026-12-05、12月カレンダー（12月19日夜カフェ等）で営業継続を確認。犬同伴テラス席をhighlightsに追加"

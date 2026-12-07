@@ -22,8 +22,8 @@ official:
 highlights: [自転車を持ち込めるホテル HOTEL CYCLE, 海沿いの倉庫を改装した建物, Yard Caféとベーカリー, しまなみ海道の起点]
 
 related_posts:
-  captured_at: 2026-11-15
-  found_count: 30
+  captured_at: 2026-12-07
+  found_count: 48
   items:
     - { post_url: "https://www.instagram.com/p/DfDY8L_k8cX/", author: "@1101yukorin", posted_at: 2026-10-28, likes: 620, note: "施設内のカフェや海沿いの様子を巡る穏やかな紹介カルーセル（出典投稿）" }
     - { post_url: "https://www.instagram.com/p/DQwQZCsE_Tc/", author: "@snowdrop.endless", posted_at: 2025-11-07, likes: 280, note: "施設の案内板と外観を写した訪問記録" }
@@ -33,10 +33,10 @@ related_posts:
     - { post_url: "https://www.instagram.com/p/Dda_MriPQ0k/", author: "@onomichi_u2", posted_at: 2026-09-18, likes: 200, note: "施設で開かれる海辺のマルシェの告知ポスター（公式）" }
     - { post_url: "https://www.instagram.com/p/DI8jRc0v52M/", author: "@saki__5_photo", posted_at: 2025-04-27, likes: 110, note: "施設内の通路と看板を巡る写真ツアー" }
     - { post_url: "https://www.instagram.com/p/DNiNxBIxyvC/", author: "@akira.na", posted_at: 2025-08-19, likes: 100, note: "手描きの看板と施設外観を紹介する訪問記録" }
-    - { post_url: "https://www.instagram.com/reel/DFUawCkhOSp/", author: "@_______charme", posted_at: 2025-01-27, likes: 83, note: "尾道デートでU2のウッドデッキを巡る動画" }
+    - { post_url: "https://www.instagram.com/p/Df7LXxtCVQu/", author: "@tabiryman", posted_at: 2026-11-19, likes: 200, note: "GIANT店舗・館内・ベーカリーを紹介するカルーセル" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-15
-  note: "Google検索で place_id 605529674304455・営業中・評価4.5（285件のレビュー）を確認。住所は公式サイトとWikipediaとも尾道市西御所町5-11で一致。公式アカウント @onomichi_u2 の2026-09-18投稿で営業とイベント開催を確認"
+  checked_at: 2026-12-07
+  note: "Google検索で place_id 605529674304455・営業中・評価4.5（285件のレビュー）を確認。住所は公式サイトとWikipediaとも尾道市西御所町5-11で一致。公式アカウント @onomichi_u2 の2026-09-18投稿で営業とイベント開催を確認。2026-12-07再確認: 2026-11-19〜11-30の来訪投稿複数で営業継続を確認、閉店・休館の兆候なし。関連投稿は再検索で48件確認"

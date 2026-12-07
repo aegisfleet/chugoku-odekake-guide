@@ -20,8 +20,8 @@ official:
 highlights: [アサイーボウル, ギリシャヨーグルト, アボカドトースト, ハチの巣のせフレンチトースト, トーストプレート]
 
 related_posts:
-  captured_at: 2026-11-17
-  found_count: 10
+  captured_at: 2026-12-07
+  found_count: 11
   items:
     - { post_url: "https://www.instagram.com/p/DelvOJ7FBBC/", author: "@yo__yuu.y__yoyo", posted_at: 2026-10-17, likes: 480, note: "アボカドトーストの朝食を紹介するカルーセル（出典投稿）" }
     - { post_url: "https://www.instagram.com/reel/DeitaP3BEGT/", author: "@plus_hiroshima2025", posted_at: 2026-10-16, likes: 240, note: "パルコ前からの道案内のリール" }
@@ -30,11 +30,11 @@ related_posts:
     - { post_url: "https://www.instagram.com/p/De5otSXmcmj/", author: "@plus_hiroshima2025", posted_at: 2026-10-25, likes: 19, note: "雨の日キャンペーンの告知" }
     - { post_url: "https://www.instagram.com/reel/Dfoi98zBTp0/", author: "@plus_hiroshima2025", posted_at: 2026-11-12, likes: 10, note: "店内ツアーのリール" }
     - { post_url: "https://www.instagram.com/reel/DfUEgSfv6sL/", author: "@plus_hiroshima2025", posted_at: 2026-11-04, likes: 9, note: "トーストプレートのリール" }
-    - { post_url: "https://www.instagram.com/reel/DfOexOQJvEC/", author: "@plus_hiroshima2025", posted_at: 2026-11-02, likes: 5, note: "アサイーボウルのリール" }
-    - { post_url: "https://www.instagram.com/p/Dflh_9Jx_xJ/", author: "@plus_hiroshima2025", posted_at: 2026-11-11, likes: 3, note: "四つ葉のグラフィック投稿" }
+    - { post_url: "https://www.instagram.com/reel/Dfqm9MfMOSh/", author: "@plus_hiroshima2025", posted_at: 2026-11-13, likes: 66, note: "11月19日開始の新商品（苺入りデザート）の告知（公式）" }
+    - { post_url: "https://www.instagram.com/reel/DfwR-03B3YW/", author: "@plus_hiroshima2025", posted_at: 2026-11-15, likes: 8, note: "アボカドトースト等の朝食プレート（公式）" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-17
-  note: "Googleマップにピンあり（place_id 3047286872142722、営業中、表示名はPlus広島店ヨーグルト×アサイーカフェ）。住所は中区中町4-1 YS松本ビル1Fで2026-11-12の公式リールと一致。公式Instagramの2026-11-12投稿で営業継続を確認"
+  checked_at: 2026-12-07
+  note: "Googleマップにピンあり（place_id 3047286872142722、営業中、表示名はPlus広島店ヨーグルト×アサイーカフェ）。住所は中区中町4-1 YS松本ビル1Fで2026-11-12の公式リールと一致。公式Instagramの2026-11-12投稿で営業継続を確認。2026-12-07再確認: 公式Instagram最新2026-11-15で営業継続を確認、閉店・移転の兆候なし"

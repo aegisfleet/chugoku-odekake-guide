@@ -13,6 +13,9 @@ featured: false
 status: active
 added_at: 2026-11-17
 
+notices:
+  - { date: "2026-12-07", text: "城内の一部が通行止めです。馬洗池〜北ノ門は石垣の安全対策のため当面通行止め（完了時期未定）、鎮守の森散策路は樹木の安全対策のため2030年3月まで通行止めと公式サイト（2026-12-04付かわら版）で案内されています。天守は通常通り登閣できます。行かれる前に公式サイトで最新情報をご確認ください" }
+
 official:
   website: "https://www.matsue-castle.jp/"
   website_label: 公式サイト
@@ -20,17 +23,19 @@ official:
 highlights: [国宝の現存天守, 黒い天守（千鳥城）, 天守からの眺望, 桜の名所]
 
 related_posts:
-  captured_at: 2026-11-17
-  found_count: 5
+  captured_at: 2026-12-07
+  found_count: 6
   items:
     - { post_url: "https://www.instagram.com/p/DOZwvqTE9Wk/", author: "@nagi_32_61", posted_at: 2025-09-10, likes: 130, note: "天守と石垣、屋上からの眺望のカルーセル（出典投稿）" }
     - { post_url: "https://www.instagram.com/p/DIKOkd6TEqX/", author: "@violinistryoma", posted_at: 2025-04-07, likes: 320, note: "桜の季節の天守前ステージでの演奏" }
     - { post_url: "https://www.instagram.com/p/DDIxSpVza7d/", author: "@kazusky51", posted_at: 2024-12-04, likes: 170, note: "天守の正面と遠景のカルーセル" }
     - { post_url: "https://www.instagram.com/p/DDCKupSvFx1/", author: "@hanzo_singer", posted_at: 2024-12-01, likes: 110, note: "紅葉と天守、城下の眺望" }
     - { post_url: "https://www.instagram.com/p/DRo9TsQE5cy/", author: "@unounounouni", posted_at: 2025-11-29, likes: 49, note: "紅葉の額縁越しの天守" }
+    - { post_url: "https://www.instagram.com/p/DPNndD0Eafk/", author: "@kotori._.travel", posted_at: 2025-09-30, likes: 95, note: "ライトアップされた天守の夜景" }
+    - { post_url: "https://www.instagram.com/reel/DWgjW0DkYsW/", author: "@pickles.tagram", posted_at: 2026-03-30, likes: 31, note: "国宝・松江城を訪れる動画" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-17
-  note: "Googleマップにピンあり（place_id 1753732408768443、営業中）。住所は松江市殿町1-5で公式サイトと一致。天守の大規模保存修理は2027年度からの予定で、2026年11月時点では通常通り登閣できる"
+  checked_at: 2026-12-07
+  note: "Googleマップにピンあり（place_id 1753732408768443、営業中）。住所は松江市殿町1-5で公式サイトと一致。天守の大規模保存修理は2027年度からの予定で、2026年11月時点では通常通り登閣できる。2026-12-07再確認: 公式サイトで天守の通常営業（8:30〜17:00）と、2026-12-04付で城内一部通行止め（馬洗池〜北ノ門は当面、鎮守の森散策路は2030年3月まで）の案内を確認しnoticesに追加。令和の大修理は2027年6月〜2030年12月予定で現時点は通常登閣可"

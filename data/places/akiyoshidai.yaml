@@ -3,7 +3,7 @@ name: 秋吉台
 kind: spot
 tags: [カルスト, 絶景, ジオパーク]
 area: { prefecture: 山口県, label: 美祢市・秋芳町 }
-summary: 日本最大のカルスト台地で、日本三大カルストの一つ。白い石灰岩が点在する草原の丘陵が広がり、展望台からは360度のパノラマが楽しめる。地下には秋芳洞をはじめとする鍾乳洞が広がり、2026年には「Mine秋吉台」として世界ジオパークに認定された。
+summary: 日本最大のカルスト台地で、日本三大カルストの一つ。白い石灰岩が点在する草原の丘陵が広がり、遊歩道からは360度のパノラマが楽しめる。地下には秋芳洞をはじめとする鍾乳洞が広がり、2026年には「Mine秋吉台」として世界ジオパークに認定された。
 source:
   platform: instagram
   post_url: "https://www.instagram.com/p/DbRc6vFzcQl/"
@@ -19,10 +19,13 @@ official:
   website: "https://karusuto.com"
   website_label: 公式サイト
 
-highlights: [日本三大カルスト, 石灰岩の丘陵, カルスト展望台, ハイキング]
+highlights: [日本三大カルスト, 石灰岩の丘陵, カルスト台地の遊歩道, ハイキング]
+
+notices:
+  - { date: "2026-12-07", text: "秋吉台カルスト展望台の建物は改修のため2026年7月7日から2027年3月26日まで使用できません（公式Instagram等の案内による）。台地の遊歩道や隣接施設は利用できます。行かれる前に公式サイトで最新情報をご確認ください" }
 
 related_posts:
-  captured_at: 2026-11-18
+  captured_at: 2026-12-07
   found_count: 10
   items:
     - { post_url: "https://www.instagram.com/p/DC_wPR-vHY7/", author: "@keisuke_tsuboi0916", posted_at: 2024-11-30, likes: 710, note: "秋吉台とジオパークセンターKarstarをめぐるカルーセル" }
@@ -32,11 +35,11 @@ related_posts:
     - { post_url: "https://www.instagram.com/p/DVsIZyvk4FZ/", author: "@ocean_yo_ko", posted_at: 2026-03-10, likes: 46, note: "カルスト台地を歩くカルーセル" }
     - { post_url: "https://www.instagram.com/reel/DRRweL-EtUu/", author: "@asuka.gpstaff", posted_at: 2025-11-20, likes: 30, note: "秋吉台を歩く一人称の旅動画" }
     - { post_url: "https://www.instagram.com/reel/DTU_JaOEvy8/", author: "@mayutabi_travel", posted_at: 2026-01-10, likes: 28, note: "日の出の秋吉台を写した動画" }
-    - { post_url: "https://www.instagram.com/p/Dd6TekNpNZK/", author: "@kitri3186", posted_at: 2026-09-30, likes: 9, note: "秋吉台の風景写真" }
-    - { post_url: "https://www.instagram.com/reel/DeghvndAbLQ/", author: "@grandpa_sensei", posted_at: 2026-10-15, likes: 2, note: "秋吉台の石碑とカルストをめぐる動画" }
+    - { post_url: "https://www.instagram.com/p/DfS7Bl7lFF3/", author: "@douminfufu", posted_at: 2026-11-03, likes: 790, note: "秋吉台国定公園の訪問カルーセル（石碑・案内板・パノラマ）" }
+    - { post_url: "https://www.instagram.com/reel/DgDNdxCSpq5/", author: "@nagamaru69", posted_at: 2026-11-22, likes: 110, note: "秋のカルスト台地・石灰岩・すすき・遊歩道のリール" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-18
-  note: "Googleマップにピンあり（place_id 565188025385375、営業中）。住所は美祢市秋芳町秋吉で公式サイトと一致"
+  checked_at: 2026-12-07
+  note: "Googleマップにピンあり（place_id 565188025385375、営業中）。住所は美祢市秋芳町秋吉で公式サイトと一致。2026-12-07再確認: 公式サイト（2026-11-25ニュース）と公式Instagram（最新2026-11-19）で案内継続を確認。カルスト展望台の建物は改修のため2026-07-07〜2027-03-26使用不可（公式告知）と確認しnoticesに追加、highlightsとsummaryの展望台表現を修正。関連投稿の再検索は秋芳洞等を含む広義47件のためfound_countは据え置き"

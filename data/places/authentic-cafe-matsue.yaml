@@ -17,10 +17,10 @@ official:
   instagram: "@authentic_cafe2023"
   instagram_url: "https://www.instagram.com/authentic_cafe2023/"
 
-highlights: [韓国風カフェ, ストロベリータルト, ラテアート, 夜カフェ]
+highlights: [韓国風カフェ, ストロベリータルト, ラテアート, 麻辣湯, 夜カフェ]
 
 related_posts:
-  captured_at: 2026-11-19
+  captured_at: 2026-12-07
   found_count: 11
   items:
     - { post_url: "https://www.instagram.com/p/DWYnxSXkSg2/", author: "@ackey0303", posted_at: 2026-03-27, likes: 210, note: "アイスコーヒーとスイーツを紹介するカルーセル" }
@@ -30,11 +30,11 @@ related_posts:
     - { post_url: "https://www.instagram.com/p/DZhQclkplJM/", author: "@authentic_cafe2023", posted_at: 2026-06-13, likes: 43, note: "夜カフェの開催を告知する公式投稿" }
     - { post_url: "https://www.instagram.com/p/DZcJQiTP0zo/", author: "@amokt_93", posted_at: 2026-06-11, likes: 42, note: "メロンのタルトを紹介する投稿" }
     - { post_url: "https://www.instagram.com/p/DWY5cHHicBk/", author: "@authentic_cafe2023", posted_at: 2026-03-27, likes: 28, note: "コーヒーカップを写した公式投稿" }
-    - { post_url: "https://www.instagram.com/p/DVOJigcCcI3/", author: "@authentic_cafe2023", posted_at: 2026-02-26, likes: 27, note: "コーヒーマグを写した公式投稿" }
-    - { post_url: "https://www.instagram.com/p/DYlYtevpZAY/", author: "@cafe_restrant_myfavorite", posted_at: 2026-05-21, likes: 14, note: "窓際の席でストロベリータルトを楽しむ投稿" }
+    - { post_url: "https://www.instagram.com/p/DfmVvQzJQNw/", author: "@authentic_cafe2023", posted_at: 2026-11-11, note: "麻辣湯メニューの公式投稿（いいね数は1.2Kと表示）" }
+    - { post_url: "https://www.instagram.com/p/DgY5mPbJpBJ/", author: "@authentic_cafe2023", posted_at: 2026-12-01, likes: 120, note: "クリスマスプレートの公式投稿" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-19
-  note: "Googleマップにピンあり（place_id 460684719690730、営業中）。住所は松江市玉湯町布志名637-87 STAND 2Fで公式アカウント・複数投稿と一致"
+  checked_at: 2026-12-07
+  note: "Googleマップにピンあり（place_id 460684719690730、営業中）。住所は松江市玉湯町布志名637-87 STAND 2Fで公式アカウント・複数投稿と一致。2026-12-07再確認: 公式Instagram最新2026-12-01で営業継続を確認、閉店・休業の兆候なし。公式・来店投稿で目立つ麻辣湯をhighlightsに追加"

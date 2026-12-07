@@ -20,10 +20,9 @@ official:
 highlights: [海に浮かぶ大鳥居, 朱塗りの社殿, 世界遺産, 干潮時の参道]
 
 related_posts:
-  captured_at: 2026-11-18
+  captured_at: 2026-12-07
   found_count: 15
   items:
-    - { post_url: "https://www.instagram.com/p/DNDBd3cTsJ3/", author: "@yoshimura_eriko", posted_at: 2025-08-07, likes: 17000, note: "厳島神社を中心とした宮島散策のカルーセル" }
     - { post_url: "https://www.instagram.com/p/DOgQpmckulm/", author: "@masa__nakamura", posted_at: 2025-09-12, likes: 2000, note: "干潮の大鳥居と社殿をめぐるカルーセル" }
     - { post_url: "https://www.instagram.com/p/DKJ-W3Tz_ld/", author: "@asahitasaki", posted_at: 2025-05-27, likes: 860, note: "大鳥居と社殿、宮島グルメをめぐるカルーセル（出典投稿）" }
     - { post_url: "https://www.instagram.com/p/Dds-EY6lOPB/", author: "@togistagram", posted_at: 2026-09-25, likes: 260, note: "宮島・厳島神社を訪れた広島旅行初日のカルーセル" }
@@ -31,10 +30,11 @@ related_posts:
     - { post_url: "https://www.instagram.com/p/DKOWAwbhzcs/", author: "@sky_it_corporate", posted_at: 2025-05-29, likes: 65, note: "干潮の大鳥居と社殿のカルーセル" }
     - { post_url: "https://www.instagram.com/reel/DFIRVnoTk4-/", author: "@ashitaka28118", posted_at: 2025-01-22, likes: 36, note: "子どもたちと訪れた厳島神社の家族動画" }
     - { post_url: "https://www.instagram.com/reel/DFdzjNxzAmm/", author: "@harumi_nam", posted_at: 2025-01-30, likes: 35, note: "フェリーで渡り厳島神社をめぐる家族動画" }
-    - { post_url: "https://www.instagram.com/reel/Dfl74tMSNXp/", author: "@sasurai11", posted_at: 2026-11-11, likes: 10, note: "朱塗りの回廊と大鳥居を歩く一人称動画" }
+    - { post_url: "https://www.instagram.com/p/DKn107DzwvF/", author: "@lee_haku", posted_at: 2025-06-08, note: "フェリー・大鳥居・回廊・弥山の宮島巡り（いいね数は2.3Kと表示）" }
+    - { post_url: "https://www.instagram.com/reel/DQoBL9KE26U/", author: "@floralgarden_yoko", posted_at: 2025-11-04, likes: 180, note: "干潮の大鳥居と社殿のリール" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-18
-  note: "Googleマップにピンあり（place_id 24567132722901775）。住所は廿日市市宮島町1-1で公式サイトと一致。Google Placesのデータ上はis_temporarily_closed=trueと出るが、2026-11-11の訪問リールをはじめ直近の訪問投稿が複数あり公式サイトも通常運営のため、データ側の誤りと判断"
+  checked_at: 2026-12-07
+  note: "Googleマップにピンあり（place_id 24567132722901775）。住所は廿日市市宮島町1-1で公式サイトと一致。Google Placesのデータ上はis_temporarily_closed=trueと出るが、2026-11-11の訪問リールをはじめ直近の訪問投稿が複数あり公式サイトも通常運営のため、データ側の誤りと判断。2026-12-07再確認: 検索で年中開門・12月は6:30–17:00の案内を確認、閉館の兆候なし。公式サイト直接取得は失敗したため東回廊補強の二次情報はnoticesに掲示せず"
