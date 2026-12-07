@@ -4,11 +4,18 @@
 <body>
 {{ partial "header.html" . }}
 
+<div class="crumb-bar">
+  <div class="crumb-inner">
+    <nav class="crumbs" aria-label="パンくず">
+      <a href="{{ site.Home.RelPermalink }}">ホーム</a>
+      <span class="crumb-sep">/</span>
+      <span class="crumb-current">お気に入り</span>
+    </nav>
+  </div>
+</div>
+
 <section class="fav-hero">
   <div class="fav-hero-inner" google-side-rail-overlap="false">
-    <nav class="breadcrumb" aria-label="パンくずリスト">
-      <a href="{{ site.Home.RelPermalink }}">ホーム</a><span class="breadcrumb-sep">›</span><span>お気に入り</span>
-    </nav>
     <div class="fav-hero-head">
       <div>
         <span class="search-eyebrow">Favorites</span>

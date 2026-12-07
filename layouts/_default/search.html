@@ -28,11 +28,18 @@
 {{ end }}
 {{ $tagStats = sort $tagStats "count" "desc" }}
 
+<div class="crumb-bar">
+  <div class="crumb-inner">
+    <nav class="crumbs" aria-label="パンくず">
+      <a href="{{ site.Home.RelPermalink }}">ホーム</a>
+      <span class="crumb-sep">/</span>
+      <span class="crumb-current">検索結果一覧</span>
+    </nav>
+  </div>
+</div>
+
 <section class="search-hero">
   <div class="search-hero-inner" google-side-rail-overlap="false">
-    <nav class="breadcrumb" aria-label="パンくずリスト">
-      <a href="{{ site.Home.RelPermalink }}">ホーム</a><span class="breadcrumb-sep">›</span><span>検索結果一覧</span>
-    </nav>
     <div class="search-hero-head">
       <div>
         <span class="search-eyebrow">Chugoku Discovery</span>

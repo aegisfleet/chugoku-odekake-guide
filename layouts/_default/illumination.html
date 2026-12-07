@@ -5,11 +5,18 @@
 {{ partial "header.html" . }}
 {{ $illumi := partial "illumination-data.html" . }}
 
+<div class="crumb-bar">
+  <div class="crumb-inner">
+    <nav class="crumbs" aria-label="パンくず">
+      <a href="{{ site.Home.RelPermalink }}">ホーム</a>
+      <span class="crumb-sep">/</span>
+      <span class="crumb-current">イルミネーション特集</span>
+    </nav>
+  </div>
+</div>
+
 <section class="illumi-hero">
   <div class="illumi-hero-inner">
-    <nav class="breadcrumb" aria-label="パンくずリスト">
-      <a href="{{ site.Home.RelPermalink }}">ホーム</a><span class="breadcrumb-sep">›</span><span>イルミネーション特集</span>
-    </nav>
     <span class="illumi-eyebrow">Winter Illumination</span>
     <h1>イルミネーション特集 2026-2027</h1>
     <p>中国地方5県で開催中・開催予定のイルミネーションとライトアップをまとめました。Instagramの投稿をもとにAIがキュレーションしています。点灯時間や料金などの最新情報は、各スポットのGoogleマップでご確認ください。</p>
