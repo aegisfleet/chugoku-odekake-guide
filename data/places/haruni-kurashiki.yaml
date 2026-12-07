@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DHX8oqayEnP/"
   author: "@risa_foodgram"
 maps_url: "https://www.google.com/maps/search/?api=1&query=HARUNI+倉敷市新田"
+maps_cid: "268492777857944482"
 maps_place_id: "ChIJ1d0UrsxXUTURogv7SMLguQM"
 featured: false
 status: active

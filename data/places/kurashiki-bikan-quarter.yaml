@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DQwBlYbkxA_/"
   author: "@r.sato1993"
 maps_url: "https://www.google.com/maps/search/?api=1&query=倉敷美観地区"
+maps_cid: "1283078672125463998"
 maps_place_id: "ChIJ1do4lkdWUTURvg3rFkFpzhE"
 featured: false
 status: active

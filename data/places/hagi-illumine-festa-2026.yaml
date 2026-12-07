@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DgUjLTDE-kA/"
   author: "@hara.da72"
 maps_url: "https://www.google.com/maps/search/?api=1&query=萩駅"
+maps_cid: "6883615491182529380"
 maps_place_id: "ChIJTbz6A3ilRDURZItPetGDh18"
 featured: false
 status: active

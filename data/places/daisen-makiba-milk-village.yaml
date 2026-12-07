@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DZjyNIgBeJg/"
   author: "@tottori_trip_"
 maps_url: "https://www.google.com/maps/search/?api=1&query=大山まきば+みるくの里"
+maps_cid: "3248512951887912355"
 maps_place_id: "ChIJCW_LjZyKVjURo92IgVEJFS0"
 featured: false
 status: active

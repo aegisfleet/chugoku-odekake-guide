@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/reel/DgcWHk0yrEm/"
   author: "@nanamo.moto"
 maps_url: "https://www.google.com/maps/search/?api=1&query=はい！からっと横丁"
+maps_cid: "15603394132717559300"
 maps_place_id: "ChIJx7zMNJm9QzURBF4LG0tkitg"
 featured: false
 status: active

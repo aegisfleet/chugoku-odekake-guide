@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/Df7DalwR3NO/"
   author: "@hiroshima_pref_art_museum"
 maps_url: "https://www.google.com/maps/search/?api=1&query=縮景園+広島市"
+maps_cid: "15529573244945129955"
 maps_place_id: "ChIJAfBmWKmYWjUR42FdSpYghNc"
 featured: false
 status: active

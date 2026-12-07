@@ -9,6 +9,7 @@ source:
   post_url: "https://www.instagram.com/p/DfQZAiGkzBr/"
   author: "@biro_chan"
 maps_url: "https://www.google.com/maps/search/?api=1&query=Nice+Coffee+Stand+広島市中区小町"
+maps_cid: "10045568013710867203"
 maps_place_id: "ChIJ-065AgqjWjURAztDgOIGaYs"
 featured: false
 status: active
