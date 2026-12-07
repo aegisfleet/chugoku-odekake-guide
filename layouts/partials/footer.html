@@ -10,10 +10,12 @@
         <p class="footer-nav-title">ナビゲーション</p>
         <nav class="footer-nav">
           <a href="{{ site.Home.RelPermalink }}">ホーム</a>
+          <a href="{{ "routes/" | relURL }}">観光ルート</a>
+          <a href="{{ "illumination/" | relURL }}">イルミネーション特集</a>
           <a href="{{ "accounts/" | relURL }}">情報源アカウント一覧</a>
         </nav>
         <p class="footer-nav-title footer-nav-title--spaced">対象エリア</p>
-        <div class="footer-areas"><span>広島県</span><span>岡山県</span><span>山口県</span><span>島根県</span><span>鳥取県</span></div>
+        <div class="footer-areas">{{ range slice "広島県" "岡山県" "山口県" "島根県" "鳥取県" }}<a href="{{ printf "search/?pref=%s" . | relURL }}">{{ . }}</a>{{ end }}</div>
       </div>
     </div>
     <div class="footer-bottom">

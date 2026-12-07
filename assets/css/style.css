@@ -564,7 +564,8 @@ a.tag { text-decoration: none; cursor: pointer; }
 .footer-nav a { font-size: 13px; color: var(--muted); text-decoration: none; }
 .footer-nav a:hover { color: var(--primary); }
 .footer-areas { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
-.footer-areas span { font-size: 11px; background: var(--tag-bg); color: var(--tag-text); padding: 4px 11px; border-radius: 999px; }
+.footer-areas a { font-size: 11px; background: var(--tag-bg); color: var(--tag-text); padding: 4px 11px; border-radius: 999px; text-decoration: none; }
+@media (hover: hover) { .footer-areas a:hover { color: var(--primary); } }
 .footer-bottom { border-top: 1px solid var(--border); margin-top: 26px; padding-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; font-size: 12px; color: var(--faint); }
 @media (max-width: 800px) { .footer-grid { grid-template-columns: 1fr; } }
 
