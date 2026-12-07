@@ -836,7 +836,7 @@ a.tag { text-decoration: none; cursor: pointer; }
 .route-stop { display: flex; gap: 20px; padding: 14px 0; position: relative; }
 .route-stop-time { width: 56px; flex-shrink: 0; text-align: right; font-size: 15px; font-weight: 800; color: var(--primary); padding-top: 14px; }
 .route-stop-body { flex: 1; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 20px; box-shadow: var(--shadow-md); position: relative; }
-.route-stop-body::before { content: ""; position: absolute; left: -25px; top: 20px; width: 10px; height: 10px; border-radius: 50%; background: var(--primary); border: 2px solid var(--bg); }
+.route-stop-body::before { content: ""; position: absolute; left: -7px; top: 20px; width: 10px; height: 10px; border-radius: 50%; background: var(--primary); border: 2px solid var(--bg); }
 .route-stop-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .route-stop-num { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: #9d3e1a; color: #fff; font-size: 12px; font-weight: 800; flex-shrink: 0; }
 .route-stop-name { font-size: 17px; font-weight: 800; color: var(--heading); text-decoration: none; }
@@ -848,5 +848,5 @@ a.tag { text-decoration: none; cursor: pointer; }
   .route-timeline::before { left: 51px; }
   .route-stop { gap: 14px; }
   .route-stop-time { width: 38px; font-size: 13px; }
-  .route-stop-body::before { left: -19px; }
+  .route-stop-body::before { left: -7px; }
 }
