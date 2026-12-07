@@ -1,0 +1,52 @@
+slug: pechunia-cafe-kurashiki
+name: Pechunia cafe
+kind: shop
+tags: [カフェ, 夜カフェ, スイーツ]
+area: { prefecture: 岡山県, label: 倉敷市・鶴形 }
+summary: 倉敷美観地区の近くにある夜カフェ。ベッドのような小上がり席や個室感のある空間で、季節のパフェやチーズケーキ、モクテルなどをゆっくり楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DeeM9LvvnaX/"
+  author: "@gonsu_okayama_gourmet"
+maps_url: "https://www.google.com/maps/search/?api=1&query=Pechunia+cafe+倉敷市鶴形2-9-30"
+maps_cid: "1284043572641033023"
+maps_place_id: "ChIJ68hmagBXUTURP2tkf9PW0RE"
+featured: false
+status: active
+added_at: 2026-12-07
+
+official:
+  instagram: "@pechunia.cafe"
+  instagram_url: "https://www.instagram.com/pechunia.cafe/"
+
+highlights:
+  - 季節のパフェ
+  - 黒ごまバスクチーズケーキ
+  - ベイクドチーズケーキ
+  - 抹茶テリーヌ
+  - モクテル
+  - ベッド風の小上がり席・個室感のある空間
+  - 花をあしらったスイーツ
+
+related_posts:
+  captured_at: 2026-12-07
+  found_count: 24
+  items:
+    - { post_url: "https://www.instagram.com/reel/DeeM9LvvnaX/", author: "@gonsu_okayama_gourmet", posted_at: 2026-10-14, likes: 1600, note: "個室感のある空間とチーズケーキ、抹茶テリーヌのリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DerOJ3UgUCz/", author: "@miya____gohan", posted_at: 2026-10-19, likes: 447, note: "スイーツやパフェ、モクテルと店内席を紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DgFAiIgE87_/", author: "@akihiro652", posted_at: 2026-11-23, likes: 210, note: "小上がり席で季節のパフェを楽しむ様子" }
+    - { post_url: "https://www.instagram.com/reel/DePGqZbAQPS/", author: "@azu_0906", posted_at: 2026-10-08, likes: 138, note: "夜の店内とスイーツのリール" }
+    - { post_url: "https://www.instagram.com/p/DeBjh-PnyPV/", author: "@citrine___00", posted_at: 2026-10-03, likes: 110, note: "開店直後の店内と黒ごまバスクチーズケーキ" }
+    - { post_url: "https://www.instagram.com/reel/Dd_ZSSiJbgU/", author: "@_________.kh_cafe", posted_at: 2026-10-02, likes: 83, note: "開店日の店内とケーキ、ドリンクのリール" }
+    - { post_url: "https://www.instagram.com/p/DecAu67E1Op/", author: "@koni_521", posted_at: 2026-10-13, likes: 76, note: "ケーキ3種とメニュー、店内" }
+    - { post_url: "https://www.instagram.com/reel/DejJCDdsjd-/", author: "@okayama_no_iitoko", posted_at: 2026-10-16, likes: 62, note: "小上がり席でスイーツを楽しむリール" }
+    - { post_url: "https://www.instagram.com/p/DeJx6c4Dzp3/", author: "@hiroshi3527o", posted_at: 2026-10-06, likes: 56, note: "ベイクドチーズケーキとコーヒー、夜の外観" }
+
+notices:
+  - { date: "2026-12-07", text: "2026年12月31日〜2027年1月7日は年末年始休業（公式Instagramの2027年1月カレンダーより）。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-07
+  note: "長くピン未確認だったが、Maps MCP（resolve_names HIGH、search_placesで名称・倉敷市鶴形2丁目9-30の住所一致）でピンを初確認。公式プロフィールの住所とも一致。公式が2026-12-03に2027年1月の営業カレンダーを投稿しており営業継続。関連投稿のいいね数は、@akihiro652（210）と@koni_521（76）が検索表示値、それ以外は投稿URL直接照会値。"

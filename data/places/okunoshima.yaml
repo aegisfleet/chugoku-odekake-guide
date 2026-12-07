@@ -1,0 +1,42 @@
+slug: okunoshima
+name: 大久野島
+kind: spot
+tags: [うさぎ島, 島, 瀬戸内海国立公園, 歴史]
+area: { prefecture: 広島県, label: 竹原市忠海町 }
+summary: 竹原市忠海の沖合、瀬戸内海国立公園にある周囲約4.3kmの島。野生のうさぎが多く暮らす「うさぎ島」として知られ、忠海港から船で約15分で渡れる。一般車両は走っておらず、島内は徒歩やレンタサイクルで巡る。一方で戦時中は毒ガス製造の拠点だったため「地図から消された島」とも呼ばれ、工場跡などの遺構や大久野島毒ガス資料館がその歴史を伝えている。島内唯一の宿泊施設・休暇村大久野島では日帰り入浴や食事も利用できる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DG0RpdIyqpS/"
+  author: "@uta_utako"
+maps_url: "https://www.google.com/maps/search/?api=1&query=大久野島+竹原市忠海町"
+maps_cid: "5243993069233902842"
+maps_place_id: "ChIJRUPQRzBFUDUR-hRMoOlnxkg"
+featured: false
+status: active
+added_at: 2026-12-07
+
+official:
+  website: "https://www.qkamura.or.jp/ohkuno/"
+  website_label: 休暇村大久野島公式サイト
+
+highlights: [野生のうさぎ, 毒ガス資料館と工場跡, 瀬戸内海の眺望, 休暇村大久野島, うさぎのポスト]
+
+related_posts:
+  captured_at: 2026-12-07
+  found_count: 36
+  items:
+    - { post_url: "https://www.instagram.com/p/DG0RpdIyqpS/", author: "@uta_utako", posted_at: 2025-03-05, likes: 3375, note: "夕日を背にしたうさぎの単独主役写真（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DIlXO3EvveZ/", author: "@_wakapon_", posted_at: 2025-04-18, likes: 2200, note: "うさぎのポストなど島内を巡る訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DSMlR81D53Y/", author: "@tomoko_sakamoto423", posted_at: 2025-12-13, likes: 1643, note: "うさぎへの餌やり訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DFhYKyqyLoJ/", author: "@nacky_k829", posted_at: 2025-02-01, likes: 1500, note: "島の歴史にも触れる訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DPsbwBwkt-e/", author: "@kurusu_usako", posted_at: 2025-10-12, likes: 650, note: "島滞在のvlogリール" }
+    - { post_url: "https://www.instagram.com/p/DGCmwLxttZQ/", author: "@hp_maplekun", posted_at: 2025-02-14, likes: 300, note: "広島県警察公式による島内パトロール投稿" }
+    - { post_url: "https://www.instagram.com/p/DPMFncKkx5v/", author: "@itokoscone2", posted_at: 2025-09-29, likes: 285, note: "島内を巡る訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DQzFP3BEhsS/", author: "@spg21.21", posted_at: 2025-11-08, likes: 273, note: "ぬいぐるみと巡る島内リール" }
+    - { post_url: "https://www.instagram.com/reel/Dfoy3wOC4hz/", author: "@gangjiangben", posted_at: 2026-11-12, likes: 190, note: "2026年11月3日訪問の島内散策リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-07
+  note: "出典投稿の位置情報タグ・公式住所（竹原市忠海町大久野島）・Googleマップ（Maps MCP resolve_names HIGH、search_placesで名称・住所一致）が一致。休暇村公式サイトの通常営業と2026年11月3日訪問のリールで訪問可能を確認。うさぎの頭数は情報源で割れるためsummaryに入れていない。関連投稿のいいね数は、@_wakapon_（約2,200）・@nacky_k829（約1,500）・@kurusu_usako（約650）が検索表示の概数、それ以外は投稿URL直接照会値。人物中心の投稿と竹原市内の別施設「うさぎの楽園」の投稿は除外。"

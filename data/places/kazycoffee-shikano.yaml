@@ -1,0 +1,45 @@
+slug: kazycoffee-shikano
+name: kazycoffee鹿野店
+kind: shop
+tags: [カフェ, 生クリームスイーツ, 夜カフェ]
+area: { prefecture: 鳥取県, label: 鳥取市鹿野町・宮方 }
+summary: 旧勝谷幼稚園の建物を活かした城下町・鹿野町のカフェで、大山町の人気店の2号店として2025年12月にオープン。白バラ生クリームを使った「飲む生クリーム」「食べる生クリーム」などの飲むスイーツと青いりんご飴が看板で、金・土曜は夜カフェも開く。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DUmxz1pk_t2/"
+  author: "@tottorimagazine"
+maps_url: "https://www.google.com/maps/search/?api=1&query=kazycoffee鹿野店+鳥取市鹿野町宮方148-3"
+maps_cid: "17872449560789069654"
+maps_place_id: "ChIJvQhKHR_rVTURVi_r6C6yB_g"
+featured: false
+status: active
+added_at: 2026-12-07
+
+official:
+  instagram: "@kazycoffee_shikano"
+  instagram_url: "https://www.instagram.com/kazycoffee_shikano/"
+
+highlights: [食べる生クリーム, 生クリームラテ（フレーバー選択可）, 青いりんご飴, かじいのクリームパン, 旧勝谷幼稚園の校舎空間, 金・土曜の夜カフェ]
+
+related_posts:
+  captured_at: 2026-12-07
+  found_count: 29
+  items:
+    - { post_url: "https://www.instagram.com/reel/DUmxz1pk_t2/", author: "@tottorimagazine", posted_at: 2026-02-11, likes: 628, note: "旧勝谷幼稚園跡に開いた2号店の紹介リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/Df4ArvRpFEM/", author: "@kazycoffee_shikano", posted_at: 2026-11-18, likes: 478, note: "公式による経営状況と鹿野町を盛り上げる仲間募集の呼びかけ" }
+    - { post_url: "https://www.instagram.com/p/DaPAowJjOjx/", author: "@tj_lazuda", posted_at: 2026-07-01, likes: 345, note: "生クリームを山盛りにしたクリームパンなどの紹介" }
+    - { post_url: "https://www.instagram.com/p/DPygq_WkzV1/", author: "@kazycoffee", posted_at: 2025-10-14, likes: 334, note: "本店公式による鹿野店出店決定の告知" }
+    - { post_url: "https://www.instagram.com/reel/DSMhSYbAeWS/", author: "@tottori_trip_", posted_at: 2025-12-13, likes: 319, note: "オープン直後の店内と生クリームラテの紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DSTbb5GkfBq/", author: "@tottorizumu", posted_at: 2025-12-16, likes: 302, note: "鹿野町への出店と開店日の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DUDG2cRgX77/", author: "@tottori_trip_", posted_at: 2026-01-28, likes: 291, note: "校舎のような店内と飲むスイーツの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DgKKjPoOdq5/", author: "@tani_tottori_gourmet", posted_at: 2026-11-25, likes: 216, note: "食べる生クリームと生ハムクリームチーズサンドの訪問記" }
+    - { post_url: "https://www.instagram.com/reel/DSNB8k7k_H6/", author: "@kazycoffee", posted_at: 2025-12-13, likes: 194, note: "本店公式による鹿野店オープンの報告" }
+
+notices:
+  - { date: "2026-12-07", text: "2026年12月12日の1周年に合わせ、当日限定の特典（サイズアップ／ソース追加／生クリーム増量のいずれか無料）が公式から告知されている。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-07
+  note: "出典投稿・公式プロフィール・Googleマップ（Maps MCP resolve_names HIGH、search_placesで名称・住所一致）の3者で鳥取市鹿野町宮方148-3が一致。大山町御来屋の本店とは別店舗であることを全投稿で確認。公式が2026-12-07に1周年告知を投稿しており営業継続（2026-11-18に経営の苦戦と仲間募集の投稿あり、閉店発表ではない）。関連投稿のいいね数は全件投稿URL直接照会値。"
