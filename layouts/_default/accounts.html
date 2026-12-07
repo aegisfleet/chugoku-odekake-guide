@@ -3,6 +3,15 @@
 <head>{{ partial "head.html" . }}</head>
 <body>
 {{ partial "header.html" . }}
+<div class="crumb-bar">
+  <div class="crumb-inner">
+    <nav class="crumbs" aria-label="パンくず">
+      <a href="{{ site.Home.RelPermalink }}">ホーム</a>
+      <span class="crumb-sep">/</span>
+      <span class="crumb-current">情報源アカウント</span>
+    </nav>
+  </div>
+</div>
 <main>
 <section class="home-section">
   <h1 class="home-section-title">情報源アカウント</h1>
