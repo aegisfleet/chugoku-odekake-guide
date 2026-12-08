@@ -1,0 +1,49 @@
+slug: hiroshima-christmas-market-2026
+name: ひろしまクリスマスマーケット2026
+kind: event
+tags: [クリスマスマーケット, イルミネーション, グルメ, 雑貨]
+area: { prefecture: 広島県, label: 広島市中区・ひろしまゲートパークプラザ }
+summary: 旧広島市民球場跡地のひろしまゲートパークプラザで開かれる冬のマーケット。三角屋根のヒュッテが並び、温かい飲み物や食事、雑貨の店とイルミネーション、ステージ企画が楽しめる。12月24日・25日は有料入場券が必要な点に注意。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DfLefYcKLG7/"
+  author: "@hiroshima_christmas"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ひろしまゲートパークプラザ+広島市中区基町5"
+maps_cid: "13770688546847649650"
+maps_place_id: "ChIJB48n4LujWjURcu9k60VQG78"
+featured: false
+status: active
+added_at: 2026-12-08
+period: { start: 2026-12-04, end: 2026-12-25 }
+
+official:
+  instagram: "@hiroshima_christmas"
+  instagram_url: "https://www.instagram.com/hiroshima_christmas/"
+  website: "https://hiroshima-christmas.com/index.html"
+  website_label: 公式サイト
+
+highlights:
+  - ヒュッテのグルメと雑貨
+  - ブーツ型マグカップ
+  - イルミネーション
+  - ステージ企画
+
+related_posts:
+  captured_at: 2026-12-08
+  found_count: 15
+  items:
+    - { post_url: "https://www.instagram.com/p/DfLefYcKLG7/", author: "@hiroshima_christmas", posted_at: 2026-11-01, likes: 2805, note: "公式の開催決定告知ポスター（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DgepovwH2EV/", author: "@hiroshima.gate.park", posted_at: 2026-12-03, likes: 225, note: "会場公式アカウントによる開催案内" }
+    - { post_url: "https://www.instagram.com/reel/DgkbiI1v0xD/", author: "@masa38842", posted_at: 2026-12-05, likes: 208, note: "会場を歩く夜の様子のリール" }
+    - { post_url: "https://www.instagram.com/p/DfQ3fjck7eT/", author: "@hiroshima_christmas", posted_at: 2026-11-03, likes: 188, note: "ブーツ型マグカップ販売の公式告知" }
+    - { post_url: "https://www.instagram.com/p/DgY9tnTmuiW/", author: "@hiroshima_christmas", posted_at: 2026-12-01, likes: 168, note: "開幕週末のステージ企画の公式告知" }
+    - { post_url: "https://www.instagram.com/p/DgfnXFNEnHC/", author: "@tuyopn", posted_at: 2026-12-04, likes: 67, note: "開幕前日の点灯準備を外から撮った写真" }
+    - { post_url: "https://www.instagram.com/reel/DgkSO3EzitO/", author: "@suguru_994", posted_at: 2026-12-05, likes: 34, note: "大きなクリスマスツリーのある会場のリール" }
+    - { post_url: "https://www.instagram.com/p/DggD9MYEl4K/", author: "@fukumotohiroyuki", posted_at: 2026-12-04, likes: 19, note: "開幕前日の会場の様子（期間4〜25日と明記）" }
+    - { post_url: "https://www.instagram.com/p/DgjD_RjDzXi/", author: "@fabmartha", posted_at: 2026-12-05, likes: 17, note: "夜のステージ演奏の様子" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-08
+  note: "開催期間・会場は公式告知と複数報道で一致（2026-12-04〜25、ひろしまゲートパークプラザ、24・25日は有料券）。Mapsは会場ピンを記録（resolve_names MEDIUM、search_placesで名称・広島市中区基町5-25一致）。いいね数は全件投稿URL直接照会値。調査中にInstagramの429が発生したため以降の新規調査は停止した。"

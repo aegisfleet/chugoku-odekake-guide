@@ -1,0 +1,49 @@
+slug: muku-okayama
+name: muku.
+kind: shop
+tags: [カフェ, 夜カフェ, スイーツ, クレープ]
+area: { prefecture: 岡山県, label: 岡山市北区・平和町 }
+summary: 岡山駅から歩ける平和町にある、白を基調とした曲線のカウンターが印象的なカフェ。季節のフルーツを使ったショートケーキや、注文ごとに焼くクレープなどのスイーツとコーヒー・紅茶を、夜遅くまでゆっくり楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DbqYwaOvGS4/"
+  author: "@gonsu_okayama_gourmet"
+maps_url: "https://www.google.com/maps/search/?api=1&query=muku.+岡山県岡山市北区平和町7-2+パークサイド平和町1階"
+maps_cid: "12729093385864812852"
+maps_place_id: "ChIJXX-QfQAHVDURNBk_Kf7SprA"
+featured: false
+status: active
+added_at: 2026-12-08
+
+official:
+  instagram: "@muku.okayama"
+  instagram_url: "https://www.instagram.com/muku.okayama/"
+
+highlights:
+  - 季節のショートケーキ
+  - 季節のクレープ（無花果・栗など）
+  - ヌテラクレープ
+  - ブラウニーバスクチーズケーキ
+  - 生チョコタルト
+  - カフェラテ・紅茶・マサラチャイ
+  - 白基調で曲線のあるカウンター席
+
+related_posts:
+  captured_at: 2026-12-08
+  found_count: 35
+  items:
+    - { post_url: "https://www.instagram.com/reel/DbqYwaOvGS4/", author: "@gonsu_okayama_gourmet", posted_at: 2026-08-05, likes: 842, note: "季節のショートケーキとブラウニーバスクチーズケーキ、行列と店内のリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Daq8p0ZE0LZ/", author: "@hiroko3166", posted_at: 2026-07-11, likes: 410, note: "開店直後の夜訪問でヌテラクレープとチャイ、曲線カウンターのカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DdbNz6Hz_W4/", author: "@chie_cafetime", posted_at: 2026-09-18, likes: 406, note: "葡萄のショートケーキとバスクチーズケーキ、岡山駅からの道のりのリール" }
+    - { post_url: "https://www.instagram.com/p/DeDJ112k6N4/", author: "@hiroko3166", posted_at: 2026-10-03, likes: 351, note: "無花果のクレープと無花果とアールグレイのショートケーキのカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/Ddr1unIToTT/", author: "@okayamafood77", posted_at: 2026-09-24, likes: 350, note: "無花果のクレープとケーキ、店内のリール" }
+    - { post_url: "https://www.instagram.com/p/Dccn2Z3GZtT/", author: "@okayamasiiiii", posted_at: 2026-08-24, likes: 347, note: "クレープ2種と曲線カウンターの店内のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/Dc5KBESn-WE/", author: "@risa_foodgram", posted_at: 2026-09-04, likes: 326, note: "シャインマスカットのショートケーキと生チョコタルトのカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DeyZf81gcso/", author: "@okayamafood77", posted_at: 2026-10-22, likes: 300, note: "果物をのせたクレープとラテのカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DaPp9bTCbgT/", author: "@_riiiiiiiiiiy_", posted_at: 2026-07-01, likes: 259, note: "アメリカンチェリーのショートケーキとヌテラクレープのカルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-08
+  note: "長くピン未確認だったが2026-12-07にMaps MCPで初確認し、12-08に再確認（resolve_namesはMEDIUMだがsearch_placesで名称・平和町7-2パークサイド平和町1階の住所が一致し、place_id・CIDとも前日と同一）。京橋町の同名店とは別店。公式プロフィールの住所一致、公式最新投稿は2026-12-08で営業継続。@okayamafood77の2件は直接照会でいいね数が返らないため検索表示値、それ以外は投稿URL直接照会値。"

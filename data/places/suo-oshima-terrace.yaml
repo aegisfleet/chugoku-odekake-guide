@@ -1,0 +1,53 @@
+slug: suo-oshima-terrace
+name: SUO OSHIMA TERRACE（周防大島テラス）
+kind: stay
+tags: [プライベートヴィラ, オーシャンフロント, プライベートサウナ, 鉄板焼レストラン, 2026年開業]
+area: { prefecture: 山口県, label: 周防大島町・小松 }
+summary: 大島大橋を渡ってすぐ、かつての大観荘跡地に2026年11月10日に開業した全6棟の独立型ヴィラ。全室オーシャンフロントでプライベートサウナとスパを備え、瀬戸内の食材を焼き上げる鉄板焼レストラン「燈台亭」を併設する。海峡の景色を眺めながら静かに過ごすための滞在型施設。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DfeT2cTEamQ/"
+  author: "@nozokoneko"
+maps_url: "https://www.google.com/maps/search/?api=1&query=SUO+OSHIMA+TERRACE+周防大島町小松1656-3"
+maps_cid: "11154609386057025399"
+maps_place_id: "ChIJ71jRIAA_RTURd8cqECMizZo"
+featured: false
+status: active
+added_at: 2026-12-08
+
+official:
+  instagram: "@suooshima.terrace"
+  instagram_url: "https://www.instagram.com/suooshima.terrace/"
+  website: "https://suooshimaterrace.com/"
+  website_label: 公式サイト
+
+highlights:
+  - 全6棟の独立型ヴィラ
+  - 全室オーシャンフロント
+  - 全室プライベートサウナ＆スパ
+  - 鉄板焼レストラン燈台亭併設
+  - 旧大観荘跡地
+  - 大島大橋を渡ってすぐ
+
+related_posts:
+  captured_at: 2026-12-08
+  found_count: 10
+  items:
+    - { post_url: "https://www.instagram.com/p/DfeT2cTEamQ/", author: "@nozokoneko", posted_at: 2026-11-08, likes: 190, note: "開業セレモニーと客室・燈台亭のカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Dfi1LzGk6fw/", author: "@suooshima.terrace", posted_at: 2026-11-10, likes: 167, note: "公式のグランドオープン告知カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DfmBwD7kvpP/", author: "@tryangle1983", posted_at: 2026-11-11, likes: 97, note: "取材レポート。住所・完全予約制・定休日なしの根拠" }
+    - { post_url: "https://www.instagram.com/p/DgSZ04oAU5Z/", author: "@taesnamy", posted_at: 2026-11-28, likes: 68, note: "宿泊滞在記のカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DfuPi2kTi2z/", author: "@_keiko_ohno_", posted_at: 2026-11-14, likes: 66, note: "燈台亭のリール" }
+    - { post_url: "https://www.instagram.com/reel/Df67G6Jxyb1/", author: "@hitosara_official", posted_at: 2026-11-25, likes: 55, note: "燈台亭の料理紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DfvVYuXk_SF/", author: "@_keiko_ohno_", posted_at: 2026-11-14, likes: 55, note: "Suite Villa HERITAGE の夜の様子" }
+    - { post_url: "https://www.instagram.com/p/DbutxfjE25U/", author: "@suooshima.terrace", posted_at: 2026-08-07, likes: 49, note: "公式アカウント開設・開業予告" }
+    - { post_url: "https://www.instagram.com/p/DfmZGQDE3xP/", author: "@takako_sada", posted_at: 2026-11-11, likes: 38, note: "食事前のヴィラ見学カルーセル" }
+
+notices:
+  - { date: "2026-12-08", text: "ヴィラ・レストラン共に完全予約制で、定休日なし（取材投稿より）。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-08
+  note: "長くピン未確認だったがMaps MCP search_placesで「周防大島テラス」・周防大島町小松1656-3が一致しピンを初確認（resolve_namesはMEDIUMで別IDを返したためsearch側IDを採用）。住所表記揺れ1656-3／1658-5あり。「Setouchi Island Stays Suo Oshima」は別施設。11-28宿泊記・11-25燈台亭投稿で営業継続。@tryangle1983の97いいねは検索表示値、それ以外は投稿URL直接照会値。"

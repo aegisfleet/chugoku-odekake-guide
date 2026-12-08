@@ -1,0 +1,49 @@
+slug: yaegaki-jinja
+name: 八重垣神社
+kind: spot
+tags: [神社, 縁結び, 鏡の池, パワースポット]
+area: { prefecture: 島根県, label: 松江市・佐草町 }
+summary: 素盞嗚尊と稲田姫命を祀り、縁結びの神社として知られる松江の古社。奥の院・佐久佐女の森にある鏡の池では、占い用紙に硬貨をのせて浮かべ、沈み方で縁を占う体験ができる。夫婦椿など、良縁にまつわる見どころが境内の随所にある。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DcCqx7NS5Xt/"
+  author: "@chi_sama555"
+maps_url: "https://www.google.com/maps/search/?api=1&query=八重垣神社+松江市佐草町227"
+maps_cid: "5587807068283527805"
+maps_place_id: "ChIJ6V3KpzYbVzURfeJ0Uuzgi00"
+featured: false
+status: active
+added_at: 2026-12-08
+
+official:
+  instagram: "@yaegakijinja"
+  instagram_url: "https://www.instagram.com/yaegakijinja/"
+  website: "https://yaegakijinja.or.jp"
+  website_label: 公式サイト
+
+highlights:
+  - 鏡の池の縁占い
+  - 佐久佐女の森
+  - 夫婦椿
+  - 天鏡神社
+  - 縁結びの大親神
+
+related_posts:
+  captured_at: 2026-12-08
+  found_count: 30
+  items:
+    - { post_url: "https://www.instagram.com/reel/DcCqx7NS5Xt/", author: "@chi_sama555", posted_at: 2026-08-15, likes: 47531, note: "鏡の池の縁占い用紙のそばにカエルが現れるリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DRiPXrjk3tl/", author: "@ema.k_shrinetrip", posted_at: 2025-11-27, likes: 1303, note: "鳥居・夫婦椿・拝殿・鏡の池まで境内を巡るカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DUcNpCck-Op/", author: "@maron_09_", posted_at: 2026-02-07, likes: 1139, note: "鏡の池の縁占いを中心にした参拝カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DTPoEtQka6m/", author: "@tsugumoco", posted_at: 2026-01-08, likes: 621, note: "佐久佐女の森と鏡の池の神秘的な雰囲気を伝えるカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DY_YEdDxZYK/", author: "@suzubell2022", posted_at: 2026-05-31, likes: 589, note: "森の中の小祠と鏡の池周辺の風景写真" }
+    - { post_url: "https://www.instagram.com/p/Dd58axczbqZ/", author: "@tmfy512", posted_at: 2026-09-30, likes: 271, note: "拝殿正面の写真と縁結びの由緒紹介" }
+    - { post_url: "https://www.instagram.com/reel/DJENBH2THJd/", author: "@___pink_rabbit____", posted_at: 2025-04-30, likes: 238, note: "鏡の池占いと御朱印・お守りを紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DGXteCQT-a9/", author: "@takemochi.y", posted_at: 2025-02-22, likes: 232, note: "鏡の池の縁占いの手順を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DbPHAbKh5u3/", author: "@japan8671869", posted_at: 2026-07-26, likes: 168, note: "境内と鏡の池を巡る静かなリール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-08
+  note: "Maps MCP resolve_names HIGH、search_placesで名称・松江市佐草町227の住所一致。奥出雲町の同名神社とは別で、採用投稿は位置情報・住所明記で松江市の当社と確認。公式サイト稼働中、直近の参拝投稿も複数あり閉館なし。いいね数は全件投稿URL直接照会値。"

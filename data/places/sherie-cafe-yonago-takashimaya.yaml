@@ -1,0 +1,46 @@
+slug: sherie-cafe-yonago-takashimaya
+name: SHERIE CAFE 米子髙島屋店
+kind: shop
+tags: [カフェ, パフェ, アフタヌーンティー, ベーグル]
+area: { prefecture: 鳥取県, label: 米子市・角盤町 }
+summary: 安来の人気カフェの2号店として、JU米子髙島屋5階に2026年4月25日にオープン。高級家具に囲まれた落ち着いた空間で、鳥取県産の食材を活かした季節のパフェやアフタヌーンティー、大山小麦のベーグルなどが楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DXrC3O4D9Tn/"
+  author: "@otona.tottori.japan"
+maps_url: "https://www.google.com/maps/search/?api=1&query=SHERIE+CAFE+米子髙島屋店+米子市角盤町1丁目30"
+maps_cid: "3875298574504074536"
+maps_place_id: "ChIJCS3EAgD3VjURKJ3kc4XTxzU"
+featured: false
+status: active
+added_at: 2026-12-08
+
+official:
+  instagram: "@sherie_cafe_yonagotakashimaya"
+  instagram_url: "https://www.instagram.com/sherie_cafe_yonagotakashimaya/"
+
+highlights:
+  - 季節のパフェ
+  - アフタヌーンティー
+  - 大山小麦のベーグル
+  - 季節限定かき氷
+
+related_posts:
+  captured_at: 2026-12-08
+  found_count: 40
+  items:
+    - { post_url: "https://www.instagram.com/reel/DXrC3O4D9Tn/", author: "@otona.tottori.japan", posted_at: 2026-04-28, likes: 1067, note: "家具に囲まれた店内とお肉のサンドを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DgUgb6rgV41/", author: "@sanin_cafe_trip", posted_at: 2026-11-29, likes: 1012, note: "12月開始の冬のアフタヌーンティーを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DYWl4QtmXGP/", author: "@uta.0102", posted_at: 2026-05-15, likes: 751, note: "マンゴーパフェと店内の雰囲気を紹介する投稿" }
+    - { post_url: "https://www.instagram.com/reel/DbAn1ujBrba/", author: "@sanin_cafe_trip", posted_at: 2026-07-20, likes: 386, note: "夏限定のかき氷2種を紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DXQTJ7wk7bv/", author: "@sanin_cafe_trip", posted_at: 2026-04-18, likes: 381, note: "オープン直後の店内とベーグルセットを紹介する投稿" }
+    - { post_url: "https://www.instagram.com/p/DXS3w1hiY6r/", author: "@sanin_cafe_trip", posted_at: 2026-04-19, likes: 348, note: "いちごパフェやケーキを紹介する投稿" }
+    - { post_url: "https://www.instagram.com/p/DgXFmhrn_-H/", author: "@sanin_cafe_trip", posted_at: 2026-11-30, likes: 346, note: "冬のアフタヌーンティーの内容を詳しく紹介する投稿" }
+    - { post_url: "https://www.instagram.com/reel/DZe4JX6AZPv/", author: "@sanin_cafe_trip", posted_at: 2026-06-12, likes: 315, note: "メロンを丸ごと使ったパフェを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DZpLpynFdUk/", author: "@sanin_cafe_trip", posted_at: 2026-06-16, likes: 204, note: "1人前アフタヌーンティーを紹介する投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-08
+  note: "Maps MCP resolve_namesはMEDIUMだがsearch_placesで同一place_id・名称・米子市角盤町1丁目30 JU米子髙島屋5Fの住所が一致。安来本店とは別店舗。公式が2026-12-08当日にクリスマスフェア開始を投稿し営業継続。いいね数は全件投稿URL直接照会値。"
