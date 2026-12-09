@@ -1,0 +1,49 @@
+slug: ushimado-olive-garden
+name: 牛窓オリーブ園
+kind: spot
+tags: [オリーブ園, 展望スポット, 恋人の聖地, 日本のエーゲ海]
+area: { prefecture: 岡山県, label: 瀬戸内市牛窓町・牛窓 }
+summary: 日本オリーブが運営する、瀬戸内海を見下ろす丘陵地のオリーブ園。約10ヘクタールの敷地に約2,000本のオリーブが植えられ、展望台や山頂広場からは「日本のエーゲ海」と称される牛窓の多島美を一望できる。園内の「幸福の鐘」は3回鳴らすと幸せになれるといわれ、恋人の聖地としても知られる。入園無料で、オリーブショップやコーヒー専門店も併設されている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DRWsczpk0hN/"
+  author: "@okayama_harekoi_harekon"
+maps_url: "https://www.google.com/maps/search/?api=1&query=牛窓オリーブ園+瀬戸内市牛窓町牛窓412-1"
+maps_cid: "9181755525700099628"
+maps_place_id: "ChIJG102NKVzVDURLJ7V6wAmbH8"
+featured: false
+status: active
+added_at: 2026-12-09
+
+official:
+  instagram: "@ushimado_olivegarden"
+  instagram_url: "https://www.instagram.com/ushimado_olivegarden/"
+  website: "http://nippon-olive.info/"
+  website_label: 公式サイト
+
+highlights:
+  - "約10ヘクタールに約2,000本のオリーブが育つ園地"
+  - 展望台・山頂広場から望む瀬戸内海の多島美
+  - 3回鳴らすと幸せになれるという「幸福の鐘」
+  - 入園無料で散策できる丘陵地の園内
+  - オリーブ製品のショップとコーヒー専門店「山の上のロースタリ」
+
+related_posts:
+  captured_at: 2026-12-09
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/p/DfJ_WnChEl6/", author: "@iroilo.photo", posted_at: 2026-10-31, likes: 520, note: "園内施設の螺旋階段と壁面ペイントを捉えた写真（位置情報タグ付き）" }
+    - { post_url: "https://www.instagram.com/p/DEWzD_lvQkg/", author: "@5.mika", posted_at: 2025-01-03, likes: 131, note: "幸福の鐘を鳴らす様子と瀬戸内海の眺めを収めた写真" }
+    - { post_url: "https://www.instagram.com/reel/DL_OXoPyrUt/", author: "@ushimado_olivegarden", posted_at: 2025-07-11, likes: 86, note: "公式アカウントによる園内おすすめスポット「幸福の鐘」の紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DKeIsVTpKOH/", author: "@mskaki506", posted_at: 2025-06-04, likes: 81, note: "青空の下で幸福の鐘を鳴らす様子を捉えた写真" }
+    - { post_url: "https://www.instagram.com/p/DYmE9sLEocc/", author: "@yo40002", posted_at: 2026-05-21, likes: 78, note: "青空を背景にした園の看板の写真" }
+    - { post_url: "https://www.instagram.com/reel/DRWsczpk0hN/", author: "@okayama_harekoi_harekon", posted_at: 2025-11-22, likes: 41, note: "オリーブ畑と瀬戸内海のパノラマ、幸福の鐘を紹介するリール（出典投稿、住所明記）" }
+    - { post_url: "https://www.instagram.com/reel/Dd5BYcmS9oY/", author: "@tsucci_0803", posted_at: 2026-09-29, likes: 33, note: "展望台からの眺めと園内散策を記録した旅行リール" }
+    - { post_url: "https://www.instagram.com/reel/DbFmV2eR-o2/", author: "@ayurin_i", posted_at: 2026-07-22, likes: 27, note: "展望台から瀬戸内海と島々を望むパノラマリール" }
+    - { post_url: "https://www.instagram.com/reel/Dcxa8_0hBdZ/", author: "@okayama_tabete_asonde", posted_at: 2026-09-01, likes: 15, note: "子連れで園内を散策し、ショップやカフェにも寄った訪問リール（住所明記）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-09
+  note: "住所は岡山県瀬戸内市牛窓町牛窓412-1。Google Maps MCPのresolve_names（confidence HIGH）とsearch_placesで名称・住所が一致する「牛窓オリーブ園」のピンを確認し、place_idとCIDを記録した（同住所の「牛窓オリーブ店」「牛窓オリーブ園幸福の鐘」とは別ピン）。公式サイトで園の案内と2026年10月のイベント情報の掲載を確認し、閉園していない。出典投稿は牛窓オリーブ園単独主役で住所明記。いいね数は全件投稿URL直接照会値。"

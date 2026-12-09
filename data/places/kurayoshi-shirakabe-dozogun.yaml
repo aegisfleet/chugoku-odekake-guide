@@ -1,0 +1,48 @@
+slug: kurayoshi-shirakabe-dozogun
+name: 倉吉白壁土蔵群
+kind: spot
+tags: [歴史的町並み, まち歩き, 伝統的建造物群保存地区]
+area: { prefecture: 鳥取県, label: 倉吉市・打吹玉川 }
+summary: 玉川沿いに、白い漆喰壁と黒い焼杉板の土蔵、赤い石州瓦の商家が連なる歴史的な町並み。江戸から大正期の建物が残る国の重要伝統的建造物群保存地区で、石橋や赤瓦エリアの店を眺めながらゆっくり散策できる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DaJfazck13V/"
+  author: "@lulu_camera"
+maps_url: "https://www.google.com/maps/search/?api=1&query=倉吉白壁土蔵群+鳥取県倉吉市"
+maps_cid: "14547874715541838197"
+maps_place_id: "ChIJIVWu8ePYVTURdRnC0Plu5Mk"
+featured: false
+status: active
+added_at: 2026-12-09
+
+official:
+  instagram: "@kurayoshi_kankou"
+  instagram_url: "https://www.instagram.com/kurayoshi_kankou/"
+  website: "https://www.kurayoshi-kankou.jp/information/"
+  website_label: 倉吉観光情報（観光案内所）
+
+highlights:
+  - 玉川沿いの白壁土蔵と赤瓦の町並み
+  - 玉川に架かる石橋
+  - 赤い灯籠が並ぶ弁天参道
+  - 蔵を活かした赤瓦エリアの店めぐり
+
+related_posts:
+  captured_at: 2026-12-09
+  found_count: 37
+  items:
+    - { post_url: "https://www.instagram.com/p/DaJfazck13V/", author: "@lulu_camera", posted_at: 2026-06-28, likes: 2168, note: "白壁土蔵群の町並みを巡るカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DSZvZQdE9ty/", author: "@naoko_0120", posted_at: 2025-12-18, likes: 770, note: "赤瓦と白壁の町並みを散歩する様子" }
+    - { post_url: "https://www.instagram.com/p/Dc7hQx4TPc2/", author: "@tmfy512", posted_at: 2026-09-05, likes: 314, note: "玉川沿いの土蔵と町屋が続く景色" }
+    - { post_url: "https://www.instagram.com/p/DgKZ90CEy81/", author: "@kumatabi", posted_at: 2026-11-25, likes: 273, note: "白壁土蔵群を見学した小旅行の記録" }
+    - { post_url: "https://www.instagram.com/p/DKk6AEmTY6S/", author: "@torabering7", posted_at: 2025-06-06, likes: 122, note: "保存地区の静かな通りと玉川" }
+    - { post_url: "https://www.instagram.com/reel/DeHAuIQq4VR/", author: "@naoki.lsf", posted_at: 2026-10-05, likes: 115, note: "白壁の蔵と石橋をたどる映像" }
+    - { post_url: "https://www.instagram.com/p/DfOlV1Vk9Yr/", author: "@yankeeoil", posted_at: 2026-11-01, likes: 106, note: "雨上がりの玉川沿いの町並み" }
+    - { post_url: "https://www.instagram.com/reel/DbAHKqStjqR/", author: "@chizukyu", posted_at: 2026-07-20, likes: 102, note: "白壁土蔵群の通りを映した旅の映像" }
+    - { post_url: "https://www.instagram.com/reel/DggsHOmwFLx/", author: "@tottoripref", posted_at: 2026-12-03, likes: 86, note: "鳥取県公式による町歩き紹介" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-09
+  note: "Google Maps MCP search_places第1位が「倉吉白壁土蔵群（倉吉市打吹玉川伝統的建造物群保存地区）」鳥取県倉吉市魚町で名称・住所一致し、place_id・CIDを記録（resolve_namesは観光案内所のピンを返したため地区本体のsearch結果を採用）。倉吉観光情報と鳥取県観光公式で地区・観光案内所の案内を確認し、閉鎖の兆候なし。@naoko_0120の770いいねは検索表示値、それ以外は投稿URL直接照会値。"

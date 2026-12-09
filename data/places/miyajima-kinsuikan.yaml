@@ -1,0 +1,50 @@
+slug: miyajima-kinsuikan
+name: 宮島 錦水館
+kind: stay
+tags: [温泉旅館, 宮島潮湯温泉, 半露天風呂付き客室, ルーフトップテラス, 海が見える宿]
+area: { prefecture: 広島県, label: 廿日市市・宮島 }
+summary: 1902年創業、宮島の海岸通りに建つ老舗温泉旅館。厳島神社の大鳥居や瀬戸内海を望むルーフトップテラスと半露天風呂付き客室、海水を含む自家源泉「宮島潮湯温泉」、広島牛や宮島牡蠣など地の食材を使った会席料理が魅力で、島に泊まってゆっくり過ごす旅に向く宿。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DbdMiNPkxZE/"
+  author: "@chitti_design"
+maps_url: "https://www.google.com/maps/search/?api=1&query=宮島+錦水館+廿日市市宮島町1133"
+maps_cid: "13741218361584250173"
+maps_place_id: "ChIJhUU9NrGwWjURPe1Nt0udsr4"
+featured: false
+status: active
+added_at: 2026-12-09
+
+official:
+  instagram: "@miyajima_kinsuikan_"
+  instagram_url: "https://www.instagram.com/miyajima_kinsuikan_/"
+  website: "https://kinsuikan.jp/"
+  website_label: 公式サイト
+
+highlights:
+  - 大鳥居を望むルーフトップテラス「宮島テラス」
+  - 半露天風呂付き客室
+  - 宮島潮湯温泉
+  - 広島牛や宮島牡蠣の会席料理
+  - ブックカフェ
+  - フリードリンクのラウンジ
+
+related_posts:
+  captured_at: 2026-12-09
+  found_count: 49
+  items:
+    - { post_url: "https://www.instagram.com/p/DbdMiNPkxZE/", author: "@chitti_design", posted_at: 2026-07-31, likes: 6159, note: "客室の露天風呂・会席・テラス・温泉を巡る宿泊紹介カルーセル（出典投稿、PR表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DJRR2Y6SYYJ/", author: "@nakashi_etsu", posted_at: 2025-05-05, likes: 2991, note: "夫婦での宿泊を浴衣姿や客室の写真で紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DYhcS1yplip/", author: "@japanuts", posted_at: 2026-05-19, likes: 1002, note: "和室・潮湯温泉・会席料理・テラスを巡る宿泊紹介リール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DUzYzpGErKU/", author: "@rakutentravel", posted_at: 2026-02-15, likes: 817, note: "半露天風呂付き客室やテラス、会席料理を紹介するリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DdYCEcbxVpa/", author: "@sakuemi.happy", posted_at: 2026-09-16, likes: 816, note: "海を望む客室・半露天風呂・宮島テラスでの滞在紹介リール（PR表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DdgmQvfEpev/", author: "@sakuemi.happy", posted_at: 2026-09-20, likes: 757, note: "客室・夕朝食・半露天風呂・ラウンジを巡る宿泊紹介カルーセル（PR表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DIBUHfuSTo-/", author: "@miyajima_kinsuikan_", posted_at: 2025-04-04, likes: 750, note: "公式による半露天風呂付きコンセプトスイート3タイプの紹介" }
+    - { post_url: "https://www.instagram.com/p/DcIxh4NDef7/", author: "@miyajima_kinsuikan_", posted_at: 2026-08-17, likes: 353, note: "公式による半露天風呂付き客室「オトナの休日」の紹介" }
+    - { post_url: "https://www.instagram.com/reel/Ddx6WgpxwY6/", author: "@kazuu_lets_eat_beautiful_food", posted_at: 2026-09-26, likes: 348, note: "ブックカフェ・ラウンジ・テラス・半露天風呂・会席を巡る滞在紹介リール（PR表記あり）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-09
+  note: "Google Maps MCPのresolve_names（confidence HIGH）とsearch_placesで名称「宮島錦水館」・住所「広島県廿日市市宮島町1133」・place_id・CIDの一致を確認。出典投稿は公式アカウントをタグ付けし、関連投稿複数にも同住所の表記あり。公式Instagramは公開アカウントで活動継続中、公式サイトへのリンクも確認。閉店・休館の情報なし。いいね数は全件投稿URL直接照会値。"

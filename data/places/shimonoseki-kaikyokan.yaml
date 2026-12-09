@@ -1,0 +1,50 @@
+slug: shimonoseki-kaikyokan
+name: 市立しものせき水族館 海響館
+kind: activity
+tags: [水族館, 子連れ, 雨の日, ペンギン, フグ]
+area: { prefecture: 山口県, label: 下関市・あるかぽーと }
+summary: 関門海峡に面した、あるかぽーと地区にある市立水族館。約100種類のフグの仲間や国内最大級のペンギンエリア、イルカとアシカのプレゼンテーションが見どころ。2025年8月1日のリニューアルで、アシカ展示「ひれあしビーチ」や標本から学べる「フグペディア」が加わり、サンゴ礁水槽も刷新された。海中トンネルやスナメリ、マンボウなど、関門海峡の生きものを幅広く観察できる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DM1hd7YyE0e/"
+  author: "@mi_suke_trip"
+maps_url: "https://www.google.com/maps/search/?api=1&query=市立しものせき水族館+海響館+下関市あるかぽーと6番1号"
+maps_cid: "15854596902869932538"
+maps_place_id: "ChIJ2WYja5m9QzUR-hmSxOHXBtw"
+featured: false
+status: active
+added_at: 2026-12-09
+
+official:
+  instagram: "@shimonoseki_aquarium_kaikyokan"
+  instagram_url: "https://www.instagram.com/shimonoseki_aquarium_kaikyokan/"
+  website: "https://www.kaikyokan.com/"
+  website_label: 公式サイト
+
+highlights:
+  - 約100種類のフグの仲間
+  - 国内最大級のペンギンエリア
+  - ひれあしビーチ
+  - フグペディア
+  - イルカとアシカのプレゼンテーション
+  - 海中トンネル
+
+related_posts:
+  captured_at: 2026-12-09
+  found_count: 35
+  items:
+    - { post_url: "https://www.instagram.com/reel/DM1hd7YyE0e/", author: "@mi_suke_trip", posted_at: 2025-08-01, likes: 4733, note: "リニューアル後のひれあしビーチやフグペディアを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DEWuh7ZBzXf/", author: "@shimonoseki_aquarium_kaikyokan", posted_at: 2025-01-02, likes: 2373, note: "リニューアル休館中のマンボウの様子を伝える公式投稿" }
+    - { post_url: "https://www.instagram.com/reel/DSoTaDBE_xX/", author: "@shimonoseki_aquarium_kaikyokan", posted_at: 2025-12-23, likes: 1682, note: "スナメリのバブルリングを紹介する公式リール" }
+    - { post_url: "https://www.instagram.com/reel/DKGtbACSNpC/", author: "@shimonoseki_aquarium_kaikyokan", posted_at: 2025-05-25, likes: 1487, note: "館内で生まれたアマミホシゾラフグの1歳を伝える公式リール" }
+    - { post_url: "https://www.instagram.com/p/DV5TXWwE9w4/", author: "@shimonoseki_aquarium_kaikyokan", posted_at: 2026-03-14, likes: 1278, note: "ゴマフアザラシの30歳の誕生日を祝う公式投稿" }
+    - { post_url: "https://www.instagram.com/p/Dfoy_23mf8K/", author: "@masa0301endo", posted_at: 2026-11-12, likes: 977, note: "家族で初めて訪れた訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DW-YT3nDF-c/", author: "@shimonoseki_aquarium_kaikyokan", posted_at: 2026-04-10, likes: 909, note: "フンボルトペンギンの観察ポイントを紹介する公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DYD44jYEwTB/", author: "@shimonoseki_aquarium_kaikyokan", posted_at: 2026-05-07, likes: 844, note: "スタッフの呼びかけに応じるスナメリを紹介する公式投稿" }
+    - { post_url: "https://www.instagram.com/reel/DGo-1W9KqfS/", author: "@shimonoseki_aquarium_kaikyokan", posted_at: 2025-02-28, likes: 805, note: "ペンギン村15周年を伝える公式リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-09
+  note: "Google Maps MCPのresolve_namesはconfidence HIGH、search_placesでも名称と山口県下関市あるかぽーと6-1が一致。公式サイトで2026-12-09当日の営業時間とイベント掲載、2026-12-04の生き物ブログ更新を確認。2024-12-01からの長期休館は2025-08-01のリニューアルオープンで終了済み。関連投稿のいいね数は全件instagram-cli直接照会値。"
