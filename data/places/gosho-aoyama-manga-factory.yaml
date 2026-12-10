@@ -1,0 +1,47 @@
+slug: gosho-aoyama-manga-factory
+name: 青山剛昌ふるさと館
+kind: spot
+tags: [記念館, 漫画, 名探偵コナン]
+area: { prefecture: 鳥取県, label: 北栄町・由良宿 }
+summary: 「名探偵コナン」の作者・青山剛昌氏の出身地、北栄町にある記念館。原画や仕事場の再現展示、作中の発明品やトリックを体験できる展示が並び、館外にはキャラクター像や阿笠博士の黄色いビートルも置かれている。現館は2027年1月11日で営業を終え、同年春に移転リニューアルする予定。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DfMEm0PIaKX/"
+  author: "@miharusinyama"
+maps_url: "https://www.google.com/maps/search/?api=1&query=青山剛昌ふるさと館+北栄町由良宿1414"
+maps_cid: "3412594357441277567"
+maps_place_id: "ChIJ89kHhMh1VjURfy7KxXz4Wy8"
+featured: false
+status: active
+added_at: 2026-12-10
+
+official:
+  instagram: "@gamf_hokuei"
+  instagram_url: "https://www.instagram.com/gamf_hokuei/"
+  website: "https://www.gamf.jp/"
+  website_label: 公式サイト
+
+highlights: [原画展示, 青山剛昌氏の仕事場の再現, ターボエンジンスケートボードの体験展示, 阿笠博士の黄色いビートル, キャラクター像と壁面の鍵穴モチーフ]
+
+related_posts:
+  captured_at: 2026-12-10
+  found_count: 35
+  items:
+    - { post_url: "https://www.instagram.com/p/Dc_Hllkj-LO/", author: "@teresaikedaofficial", posted_at: 2026-09-07, likes: 55765, note: "原画展や仕事場再現ブース、館内のキャラクター展示を巡る訪問カルーセル（後半に米花商店街側の写真も含むが主役はふるさと館）" }
+    - { post_url: "https://www.instagram.com/p/DTUxbk1EQ1q/", author: "@conanbirth0504", posted_at: 2026-01-10, likes: 1444, note: "館内のお正月装飾と来館記念のポストカード・カレンダーの写真" }
+    - { post_url: "https://www.instagram.com/p/DfMEm0PIaKX/", author: "@miharusinyama", posted_at: 2026-11-01, likes: 1297, note: "コナンと怪盗キッドの像、黄色いビートル、壁面モチーフを撮る訪問カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DR4ofLdEs91/", author: "@conanbirth0504", posted_at: 2025-12-05, likes: 609, note: "館前で年賀状イラストを掲げる写真" }
+    - { post_url: "https://www.instagram.com/reel/DRJaOsuE3G2/", author: "@naotoriton", posted_at: 2025-11-17, likes: 125, note: "原画展示やトリック体験、スケートボード展示を紹介する館内リール" }
+    - { post_url: "https://www.instagram.com/p/DNuaTf05BXp/", author: "@hojyocamp", posted_at: 2025-08-24, likes: 65, note: "駐車場の黄色いビートルとキャラクター像の写真" }
+    - { post_url: "https://www.instagram.com/p/DRfBY5-E0X2/", author: "@riliy_s5413", posted_at: 2025-11-25, likes: 51, note: "怪盗キッド像や鍵穴モチーフの前で撮る訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DaowCBlDYEP/", author: "@torinavi_official", posted_at: 2026-07-11, likes: 15, note: "夏休み体験イベントと館外観・像を紹介する地域情報アカウントの投稿" }
+    - { post_url: "https://www.instagram.com/p/DSQoSddk1e-/", author: "@penselien", posted_at: 2025-12-14, likes: 6, note: "館内で開かれたクリスマス向けリース作りワークショップの記録" }
+
+notices:
+  - { date: "2026-12-10", text: "公式アカウントの発表（2026-09-30）によると、2027年春の移転リニューアルに伴い現館は2027年1月11日をもって営業終了。併設グッズショップ（コナン探偵社ふるさと館店）は2027年1月14日〜2月28日まで営業する。移転後の新館の開館日は未確定のため、訪問前に公式サイトでの確認が必要です。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-10
+  note: "Maps MCP resolve_names HIGH（ChIJ89kHhMh1VjURfy7KxXz4Wy8）、search_placesで名称・住所（鳥取県東伯郡北栄町由良宿1414）一致、CID 3412594357441277567をplaceUrlから取得。公式@gamf_hokueiの2026-09-30投稿で現館の営業終了日2027-01-11と2027年春移転を確認（調査日時点では営業中）。出典・関連投稿は全件instagram-cli post --url直接照会で著者・いいね数・投稿日を確認済み。北栄町内の複数スポットを巡るまとめ投稿は出典・関連投稿から除外した。"

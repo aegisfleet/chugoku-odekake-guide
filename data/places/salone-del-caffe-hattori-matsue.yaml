@@ -1,0 +1,50 @@
+slug: salone-del-caffe-hattori-matsue
+name: サローネ・デル・カフェ・ハットリ
+kind: shop
+tags: [カフェ, 珈琲, モーニング, スイーツ, 夜カフェ]
+area: { prefecture: 島根県, label: 松江市・学園 }
+summary: 黄色い建物が目印の、服部珈琲工房の松江のカフェ。アンティーク調の落ち着いた店内で、自家焙煎の珈琲や紅茶、小倉トーストのモーニング、ケーキや季節のハニートースト、サンドイッチやナポリタンなどの軽食を楽しめる。夜遅くまで開くため、朝から夜まで時間帯を選ばず寄れる一軒。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DQEocS2EhL1/"
+  author: "@__mco.cafe__"
+maps_url: "https://www.google.com/maps/search/?api=1&query=サローネ・デル・カフェ・ハットリ+松江市学園1-12-5"
+maps_cid: "14920596315490929433"
+maps_place_id: "ChIJXy2I7VAEVzURGcvW1UubEM8"
+featured: false
+status: active
+added_at: 2026-12-10
+
+official:
+  instagram: "@salone_hattori"
+  instagram_url: "https://www.instagram.com/salone_hattori/"
+  website: "http://www.hattori-coffee.co.jp/index.htm"
+  website_label: 公式サイト
+
+highlights:
+  - 小倉トーストのモーニング
+  - 季節のハニートースト
+  - ケーキセット
+  - サンドイッチセット
+  - ナポリタン
+  - 黄色い建物とアンティーク調の店内
+
+related_posts:
+  captured_at: 2026-12-10
+  found_count: 16
+  items:
+    - { post_url: "https://www.instagram.com/p/DF66IA9hvBp/", author: "@rurikoharu", posted_at: 2025-02-11, likes: 260, note: "夜の店内でチャイを楽しむ訪問記。黄色い外観で親しまれる店の雰囲気が伝わる" }
+    - { post_url: "https://www.instagram.com/p/DOnWinQEvrt/", author: "@guts.5530", posted_at: 2025-09-15, likes: 183, note: "ピザセットとサンドイッチセット、アイスコーヒーのランチ訪問記" }
+    - { post_url: "https://www.instagram.com/p/DQEocS2EhL1/", author: "@__mco.cafe__", posted_at: 2025-10-21, likes: 151, note: "ケーキセットとマンデリン珈琲、住所付きの紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DPGQdBSE9GR/", author: "@izukurakomame", posted_at: 2025-09-27, likes: 83, note: "チョコパフェと店内外の写真中心の訪問記" }
+    - { post_url: "https://www.instagram.com/p/DQ_xJSGEp2d/", author: "@dtdt0524", posted_at: 2025-11-13, likes: 75, note: "小倉トーストのモーニングと珈琲ポットの訪問記" }
+    - { post_url: "https://www.instagram.com/p/DEJIw4yzeIU/", author: "@yui250614", posted_at: 2024-12-29, likes: 65, note: "ナポリタンとチョコレートベリーパフェ、冬の珈琲の訪問記" }
+    - { post_url: "https://www.instagram.com/p/Dd8fMnrgTfz/", author: "@kazue_photosanpo", posted_at: 2026-10-01, likes: 41, note: "いちじくとほうじ茶アイスの季節トースト、住所付きの訪問記" }
+    - { post_url: "https://www.instagram.com/p/DEfExzUvEfJ/", author: "@sweetsweetmacaron2", posted_at: 2025-01-06, note: "パンケーキとナポリタンの訪問記（いいね数は直接照会で取得不可のため省略）" }
+    - { post_url: "https://www.instagram.com/p/DIVjUcNSOA4/", author: "@cafe_account_shimane", posted_at: 2025-04-12, note: "住所付きのモーニング紹介と黄色い建物・店内の案内（いいね数は直接照会で取得不可のため省略）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-10
+  note: "公式プロフィール・出典キャプション・Googleマップ（Maps MCP resolve_names HIGH、search_placesで名称・松江市学園1-12-5一致）の3者で住所が一致。公式が2026年9月に季節トーストを投稿し、2026-10-01と2026-12-08にも来店投稿があり営業継続。服部珈琲工房の他店舗（川津店・黒田店・北田町店等）の投稿は除外。関連投稿は全件投稿URL直接照会で著者を確認し、いいね数は直接照会値（取得不可の2件は省略し末尾に配置）。"

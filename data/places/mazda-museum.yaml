@@ -1,0 +1,51 @@
+slug: mazda-museum
+name: マツダミュージアム
+kind: activity
+tags: [ミュージアム, 工場見学, 自動車, 予約制, 無料]
+area: { prefecture: 広島県, label: 安芸郡府中町・新地 }
+summary: マツダ本社・工場の敷地内にある企業ミュージアム。本社から構内バスで移動し、創業期の三輪トラックやコスモスポーツ、ル・マン優勝車787B、ロータリーエンジン、魂動デザインのコンセプトカーなどを巡り、組み立てラインの見学も含むツアー形式で楽しめる。入館は無料だが完全予約制で、予約なしでは入館できない。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DgAQHnPGDZu/"
+  author: "@nao_nd3588"
+maps_url: "https://www.google.com/maps/search/?api=1&query=マツダミュージアム+安芸郡府中町新地3-1"
+maps_cid: "1042964756287018034"
+maps_place_id: "ChIJ2S4aVYWhWjURMlS9g-taeQ4"
+featured: false
+status: active
+added_at: 2026-12-10
+
+official:
+  website: "https://www.mazda.com/en/experience/museum/"
+  website_label: 公式サイト
+
+highlights:
+  - 787B（ル・マン優勝車）
+  - コスモスポーツ
+  - ロータリーエンジン展示
+  - 組み立てライン見学
+  - 魂動デザインのコンセプトカー
+  - 歴代ロードスター・RX-7
+
+related_posts:
+  captured_at: 2026-12-10
+  found_count: 24
+  items:
+    - { post_url: "https://www.instagram.com/p/DgAQHnPGDZu/", author: "@nao_nd3588", posted_at: 2026-11-21, likes: 302, note: "見学ツアーで歴代車両からコンセプトカーまで巡った訪問カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DWTrK9aARR9/", author: "@nomiyama5591", posted_at: 2026-03-25, likes: 225, note: "過去の工場見学を振り返るアーカイブリール" }
+    - { post_url: "https://www.instagram.com/p/Dfjis1wR76A/", author: "@9jiraji", posted_at: 2026-11-10, likes: 121, note: "本社敷地をバスで巡り展示車両を見た訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DQPF01skvkZ/", author: "@kayo750ppy", posted_at: 2025-10-25, likes: 72, note: "787Bや三輪トラック、コスモスポーツなどの展示コラージュ" }
+    - { post_url: "https://www.instagram.com/p/DgTppVhyVDL/", author: "@kazuhi1206", posted_at: 2026-11-29, likes: 64, note: "館内展示のロードスターを撮った訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DTsRZvgAexv/", author: "@takashi.aoki.1230", posted_at: 2026-01-19, likes: 44, note: "生産ラインやものづくりの理念を学んだ視察投稿" }
+    - { post_url: "https://www.instagram.com/reel/DahKYOQSDCm/", author: "@emiko_.w", posted_at: 2026-07-08, likes: 36, note: "歴代名車やロータリーエンジン、デザイン展示を巡るリール" }
+    - { post_url: "https://www.instagram.com/p/DH5Z_gWSv3s/", author: "@kaorilogo", posted_at: 2025-04-01, likes: 25, note: "一部リニューアル後の開館を伝える投稿" }
+    - { post_url: "https://www.instagram.com/p/DgUvF6WmFlk/", author: "@kunimifurukawa", posted_at: 2026-11-29, likes: 14, note: "予約して本社・工場の広い敷地と歴史を見学した訪問投稿" }
+
+notices:
+  - { date: "2026-12-10", text: "入館は完全予約制で、予約なしでは入館できません。公式サイトで開館日と臨時休館を確認してから予約してください（公式サイトで確認）。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-10
+  note: "Google Maps MCPのresolve_namesはconfidence HIGHでplace_id ChIJ2S4aVYWhWjURMlS9g-taeQ4、search_placesでも名称と広島県安芸郡府中町新地3-1が一致し、placeUrlのcid=1042964756287018034。公式サイト（mazda.com）で完全予約制・月〜金開館・一部土曜特別開館・無料、2026-12-04の展示車両変更告知と2027-01-09土曜特別開館の予約案内を確認し、閉館でないことを確認。関連投稿9件は全件instagram-cli post --url直接照会で著者・いいね数・投稿日を確認。"

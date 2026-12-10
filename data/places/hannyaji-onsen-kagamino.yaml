@@ -1,0 +1,45 @@
+slug: hannyaji-onsen-kagamino
+name: 般若寺温泉
+kind: activity
+tags: [温泉, 貸切風呂, 露天風呂, 秘湯]
+area: { prefecture: 岡山県, label: 苫田郡鏡野町・奥津川西（奥津渓） }
+summary: 奥津渓の川沿いにひっそりある、1時間単位の完全貸切制の温泉。岩をくり抜いたような内湯と、吉井川の流れを間近に感じる露天風呂を、予約した時間だけ独占できる。竹林の小道を下って向かう道のりも含め、秘境感のある入浴体験が楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DOdSXQPkf1w/"
+  author: "@ko202saka_okayama"
+maps_url: "https://www.google.com/maps/search/?api=1&query=般若寺温泉+鏡野町奥津川西20-1"
+maps_cid: "2300600574276251419"
+maps_place_id: "ChIJA-gjfdvSVTURG6_Lfwhg7R8"
+featured: false
+status: active
+added_at: 2026-12-10
+
+official:
+  website: "https://www.okayama-kanko.jp/spot/11774"
+  website_label: 岡山観光WEB（公式観光情報）
+
+highlights: [1時間単位の完全貸切制（要予約）, 川沿いの露天風呂, 岩肌に囲まれた内湯, 源泉かけ流し]
+
+related_posts:
+  captured_at: 2026-12-10
+  found_count: 9
+  items:
+    - { post_url: "https://www.instagram.com/reel/DauQQvFvgyP/", author: "@onsen.sanka", posted_at: 2026-07-13, likes: 6621, note: "川沿い露天風呂で湯に浸かる様子の動画" }
+    - { post_url: "https://www.instagram.com/reel/DOdSXQPkf1w/", author: "@ko202saka_okayama", posted_at: 2025-09-11, likes: 2823, note: "奥津渓の貸切温泉として内湯と露天を紹介する動画（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DNjPpc7zGIx/", author: "@dojippe", posted_at: 2025-08-20, likes: 1461, note: "予約して秘湯を訪れた記録の動画" }
+    - { post_url: "https://www.instagram.com/p/DatfvG2E1KV/", author: "@onsen.sanka", posted_at: 2026-07-13, likes: 1169, note: "奥津渓谷沿いの露天風呂の写真" }
+    - { post_url: "https://www.instagram.com/p/DateTP6kzgj/", author: "@onsen.sanka", posted_at: 2026-07-13, likes: 599, note: "岩に囲まれた内湯の写真" }
+    - { post_url: "https://www.instagram.com/p/DWRCvsSFBXG/", author: "@onsennosusume", posted_at: 2026-03-24, likes: 125, note: "川沿い露天と内湯、施設まわりの様子" }
+    - { post_url: "https://www.instagram.com/reel/DeegHApvNcR/", author: "@y_t_z33", posted_at: 2026-10-14, likes: 93, note: "竹林の小道から露天・内湯へ向かう訪問動画" }
+    - { post_url: "https://www.instagram.com/p/DfcWBhJHxot/", author: "@perryonsenbu", posted_at: 2026-11-07, likes: 93, note: "内湯と川沿い露天の詳細な訪問記録" }
+    - { post_url: "https://www.instagram.com/p/De8TbGGmmA6/", author: "@luz.nishitani", posted_at: 2026-10-26, likes: 75, note: "雨の日の川沿い露天と内湯の訪問記録" }
+
+notices:
+  - { date: "2026-12-10", text: "冬季は露天風呂が閉鎖される場合があるとの投稿が複数あります。訪問前に施設へ確認してください。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-10
+  note: "Maps MCP resolve_names HIGH、search_placesで名称・住所（鏡野町奥津川西20-1）・電話が岡山観光WEB公式ページと一致しCID取得。2026年10〜11月の訪問投稿が複数あり営業継続。旧旅館は2023年休館で現在は日帰り貸切入浴のためkind=activity。鹿児島県の同名施設とは住所・電話で切り分け済み。関連投稿9件は全件instagram-cli直接照会で著者・いいね数を確認。"

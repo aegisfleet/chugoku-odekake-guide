@@ -1,0 +1,44 @@
+slug: hagi-purin-tei
+name: 萩ぷりん亭 萩城下町本店
+kind: shop
+tags: [プリン専門店, スイーツ, カフェ, テイクアウト]
+area: { prefecture: 山口県, label: 萩市・呉服町（萩城下町） }
+summary: 萩城下町にある、なめらかな口当たりのプリンを手作りする専門店。萩の海をイメージした青いジュレ入りの「渚ぷりん」や、萩夏みかんを使ったプリン、プリン味のソフトクリームやパフェなど、ご当地色のあるスイーツが並ぶ。城下町散策の合間に立ち寄りやすい一軒。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DNDGT6bzYra/"
+  author: "@yamaguchigurume"
+maps_url: "https://www.google.com/maps/search/?api=1&query=萩ぷりん亭+萩市呉服町2丁目10番地"
+maps_cid: "4334915823215767764"
+maps_place_id: "ChIJ7zdv1pWvRDUR1PD-Tfm2KDw"
+featured: false
+status: active
+added_at: 2026-12-10
+
+official:
+  instagram: "@hagiprin"
+  instagram_url: "https://www.instagram.com/hagiprin/"
+  website: "https://hagi-purin.com/"
+  website_label: 公式サイト
+
+highlights: [渚ぷりん, 萩夏みかんぷりん, ぷりんソフトクリーム, ぷりんパフェ, なめらかプリン]
+
+related_posts:
+  captured_at: 2026-12-10
+  found_count: 30
+  items:
+    - { post_url: "https://www.instagram.com/reel/DNDGT6bzYra/", author: "@yamaguchigurume", posted_at: 2025-08-07, likes: 618, note: "ぷりんソフトクリームを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DIyUg5CzvPK/", author: "@waka.k_micafe", posted_at: 2025-04-23, likes: 154, note: "ぷりんパフェの来店投稿、場所タグ付き" }
+    - { post_url: "https://www.instagram.com/p/DdDVEC7mfHQ/", author: "@pudding_pr_ambassador", posted_at: 2026-09-09, likes: 140, note: "チョコミント・コーヒーゼリー・シャインマスカットのプリンを紹介、住所明記" }
+    - { post_url: "https://www.instagram.com/p/DQWEbJPE5Tj/", author: "@cafe.gourmet223", posted_at: 2025-10-28, likes: 128, note: "本店でハロウィン版プリンパフェとシャインマスカットプリンを注文した来店投稿" }
+    - { post_url: "https://www.instagram.com/reel/DKD5lYhhZD7/", author: "@eri.cafe_yamaguchi", posted_at: 2025-05-25, likes: 56, note: "渚ぷりんを紹介するリール、本店住所明記" }
+    - { post_url: "https://www.instagram.com/p/DRRLb0IEyLS/", author: "@ichiro_kunimoto", posted_at: 2025-11-20, likes: 37, note: "萩城下町散歩で立ち寄った来店投稿" }
+
+notices:
+  - { date: "2026-12-10", text: "公式アカウントの2026-12-09投稿によると、2026-12-31は短縮営業、2027-01-01〜2027-01-04は休業予定。訪問前に公式情報で確認してください。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-10
+  note: "Google Maps MCPのresolve_names（MEDIUM）とsearch_placesで同一place_id、名称・住所（萩市呉服町2丁目10番地）一致を確認しCID取得。公式@hagiprinの2026-12-09投稿で営業継続と年末年始案内を確認。道の駅萩しーまーと内の2号店とは別店舗で、関連投稿からは2号店分を除外した。関連投稿は全件instagram-cli直接照会で著者・いいね数を確認（公式投稿はいいね非公開のため除外）。"
