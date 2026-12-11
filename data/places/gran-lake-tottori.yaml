@@ -1,0 +1,44 @@
+slug: gran-lake-tottori
+name: GRAN LAKE TOTTORI
+kind: stay
+tags: [グランピング, 温泉, サウナ, 東郷湖, ドッグラン]
+area: { prefecture: 鳥取県, label: 湯梨浜町・龍島（東郷湖畔） }
+summary: 東郷湖のほとりに全7棟だけが並ぶプライベートグランピングリゾート。全室に東郷温泉の源泉かけ流し風呂を備え、湖を望むサウナや鳥取の食材を使ったBBQ、愛犬と泊まれる客室もある。観光を詰め込まず、湖の景色と温泉・サウナで過ごす滞在そのものが目的になる宿。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DZC8gT0mqP9/"
+  author: "@dream_hotels_jp"
+maps_url: "https://www.google.com/maps/search/?api=1&query=GRAN+LAKE+TOTTORI+湯梨浜町龍島562-1"
+maps_cid: "1089691794327136960"
+maps_place_id: "ChIJIShza0zdVTURwOqG2-lcHw8"
+featured: false
+status: active
+added_at: 2026-12-11
+
+official:
+  instagram: "@granlake_tottori_"
+  instagram_url: "https://www.instagram.com/granlake_tottori_/"
+  website: "https://www.lakesideglamping-tottori.com/"
+  website_label: 公式サイト
+
+highlights: [全7棟限定のプライベートグランピング, 全室源泉かけ流しの東郷温泉, 東郷湖を望むレイクビューサウナ, 鳥取の食材を味わうBBQ, 愛犬同伴可能な客室とドッグラン]
+
+related_posts:
+  captured_at: 2026-12-11
+  found_count: 44
+  items:
+    - { post_url: "https://www.instagram.com/reel/DZL1wKyktsd/", author: "@granlake_tottori_", posted_at: 2026-06-05, likes: 223, note: "湖畔の水風呂とサウナでととのう公式リール" }
+    - { post_url: "https://www.instagram.com/p/DZC8gT0mqP9/", author: "@dream_hotels_jp", posted_at: 2026-06-01, likes: 152, note: "客室タイプと源泉かけ流し風呂を巡る20枚カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DacoKGGTRXd/", author: "@granlake_tottori_", posted_at: 2026-07-06, note: "全7棟・全室温泉の施設全体を紹介する公式リール" }
+    - { post_url: "https://www.instagram.com/reel/DdvCTqYTnTT/", author: "@granlake_tottori_", posted_at: 2026-09-26, note: "受付から客室・温泉までを辿る公式リール" }
+    - { post_url: "https://www.instagram.com/p/DJQvdREv4tk/", author: "@saunacollection", posted_at: 2025-05-05, note: "東郷湖を望むレイクサイドSPAリゾートとして紹介するカルーセル、住所明記" }
+    - { post_url: "https://www.instagram.com/reel/Ddz9E8tA5VK/", author: "@granlake_tottori_", posted_at: 2026-09-27, note: "湖に面したバレルサウナの公式リール" }
+    - { post_url: "https://www.instagram.com/p/DZzbYdqgarj/", author: "@yumenohotels", posted_at: 2026-06-20, note: "レイクSPAスイートへの宿泊を紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/Dbp-05uTPDq/", author: "@granlake_tottori_", posted_at: 2026-08-05, note: "温泉・サウナ・BBQ・焚き火を巡る1泊2日の公式リール" }
+    - { post_url: "https://www.instagram.com/reel/DKzbHilBpxU/", author: "@creamy_csy", posted_at: 2025-06-12, note: "鳥取食材の夕食まで含めた宿泊体験リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-11
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id、名称・住所（湯梨浜町龍島562-1）・公式サイトURL一致、CID取得。出典投稿は単独主役で東郷温泉・公式アカウント明記。公式@granlake_tottori_の直近投稿2026-12-04で営業継続。いいね数は全件投稿URL直接照会し、取得不可（null）の7件はlikes省略で末尾配置。マルシェ告知・複数スポット旅行vlogは除外。"

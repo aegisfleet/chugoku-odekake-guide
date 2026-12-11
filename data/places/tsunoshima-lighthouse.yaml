@@ -1,0 +1,45 @@
+slug: tsunoshima-lighthouse
+name: 角島灯台
+kind: spot
+tags: [灯台, 絶景, 重要文化財, のぼれる灯台]
+area: { prefecture: 山口県, label: 下関市豊北町・角島 }
+summary: 角島の西端に立つ、1876年初点灯の石造り洋式灯台。日本海側で初めて造られた大型灯台で、設計は「日本の灯台の父」ブラントン。徳山産の御影石を使った無塗装の塔は高さ30mあり、2020年に国の重要文化財に指定された。全国に16基しかない「のぼれる灯台」のひとつで、105段の螺旋階段を登ると日本海の大パノラマが広がる。現役の第一等フレネルレンズが放つ夜の光の帯や、冬に周囲を埋める水仙も見どころ。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DL7Zxvqvd-U/"
+  author: "@naophoto9"
+maps_url: "https://www.google.com/maps/search/?api=1&query=角島灯台+下関市豊北町大字角島"
+maps_cid: "14558914020229901034"
+maps_place_id: "ChIJeQh0asoRQzUR6upBOyqnC8o"
+featured: false
+status: active
+added_at: 2026-12-11
+
+official:
+  website: "https://www.tokokai.org/tourlight/tourlight11/"
+  website_label: 燈光会（参観案内）
+
+highlights: [のぼれる灯台16, "105段の螺旋階段", 国指定重要文化財, 無塗装の御影石造り, 冬の水仙, 夜の光の帯]
+
+notices:
+  - { date: "2026-12-11", text: "燈光会の公式ページによると、電話回線の不具合で角島灯台への通話が繋がりにくい状況です。繋がらない場合は燈光会事務局への連絡が案内されています。行かれる前に公式ページで最新情報をご確認ください。" }
+
+related_posts:
+  captured_at: 2026-12-11
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/p/DcqDJdySGKb/", author: "@reon_japan", posted_at: 2026-08-30, likes: 3775, note: "重要文化財の標識と灯台を背に立つ訪問写真" }
+    - { post_url: "https://www.instagram.com/p/DEmqAOkBtj1/", author: "@mitsuka774", posted_at: 2025-01-09, likes: 243, note: "青空の下の石造りの塔と重要文化財の標識をめぐるカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DL7Zxvqvd-U/", author: "@naophoto9", posted_at: 2025-07-10, likes: 232, note: "星空に光の帯を放つ夜の灯台（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DLhrj6DTdAc/", author: "@naophoto9", posted_at: 2025-06-30, likes: 133, note: "回転する光の帯を捉えた夜の灯台のリール" }
+    - { post_url: "https://www.instagram.com/p/DTZxCzCklGs/", author: "@coco_raco", posted_at: 2026-01-12, likes: 111, note: "水仙の丘に立つ灯台とぬいぐるみのカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DTreV6qDwXl/", author: "@hohoku.kanko", posted_at: 2026-01-19, likes: 81, note: "水仙越しの灯台と150周年の案内（豊北町観光協会）" }
+    - { post_url: "https://www.instagram.com/p/DQgTdsND0r_/", author: "@hohoku.kanko", posted_at: 2025-11-01, likes: 71, note: "150周年記念一般公開とライトアップの案内（豊北町観光協会）" }
+    - { post_url: "https://www.instagram.com/p/Db0PnXVD-qX/", author: "@shiromrom", posted_at: 2026-08-09, likes: 49, note: "第一等フレネルレンズやハマユウまで写した灯台巡りのカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DeWoJSEkoeR/", author: "@6729yuki", posted_at: 2026-10-11, likes: 47, note: "塔頂からの眺めと螺旋階段の降下を含む訪問カルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-11
+  note: "出典投稿は位置タグ「角島灯台」＋本文の山口県下関市豊北町で単独主役。Maps MCP resolve_names HIGH、search_placesで「角島灯台」（下関市豊北町大字角島1）とID一致、CID取得。角島灯台公園・角島灯台記念館は別ピンで区別済み。海上保安庁「全国の参観できる灯台等」に現行掲載、燈光会公式ページも参観案内を継続（電話回線不具合の告知あり→notices）。2026-10の投稿でも登れたことが確認できる。いいね数は全件投稿URL直接照会値。"

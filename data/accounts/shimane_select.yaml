@@ -1,0 +1,31 @@
+username: shimane_select
+name: "島根セレクト編集部 / 島根カフェ / 島根グルメ/ 島根ホテル"
+platform: instagram
+url: https://www.instagram.com/shimane_select/
+verified: false
+areas:
+  - 島根県
+genres:
+  - グルメ
+  - カフェ
+  - ホテル
+  - 観光スポット
+note: "島根県内のカフェ・グルメ・ホテル・観光スポットを紹介する編集部アカウント。住所や営業情報を添えた保存向けの紹介リールが中心で、PR投稿も含む。"
+followers: 30760
+posts: 648
+captured_at: "2026-12-11"
+popular_posts:
+  captured_at: "2026-12-11"
+  items:
+    - post_url: https://www.instagram.com/reel/Dgw0f5jq1mP/
+      likes: 243
+      posted_at: "2026-12-10"
+      note: "出雲・味処おかやの松葉蟹コース紹介"
+    - post_url: https://www.instagram.com/reel/DZ1Y5YUvIWD/
+      likes: 219
+      posted_at: "2026-06-21"
+      note: "しまね海洋館アクアスのシロイルカ紹介"
+    - post_url: https://www.instagram.com/reel/Db9jhEYqcL8/
+      likes: 138
+      posted_at: "2026-08-13"
+      note: "しまね海洋館アクアスの見どころ紹介"

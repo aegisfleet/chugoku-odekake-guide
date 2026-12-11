@@ -1,0 +1,44 @@
+slug: yubara-onsen-hakkei
+name: 湯原温泉 八景
+kind: stay
+tags: [温泉旅館, 露天風呂, 貸切風呂, 料理旅館]
+area: { prefecture: 岡山県, label: 真庭市・湯原温泉 }
+summary: 湯原温泉の名物露天風呂「砂湯」の向かい、旭川沿いに立つ料理旅館。屋上の貸切露天風呂「空の湯」や源泉かけ流しの露天風呂付き客室があり、山里の食材を使った料理と、ヴィーガン対応の食事でも知られる。ロビーではフルートの音色が流れるアート空間も楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DEZZ3HnPn3J/"
+  author: "@mayuko_1120"
+maps_url: "https://www.google.com/maps/search/?api=1&query=湯原温泉+八景+真庭市豊栄1572"
+maps_cid: "3925128628848635773"
+maps_place_id: "ChIJHRlcDueDVjURfS89FLHbeDY"
+featured: false
+status: active
+added_at: 2026-12-11
+
+official:
+  instagram: "@hakkei_official"
+  instagram_url: "https://www.instagram.com/hakkei_official/"
+  website: "https://hakkei-yubara.jp/"
+  website_label: 公式サイト
+
+highlights: [屋上貸切露天風呂「空の湯」, 源泉かけ流しの露天風呂付き客室, 砂湯の向かいという立地, 山里料理と鮎の塩焼き, ヴィーガン・ベジタブル料理, フルートが流れるアートゾーン]
+
+related_posts:
+  captured_at: 2026-12-11
+  found_count: 17
+  items:
+    - { post_url: "https://www.instagram.com/p/DEZZ3HnPn3J/", author: "@mayuko_1120", posted_at: 2025-01-04, likes: 367, note: "年末年始の宿泊記。住所と公式アカウントへの言及あり（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DKwhI8XTKiH/", author: "@onsen_gogo", posted_at: 2025-06-11, likes: 297, note: "屋上貸切露天「空の湯」と料理を紹介する滞在リール" }
+    - { post_url: "https://www.instagram.com/p/DK8idIQz0DJ/", author: "@ashitano_hiroshima", posted_at: 2025-06-15, likes: 98, note: "鮎の塩焼き、空の湯、露天風呂付き客室を紹介する温泉旅特集" }
+    - { post_url: "https://www.instagram.com/reel/DKcHpDMTc58/", author: "@tabiorg", posted_at: 2025-06-03, likes: 88, note: "砂湯の目の前という立地と空の湯、料理の紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DSvvntNkhqa/", author: "@hakkei_official", posted_at: 2025-12-26, likes: 70, note: "雪景色の湯原温泉と館内の様子（公式）" }
+    - { post_url: "https://www.instagram.com/reel/DKdt21ET5jC/", author: "@tabiorg", posted_at: 2025-06-03, likes: 69, note: "空の湯と料理を紹介する滞在リール" }
+    - { post_url: "https://www.instagram.com/p/DLt4qyhxYrf/", author: "@syrt1107love", posted_at: 2025-07-05, likes: 68, note: "10年ぶりの再訪記。足湯や夕食の写真あり" }
+    - { post_url: "https://www.instagram.com/reel/DK8wgQ-SsfW/", author: "@hakkei_official", posted_at: 2025-06-15, likes: 48, note: "雨の日の館内と温泉街の風景（公式）" }
+    - { post_url: "https://www.instagram.com/reel/Df6mxUApPcV/", author: "@hakkei_official", posted_at: 2026-11-19, likes: 45, note: "海外からの宿泊客を迎えた様子。屋上温泉と料理に言及（公式）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-11
+  note: "住所は岡山県真庭市豊栄1572。出典投稿（@mayuko_1120）のキャプション住所・位置タグ「湯原温泉 八景」と、公式サイト・Googleマップ（Maps MCP resolve_names HIGH、search_placesで名称・住所・電話・公式URL一致、CID取得）が一致。同名別施設ではない。公式Instagramの2026-11-19投稿で宿泊客の受け入れが確認でき、営業継続。まとめ投稿は関連投稿から除外。いいね数は全件投稿URL直接照会値。"
