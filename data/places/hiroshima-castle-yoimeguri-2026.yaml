@@ -1,0 +1,46 @@
+slug: hiroshima-castle-yoimeguri-2026
+name: 広島城宵めぐり2026
+kind: event
+tags: [イルミネーション, プロジェクションマッピング, ライトアップ, 城, 夜景]
+area: { prefecture: 広島県, label: 広島市中区・基町 }
+summary: 広島城（鯉城）の天守で史上初となるプロジェクションマッピングを行う光のイベント。黄金の光に包まれた天守に錦鯉や鯉のぼり、「水の都・広島」を流れる川、嚴島神社を描いた浮世絵などが映し出され、表御門や石垣にも映像投影、二の丸には光のオブジェ、本丸ではライトアップと触れて反応するインタラクティブコンテンツが楽しめる。2026年12月18日から2027年1月11日まで17時30分〜21時、観覧無料・事前申込不要。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DgzW4_9hxdl/"
+  author: "@mana_oyako.trip"
+maps_url: "https://www.google.com/maps/search/?api=1&query=広島城"
+maps_cid: "17688988339655644722"
+maps_place_id: "ChIJw-f36qaYWjURMpYztSzpe_U"
+featured: false
+status: active
+added_at: 2026-12-13
+period: { start: 2026-12-18, end: 2027-01-11 }
+
+official:
+  instagram: "@hiroshima_castle"
+  instagram_url: "https://www.instagram.com/hiroshima_castle/"
+  website: "https://hiroshimacastle.com/"
+  website_label: 特設サイト
+
+highlights:
+  - 天守へのプロジェクションマッピングは史上初
+  - 錦鯉や鯉のぼりが泳ぐ鯉城モチーフの映像
+  - 表御門・石垣への投影と二の丸の光のオブジェ
+  - 観覧無料・事前申込不要
+  - SNS投稿かアンケート回答でオリジナル御城印（数量限定）
+
+notices:
+  - { date: "2026-12-13", text: "休催日は2026年12月31日〜2027年1月3日。雨天時も投影を実施するが、荒天時は一時中断または中止する場合がある。広島市公式報道資料（2026年12月1日）と特設サイトで確認。" }
+
+related_posts:
+  captured_at: 2026-12-13
+  found_count: 2
+  items:
+    - { post_url: "https://www.instagram.com/reel/DgzW4_9hxdl/", author: "@mana_oyako.trip", posted_at: 2026-12-11, likes: 201, note: "開催期間・時間・休催日・御城印特典を明記した紹介リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Df1_OeSI8C4/", author: "@prism.__official", posted_at: 2026-11-17, likes: 48, note: "開催決定を伝える告知カルーセル。天守に錦鯉が泳ぐイメージ画像付き" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-13
+  note: "開催期間・時間・休催日・無料・御城印特典は広島市公式報道資料（2026-12-01）と特設サイト hiroshimacastle.com で出典投稿と一致。Mapsは掲載済み広島城（hiroshima-castle）と同一ピン（プレイスID・CID流用）。いいね数は投稿URL直接照会値。found_countは開催前で確認できた関連投稿の下限。"
