@@ -1,0 +1,54 @@
+slug: ohara-museum-kurashiki
+name: 大原美術館
+kind: spot
+tags: [美術館, 西洋美術, 倉敷美観地区, 児島虎次郎, 建築]
+area: { prefecture: 岡山県, label: 倉敷市・倉敷美観地区 }
+summary: 倉敷美観地区にある、1930年開館の日本初の西洋美術中心の私立美術館。古代ギリシャ・ローマ神殿風の本館に、エル・グレコ《受胎告知》やモネ《睡蓮》をはじめとする近代西洋美術のコレクションが並ぶ。児島虎次郎記念館や工芸・東洋館も敷地内にあり、美観地区散策と合わせて巡れる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DOTN2egDyPR/"
+  author: "@cotrip_official"
+maps_url: "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%8E%9F%E7%BE%8E%E8%A1%93%E9%A4%A8%20%E5%80%89%E6%95%B7%E5%B8%82%E4%B8%AD%E5%A4%AE1-1-15"
+maps_cid: "11350597466177594321"
+maps_place_id: "ChIJVVXFlUdWUTUR0eP250FshZ0"
+featured: false
+status: active
+added_at: 2026-12-12
+
+official:
+  instagram: "@ohara_museum"
+  instagram_url: "https://www.instagram.com/ohara_museum/"
+  website: "https://www.ohara.or.jp/"
+  website_label: 公式サイト
+
+highlights:
+  - エル・グレコ《受胎告知》
+  - モネ《睡蓮》と工芸館横の睡蓮池
+  - 神殿風ファサードの本館建築
+  - 児島虎次郎記念館
+  - 工芸・東洋館
+  - 開館前のモーニングツアー
+
+related_posts:
+  captured_at: 2026-12-12
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/p/DOTN2egDyPR/", author: "@cotrip_official", posted_at: 2025-09-07, likes: 559, note: "本館外観と《受胎告知》などを紹介する美観地区アート鑑賞の案内（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DeX7gj5gdum/", author: "@ohara_museum", posted_at: 2026-10-12, likes: 330, note: "公式の開館案内。連休最終日の来館の様子" }
+    - { post_url: "https://www.instagram.com/p/DZ1bUO-DNCh/", author: "@ohara_museum", posted_at: 2026-06-21, likes: 279, note: "公式のモーニングツアー（開館前の解説付き鑑賞）開催告知" }
+    - { post_url: "https://www.instagram.com/p/DNSbzE5yrQ4/", author: "@ayaka_hoshina", posted_at: 2025-08-13, likes: 164, note: "本館前での記念写真と入館券、スタンプラリーのグッズを紹介する来館記録" }
+    - { post_url: "https://www.instagram.com/p/DcZuaFrFi7O/", author: "@ohara_museum", posted_at: 2026-08-24, likes: 161, note: "公式の開館案内。8月は無休である旨の告知" }
+    - { post_url: "https://www.instagram.com/p/DbIeh2ovUPl/", author: "@miffy.mays", posted_at: 2026-07-23, likes: 79, note: "ゴッホ作品と本館建物を背景にした記念撮影の来館記録" }
+    - { post_url: "https://www.instagram.com/p/Df9lBm3jfB1/", author: "@_sun_sanpo", posted_at: 2026-11-20, likes: 56, note: "本館の建築ディテール（玄関灯・丸窓・門）を巡る外観中心の記録" }
+    - { post_url: "https://www.instagram.com/p/DPESVr_E20J/", author: "@nagashima_photo_gallery", posted_at: 2025-09-26, likes: 45, note: "本館外観と美観地区の水辺を写した風景写真" }
+    - { post_url: "https://www.instagram.com/p/DcqgUFkFPKu/", author: "@rierin1012", posted_at: 2026-08-30, note: "本館・工芸東洋館・児島虎次郎記念館を巡った倉敷旅行の記録（いいね数は直接照会で取得不可のため省略）" }
+
+notices:
+  - { date: "2026-12-12", text: "分館は長期休館中です。冬季（12月〜2月）は15:00閉館（最終入館14:30）と早まるため、来館前に公式サイトの開館情報を確認してください（公式サイトの本日の開館情報で確認）。" }
+  - { date: "2026-12-12", text: "年末年始は2026年12月24日・25日・28日と2027年1月4日が休館、1月1日は本館のみ開館の予定です（岡山県公式観光ガイドの年末年始案内で確認）。" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-12
+  note: "Maps MCP resolve_names（大原美術館 岡山県倉敷市中央1-1-15）で confidence HIGH、search_places（ja/JP/pageSize 3）で名称「大原美術館」・住所 倉敷市中央1丁目1-15 が一致し、place_id ChIJVVXFlUdWUTUR0eP250FshZ0 と placeUrl 内 cid=11350597466177594321 を取得。出典投稿（@cotrip_official、直接照会559いいね）の住所表記「倉敷市中央1-1-15」と一致し、同名別施設との混同なし。公式サイト ohara.or.jp の本日（2026-12-12）の開館情報が開館9:00~15:00で営業継続を確認。公式発表（2026-12-01）の長期休館は2029-01-09〜2030-03-31の将来の工事休館のため現時点では開館中。分館は長期休館中。いいね数は9件中8件が投稿URL直接照会値、@rierin1012 は直接照会で取得不可のため likes 省略・末尾配置。found_count は直接照会で内容確認できた関連投稿13件を下限として記録（検索表示はそれ以上）。@armioneart の投稿は新渓園と美術館に主役が分散するため関連投稿から除外。@cochae の投稿は図録デザインの紹介が主のため除外。"

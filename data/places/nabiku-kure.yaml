@@ -1,0 +1,45 @@
+slug: nabiku-kure
+name: 街角レストラン 靡く 〜NABIKU〜
+kind: shop
+tags: [レストラン, カフェ, ランチ, スイーツ]
+area: { prefecture: 広島県, label: 呉市・中通 }
+summary: 2026年9月に呉市中通の蔵本通り沿いにオープンした、食事と喫茶を楽しめる街角レストラン。看板は10種のお惣菜を木のプレートに盛り付けたランチプレートで、肉や魚の主菜が付くご馳走セットも選べる。午後はシフォンケーキや季節のパフェ、ガトーショコラなどのスイーツとお茶の時間になり、店内からは呉のシンボル灰ヶ峰も眺められる。特定日には店内営業を休んで弁当販売のみを行う「靡弁当の日」もある。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/Dekq7Rwk3qI/"
+  author: "@modoki_maru"
+maps_url: "https://www.google.com/maps/search/?api=1&query=街角レストラン+靡く+呉市中通4-6-2"
+maps_cid: "8287800987114829688"
+maps_place_id: "ChIJK1kiNQAJUDUReHccThYvBHM"
+featured: false
+status: active
+added_at: 2026-12-12
+
+official:
+  instagram: "@nabiku2026kure"
+  instagram_url: "https://www.instagram.com/nabiku2026kure/"
+
+highlights: ["10種のお惣菜ランチプレート", ご馳走セット, シフォンケーキ, 季節のパフェ, ガトーショコラクラッシック, 靡弁当の日, 灰ヶ峰の眺め]
+
+notices:
+  - { date: "2026-12-12", text: "公式Instagramの2026年12月2日の投稿によると、12月19日は弁当販売のみで店内営業はなく、12月23日は臨時休業の予定です。行かれる前に公式アカウントで最新情報をご確認ください。" }
+
+related_posts:
+  captured_at: 2026-12-12
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/Dekq7Rwk3qI/", author: "@modoki_maru", posted_at: 2026-10-16, likes: 368, note: "ご馳走セットを紹介する第三者の訪問カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/De6dzy3P3Xs/", author: "@katoya.master", posted_at: 2026-10-25, likes: 180, note: "10品のランチプレートを品ごとに紹介する新店訪問リール" }
+    - { post_url: "https://www.instagram.com/reel/DdIQJYIveKP/", author: "@nabiku2026kure", posted_at: 2026-09-10, likes: 165, note: "オープン2日目の店内の様子を紹介する公式リール" }
+    - { post_url: "https://www.instagram.com/p/DcLRj5XPrwf/", author: "@nabiku2026kure", posted_at: 2026-08-18, likes: 157, note: "開店前に弁当販売と店づくりの途中経過を伝える公式投稿" }
+    - { post_url: "https://www.instagram.com/p/Dc3Fm7jTNlD/", author: "@candle.furu", posted_at: 2026-09-04, likes: 134, note: "関係者による9月10日オープンの告知投稿" }
+    - { post_url: "https://www.instagram.com/p/DeVbbzLj8uh/", author: "@nabiku2026kure", posted_at: 2026-10-10, likes: 123, note: "ランチプレートに使うウォルナットの木のプレートを紹介する公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DdfWvfZAYDp/", author: "@nabiku2026kure", posted_at: 2026-09-19, likes: 119, note: "喫茶時間のシフォンケーキを紹介する公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DbPshgFGpM0/", author: "@yohaku2022", posted_at: 2026-07-25, likes: 102, note: "姉妹店によるロゴとコンセプト、灰ヶ峰の眺めの紹介" }
+    - { post_url: "https://www.instagram.com/p/Dd7reS8jyuM/", author: "@nabiku2026kure", posted_at: 2026-09-30, likes: 73, note: "無花果とスパイスの季節のパフェを紹介する公式投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-12
+  note: "出典投稿は単独主役の第三者紹介で、店名・公式アカウント・住所（呉市中通4-6-2）が公式プロフィールと一致。Maps MCP resolve_namesはMEDIUMだったが、search_placesで名称「靡く」・住所（呉市中通4丁目6-2）・公式Instagramリンクがすべて一致したためプレイスIDとCIDを記録。同名の別店は確認されず、姉妹店「島のレストラン余白」とは別店舗。公式の最新確認投稿は2026-12-02で、12月の弁当販売日と臨時休業を告知しており営業継続（noticesに記載）。いいね数は全件投稿URL直接照会値。found_countは検索で確認できた単独主役の関連投稿数の下限（混合投稿2件を除く）。"

@@ -1,0 +1,42 @@
+slug: hakuto-jinja
+name: 白兎神社
+kind: spot
+tags: [神社, 縁結び, 神話, 恋人の聖地, うさぎ]
+area: { prefecture: 鳥取県, label: 鳥取市白兎・白兎海岸 }
+summary: 古事記「因幡の白うさぎ」の白兎神を祀る、白兎海岸を見下ろす丘の上の神社。白兎が大国主命と八上比売の縁を取り持った伝承から縁結びの神様として知られ、日本初の恋物語発祥の地として「恋人の聖地」に認定されている。境内には白兎が体を洗ったと伝わる御身洗池や、結び石をのせて願ううさぎの石像が点在し、皮膚病・傷病平癒や医療発祥の地としての信仰も受け継がれている。参道から日本海を一望できる眺めも見どころ。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DZes2r5kTgp/"
+  author: "@piment_0911"
+maps_url: "https://www.google.com/maps/search/?api=1&query=白兎神社+鳥取市白兎603"
+maps_cid: "9745157436656499923"
+maps_place_id: "ChIJkSgc2JeSVTUR07wqfA7BPYc"
+featured: false
+status: active
+added_at: 2026-12-12
+
+official:
+  website: "https://hakutojinja.jp/"
+  website_label: 公式サイト
+
+highlights: [因幡の白うさぎの舞台, 恋人の聖地, 御身洗池, うさぎの石像と結び石, 砂像, 参道からの日本海の眺め]
+
+related_posts:
+  captured_at: 2026-12-12
+  found_count: 47
+  items:
+    - { post_url: "https://www.instagram.com/p/DcLk1eTk5RC/", author: "@kaorin888", posted_at: 2026-08-18, likes: 668, note: "家族で参拝し、石像や鳥居をめぐるカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DZes2r5kTgp/", author: "@piment_0911", posted_at: 2026-06-12, likes: 652, note: "社殿・御身洗池・砂像まで写した参拝記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DfLMo4Ekqtt/", author: "@good_traveler89", posted_at: 2026-11-01, likes: 324, note: "拝殿とうさぎの石像、御朱印をめぐるカルーセル" }
+    - { post_url: "https://www.instagram.com/p/Dc0TUpkzySK/", author: "@tmfy512", posted_at: 2026-09-03, likes: 300, note: "大しめ縄の拝殿正面で参拝する様子" }
+    - { post_url: "https://www.instagram.com/p/Db-a4ibgPsv/", author: "@visitjapanhk", posted_at: 2026-08-13, likes: 208, note: "縁結びの神社として石像や絵馬を紹介する観光案内" }
+    - { post_url: "https://www.instagram.com/p/DOzKwCxE5qX/", author: "@sthrnkym", posted_at: 2025-09-20, likes: 184, note: "御朱印巡りの参拝記録、鳥居から砂像まで" }
+    - { post_url: "https://www.instagram.com/p/DerBvgLksLk/", author: "@teachermagic014", posted_at: 2026-10-19, likes: 160, note: "青空の拝殿と結び石をのせたうさぎの石像" }
+    - { post_url: "https://www.instagram.com/reel/DYLPZdbBp5m/", author: "@yu.kari9252", posted_at: 2026-05-11, likes: 107, note: "石の鳥居から参道、海の眺めまでを巡るリール" }
+    - { post_url: "https://www.instagram.com/p/DX6vIJzEV4q/", author: "@yu_uy1222", posted_at: 2026-05-04, likes: 107, note: "境内の見どころと白兎海岸をめぐるカルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-12
+  note: "出典投稿は位置タグ「白兎海岸、白兎神社、因幡の白兎」＋キャプションの鳥取の旅・因幡の白兎で単独主役。Maps MCP resolve_names（白兎神社 鳥取県鳥取市白兎603）HIGH、search_placesで名称「白兎神社」・住所 鳥取市白兎603・公式サイト hakutojinja.jp が一致し、place_id/CID取得。公式サイトで白兎神を主神とすること、御身洗池等の神跡を確認。2026-11-01の参拝投稿でも現行の参拝を確認でき、冬季休館の告知なし。いいね数は全件投稿URL直接照会値、posted_atはJST日付。found_countは検索50件中、白兎神社への言及を確認できた47件（下限）。"

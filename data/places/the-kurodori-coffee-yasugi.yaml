@@ -1,0 +1,48 @@
+slug: the-kurodori-coffee-yasugi
+name: ザ・クロドリコーヒー
+kind: shop
+tags: [カフェ, 珈琲, 自家焙煎, ロック, 古民家]
+area: { prefecture: 島根県, label: 安来市・黒井田町 }
+summary: 築100年を超える古民家の一部を改装した、ロックとメタルが流れる自家焙煎コーヒー店。店内にはギターやドラム、バンドグッズが並び、音楽好きが集まる隠れ家のような雰囲気。深煎りブレンドをはじめとするコーヒーやホットドッグ、プリンを楽しめるほか、注文を受けてから焙煎する珈琲豆の販売も行っている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DeigsspGHoV/"
+  author: "@sanin_kirari"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ザ・クロドリコーヒー+安来市黒井田町1032"
+maps_cid: "462493238765708393"
+maps_place_id: "ChIJUVS4PgD5VjURaWSmdyYbawY"
+featured: false
+status: active
+added_at: 2026-12-12
+
+official:
+  instagram: "@thekurodoricoffee"
+  instagram_url: "https://www.instagram.com/thekurodoricoffee/"
+
+highlights:
+  - 自家焙煎の深煎りブレンドコーヒー
+  - ホットドッグ
+  - カラメルプリン
+  - 注文後焙煎の珈琲豆販売
+  - ギターとドラムが並ぶロックな店内
+  - 築100年超の古民家
+
+related_posts:
+  captured_at: 2026-12-12
+  found_count: 16
+  items:
+    - { post_url: "https://www.instagram.com/p/DeigsspGHoV/", author: "@sanin_kirari", posted_at: 2026-10-16, likes: 314, note: "古民家カフェの取材記事。店内の楽器やホットドッグとコーヒーの軽食を紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DYoOH4YFJ7p/", author: "@thekurodoricoffee", posted_at: 2026-05-22, likes: 87, note: "公式投稿。店先の様子と、ジャンル名を冠したブレンドメニューの紹介" }
+    - { post_url: "https://www.instagram.com/p/DgmAZSWE9iS/", author: "@thekurodoricoffee", posted_at: 2026-12-06, likes: 69, note: "公式投稿。ライブイベント翌日の店舗営業とコーヒー購入への謝意" }
+    - { post_url: "https://www.instagram.com/p/DVFrTYXiWht/", author: "@ki_na_ko_ko", posted_at: 2026-02-23, likes: 60, note: "父娘での来店記。ホットドッグと深煎りコーヒー、店内のドラムや駐車場の案内" }
+    - { post_url: "https://www.instagram.com/reel/DfeqXy3p8tT/", author: "@hirose_freak_works", posted_at: 2026-11-08, likes: 57, note: "安来市の焼き菓子イベントへの出店者紹介リール。自家焙煎コーヒーと豆、Tシャツを紹介" }
+    - { post_url: "https://www.instagram.com/p/DXO2camCVuF/", author: "@jazzdaisuki3", posted_at: 2026-04-17, likes: 49, note: "再訪記。住所付きで、メタルドリッパーの深煎りコーヒーとドラムに触れた体験を紹介" }
+    - { post_url: "https://www.instagram.com/p/DUFdB0eiQMx/", author: "@jazzdaisuki3", posted_at: 2026-01-29, likes: 43, note: "初来店記。住所付きで、深煎りブレンドと店主との音楽談義を紹介" }
+    - { post_url: "https://www.instagram.com/p/DUUawd-k4dg/", author: "@thekurodoricoffee", posted_at: 2026-02-04, likes: 37, note: "公式投稿。営業時間の案内、駐車場の砂利敷き、本日のコーヒーメニュー" }
+    - { post_url: "https://www.instagram.com/p/DYbYkHzmkvI/", author: "@taeee_net", posted_at: 2026-05-17, note: "ロック好きの友人との来店記。プリンとホットドッグ、コーヒーの感想（いいね数は直接照会で取得不可のため省略）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-12
+  note: "プールでは松江市とされていたが、実際は安来市黒井田町1032。公式プロフィール・出典キャプション・来店投稿（@jazzdaisuki3、住所明記2件）・Googleマップ（Maps MCP resolve_names HIGH、search_placesで名称・住所・電話番号一致）の各者で所在地が一致。公式が2026-12-12当日にイベント出店、2026-12-06に店舗営業を投稿しており営業継続。関連投稿は全件投稿URL直接照会で著者を確認し、いいね数は直接照会値（取得不可の1件は省略し末尾に配置）。投稿日は日本時間換算。"

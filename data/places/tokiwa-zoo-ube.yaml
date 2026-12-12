@@ -1,0 +1,44 @@
+slug: tokiwa-zoo-ube
+name: ときわ動物園
+kind: activity
+tags: [動物園, 生息環境展示, ときわ公園, 子連れ]
+area: { prefecture: 山口県, label: 宇部市・ときわ公園 }
+summary: 宇部市のときわ公園内にある動物園。国内で初めて園全体に「生息環境展示」を取り入れ、動物の本来の生息地を再現した環境の中で、霊長類を中心とする動物たちが本来の行動を見せる姿を観察できる。木々を飛び交うシロテテナガザルや、水辺のカピバラ、コツメカワウソなど、柵越しではない自然に近い距離感が魅力。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DWIqZhoEwIM/"
+  author: "@ta1010da"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ときわ動物園+宇部市則貞3丁目4-1"
+maps_cid: "6874003789627244740"
+maps_place_id: "ChIJTZcuRVh_RDURxMBr0QZeZV8"
+featured: false
+status: active
+added_at: 2026-12-12
+
+official:
+  instagram: "@tokiwa_zoo"
+  instagram_url: "https://www.instagram.com/tokiwa_zoo/"
+  website: "https://www.tokiwapark.jp/zoo/"
+  website_label: 公式サイト
+
+highlights: [国内初の全園生息環境展示, 木々を飛び交うシロテテナガザル, カピバラとコツメカワウソの水辺, アルパカ, ふれあい動物広場]
+
+related_posts:
+  captured_at: 2026-12-12
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/p/DgXJlNqksJp/", author: "@harumo591", posted_at: 2026-11-30, likes: 473, note: "家族で園内を回った来園記録のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DWIqZhoEwIM/", author: "@ta1010da", posted_at: 2026-03-20, likes: 353, note: "家族で訪れた紹介カルーセル（出典投稿、住所明記）" }
+    - { post_url: "https://www.instagram.com/p/DGSIITbPyzE/", author: "@oidemase_yamaguchi", posted_at: 2025-02-19, likes: 226, note: "山口県観光連盟による生息環境展示の紹介" }
+    - { post_url: "https://www.instagram.com/p/DQKqTeuk_Xv/", author: "@yamaguchiwaxtusyoi", posted_at: 2025-10-23, likes: 217, note: "宇部市のスポットとして住所付きで紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DPsnMmmk42D/", author: "@miya_waki0926", posted_at: 2025-10-11, likes: 85, note: "夕方の園内でアルパカやカピバラを観察した来園記録" }
+    - { post_url: "https://www.instagram.com/p/DRW2ibVki8p/", author: "@my_happiness_style", posted_at: 2025-11-22, likes: 20, note: "住所付きの来園紹介カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DFmXwJ6zfkp/", author: "@oyako.nanairokids", posted_at: 2025-02-02, likes: 13, note: "シロテナガザルやカワウソに驚いたという子育て目線の紹介" }
+    - { post_url: "https://www.instagram.com/p/DgND2ymkpck/", author: "@doraosa", posted_at: 2026-11-26, likes: 5, note: "入口前の顔はめパネルの記録" }
+    - { post_url: "https://www.instagram.com/reel/DferpJJNSZ6/", author: "@isawo15", posted_at: 2026-11-08, likes: 5, note: "活発な猿たちを見に再訪したというリール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-12
+  note: "出典投稿が住所（宇部市則貞3丁目4-1）を明記し単独主役。Maps MCP resolve_names HIGH、search_placesで名称・住所一致（place_id ChIJTZcuRVh_RDURxMBr0QZeZV8、CID 6874003789627244740）。公式@tokiwa_zooと公式HP（tokiwapark.jp/zoo/）を確認、ときわ公園公式の最新投稿2026-12-09と来園投稿2026-11-30で営業継続を確認。TOKIWAファンタジア2026（同公園内イベント）とは別件。公園全体を扱うまとめ投稿は関連投稿から除外"
