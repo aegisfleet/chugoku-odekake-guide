@@ -1,0 +1,48 @@
+slug: akiyoshido
+name: 秋芳洞
+kind: spot
+tags: [鍾乳洞, 特別天然記念物, ジオパーク, 絶景]
+area: { prefecture: 山口県, label: 美祢市・秋芳町 }
+summary: 秋吉台の地下に広がる日本屈指の大鍾乳洞で、国の特別天然記念物。総延長は11kmを超え、約1kmの観光コースでは棚田のような「百枚皿」や高さ約15mの石柱「黄金柱」などの造形が見られる。洞内は四季を通じて17℃前後で、夏は涼しく冬は暖かく歩ける。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DLhW38jRdL3/"
+  author: "@kazuking_shrine"
+maps_url: "https://www.google.com/maps/search/?api=1&query=秋芳洞+美祢市秋芳町秋吉3506-2"
+maps_cid: "1663262407299528524"
+maps_place_id: "ChIJZ-WH63OeRDURTHdZ21gYFRc"
+featured: false
+status: active
+added_at: 2026-12-13
+
+official:
+  instagram: "@akiyoshido.cave"
+  instagram_url: "https://www.instagram.com/akiyoshido.cave/"
+  website: "https://karusuto.com/spot/akiyoshido/"
+  website_label: 公式サイト
+
+highlights: [百枚皿, 黄金柱, 約1kmの観光コース, 洞内は通年17℃前後, 特別天然記念物]
+
+notices:
+  - { date: "2026-12-13", text: "大雨の後は増水・冠水により、一部通路が見られなかったり入洞口が制限されたりする場合があります（公式Instagramの案内による）。天候の悪い日は行く前に公式情報をご確認ください" }
+  - { date: "2026-12-13", text: "2026年4月から入洞料は変動料金制になっています。料金は公式サイトでご確認ください" }
+
+related_posts:
+  captured_at: 2026-12-13
+  found_count: 16
+  items:
+    - { post_url: "https://www.instagram.com/reel/DLhW38jRdL3/", author: "@kazuking_shrine", posted_at: 2025-06-30, likes: 37084, note: "百枚皿と黄金柱を紹介するリール（出典投稿、住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/Dd1KPmxJ2_k/", author: "@tokyotrip_0617", posted_at: 2026-09-28, likes: 10595, note: "地下の絶景として百枚皿・黄金柱を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DbsBcjZzTZ2/", author: "@soro_travel", posted_at: 2026-08-06, likes: 4800, note: "夏の絶景スポットとして洞内をめぐるリール" }
+    - { post_url: "https://www.instagram.com/p/DOULD5cDzOz/", author: "@blackswan7337", posted_at: 2025-09-07, likes: 2467, note: "百枚皿の棚田状の造形を写した写真" }
+    - { post_url: "https://www.instagram.com/p/DOIF08GkkiZ/", author: "@yamatohananohanashi", posted_at: 2025-09-03, likes: 2071, note: "洞口と滝、屋根付き遊歩道を写した写真" }
+    - { post_url: "https://www.instagram.com/p/DaTxrRTEwBP/", author: "@akiyoshido.cave", posted_at: 2026-07-03, likes: 1244, note: "公式: 普段と増水時の洞内の様子を比べた投稿" }
+    - { post_url: "https://www.instagram.com/p/DIOK366Jc3r/", author: "@_knight.jp_eq.samurai_", posted_at: 2025-04-09, likes: 1030, note: "洞口の渓流と滝を写したカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DWTOvTukeq7/", author: "@suzubell2022", posted_at: 2026-03-25, likes: 519, note: "百枚皿を中心に洞内を写した写真" }
+    - { post_url: "https://www.instagram.com/p/DU9T8VEiZyZ/", author: "@akiyoshido.cave", posted_at: 2026-02-19, likes: 240, note: "公式: 洞内の変化を紹介する投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-13
+  note: "Google Maps MCP: resolve_names HIGH、search_placesで名称・住所（美祢市秋芳町秋吉3506-2）一致、place_id ChIJZ-WH63OeRDURTHdZ21gYFRc・CID 1663262407299528524取得。公式 @akiyoshido.cave の直近投稿（2026-12-11）で年中無休・営業継続を確認。出典投稿にも同住所表記あり。秋吉台（spot）・KarstGateケイビング（activity）とは別件として秋芳洞単独主役の投稿のみ採用。いいね数は全件直接照会値"

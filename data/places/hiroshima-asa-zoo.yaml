@@ -1,0 +1,47 @@
+slug: hiroshima-asa-zoo
+name: 広島市安佐動物公園
+kind: activity
+tags: [動物園, 子連れ, レッサーパンダ, マルミミゾウ, 動物科学館]
+area: { prefecture: 広島県, label: 広島市安佐北区・安佐町 }
+summary: 広島市安佐北区の丘陵地にある市立動物園で、ゾウやライオン、キリン、レッサーパンダなど多彩な動物を自然に近い環境で観察できる。2025年に生まれたマルミミゾウの赤ちゃんと母ゾウの親子公開や、雨の日に配られる限定アニマルカードなど、訪れるたびに違う楽しみがある。園内には動物科学館やふれあい広場もあり、子連れで半日ゆっくり回れる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DQL6nKfEiYs/"
+  author: "@hiroshima_city_official"
+maps_url: "https://www.google.com/maps/search/?api=1&query=広島市安佐動物公園+広島市安佐北区安佐町大字動物園"
+maps_cid: "15878392468449113108"
+maps_place_id: "ChIJcRcMasibWjURFLQlntJhW9w"
+featured: false
+status: active
+added_at: 2026-12-13
+
+official:
+  instagram: "@asazoo_hiroshima"
+  instagram_url: "https://www.instagram.com/asazoo_hiroshima/"
+  website: "http://www.asazoo.jp/"
+  website_label: 公式サイト
+
+highlights: [マルミミゾウの親子公開, レッサーパンダの「パンダ あい Way」, クロサイの「ライノテラス」, ライオンの「レオガラス」, アヌビスヒヒと綱引き, 雨の日限定アニマルカード, 動物科学館]
+
+notices:
+  - { date: "2026-12-13", text: "再整備工事のため2026年11月2日から県道側園路の一部が封鎖され、一部動物の展示中止・制限もあります。公式サイトで最新情報を確認してからお出かけください（公式サイトで確認）。" }
+
+related_posts:
+  captured_at: 2026-12-13
+  found_count: 40
+  items:
+    - { post_url: "https://www.instagram.com/p/DQL6nKfEiYs/", author: "@hiroshima_city_official", posted_at: 2025-10-24, likes: 976, note: "安佐北区・安佐動物公園と明記したマルミミゾウの赤ちゃん写真（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DbkhgO8k6p-/", author: "@asazoo_hiroshima", posted_at: 2026-08-03, likes: 886, note: "公式による「ZOO IS THE PEACE」パネル展の告知" }
+    - { post_url: "https://www.instagram.com/p/DdAy9SIo3AP/", author: "@asazoo_hiroshima", posted_at: 2026-09-08, likes: 852, note: "公式の雨の日限定アニマルカード（サバンナゾウ）配布告知" }
+    - { post_url: "https://www.instagram.com/reel/DTj4Mt3EeL-/", author: "@hiroshima_oyako_shisei", posted_at: 2026-01-16, likes: 769, note: "広島市公式子育てアカウントによる動物脱出対策公開訓練の紹介リール" }
+    - { post_url: "https://www.instagram.com/p/Devai-Fow7j/", author: "@asazoo_hiroshima", posted_at: 2026-10-21, likes: 750, note: "公式の雨の日限定アニマルカード（レッサーパンダ）配布告知" }
+    - { post_url: "https://www.instagram.com/p/DeqJpChI_6Y/", author: "@asazoo_hiroshima", posted_at: 2026-10-19, likes: 725, note: "公式の雨の日限定アニマルカード（ユーラシアカワウソ）配布告知" }
+    - { post_url: "https://www.instagram.com/p/DSMTOUMkmjL/", author: "@asazoo_hiroshima", posted_at: 2025-12-13, likes: 722, note: "公式の雨の日限定アニマルカード（レッサーパンダ）配布告知" }
+    - { post_url: "https://www.instagram.com/p/DeRIxQQASHc/", author: "@hiroshima_city_official", posted_at: 2026-10-09, likes: 697, note: "広島市安佐動物公園（安佐北区）と明記したレッサーパンダ写真" }
+    - { post_url: "https://www.instagram.com/p/DTCIB1Eks8q/", author: "@asazoo_hiroshima", posted_at: 2026-01-03, likes: 628, note: "公式の雪の日限定アニマルカード（アミメキリン）配布告知" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-13
+  note: "出典投稿が安佐動物公園(安佐北区)と明記し単独主役。Maps MCP resolve_namesはconfidence HIGHでplace_id ChIJcRcMasibWjURFLQlntJhW9w、search_placesでも名称と広島市安佐北区安佐町動物園が一致し、placeUrlのcid=15878392468449113108。公式サイト（asazoo.jp）で2026-12-12付のお知らせ等を確認し閉園でないことを確認。関連投稿9件は全件instagram-cli post --url直接照会で著者・いいね数・投稿日を確認。他県の動物園投稿と複数スポットまとめ投稿は除外"

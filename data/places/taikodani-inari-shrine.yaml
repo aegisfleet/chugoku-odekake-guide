@@ -1,0 +1,44 @@
+slug: taikodani-inari-shrine
+name: 太皷谷稲成神社
+kind: spot
+tags: [神社, 千本鳥居, 日本五大稲荷, 御朱印]
+area: { prefecture: 島根県, label: 鹿足郡津和野町・後田 }
+summary: 「山陰の小京都」と呼ばれる津和野の城山中腹に鎮座する、日本五大稲荷の一社。1773年に津和野藩主が京都・伏見稲荷大社から勧請したのが始まりで、願いが「成る」ようにと「稲荷」ではなく「稲成」と書くのが特徴。表参道には約1,000本の朱色の鳥居が連なり、油揚げのお供えや獅子舞ロボットのおみくじなど、稲荷信仰らしい参拝の楽しみも残る。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DgcJRxWknpX/"
+  author: "@shiho_zekkei"
+maps_url: "https://www.google.com/maps/search/?api=1&query=太皷谷稲成神社+島根県鹿足郡津和野町後田409"
+maps_cid: "4536182767163944113"
+maps_place_id: "ChIJR3Ola_stWzURsSwOaTHC8z4"
+featured: false
+status: active
+added_at: 2026-12-13
+
+official:
+  instagram: "@taikodani.inari.shrine"
+  instagram_url: "https://www.instagram.com/taikodani.inari.shrine/"
+  website: "http://taikodani.jp/"
+  website_label: 公式サイト
+
+highlights: ["約1,000本の千本鳥居（表参道・263段の石段）", 日本五大稲荷の一社, 油揚げとろうそくのお供え, 獅子舞ロボットのおみくじ, 境内から見下ろす津和野の町並み]
+
+related_posts:
+  captured_at: 2026-12-13
+  found_count: 50
+  items:
+    - { post_url: "https://www.instagram.com/reel/Df4R5-kTH7u/", author: "@ittabi_plus_chushikoku", posted_at: 2026-11-18, likes: 1483, note: "油揚げのお供えと獅子舞おみくじ、千本鳥居を紹介するリール（住所明記）" }
+    - { post_url: "https://www.instagram.com/p/DTWU8pFk1TM/", author: "@taikodani.inari.shrine", posted_at: 2026-01-10, likes: 1255, note: "公式アカウントによる積雪・天候の案内投稿" }
+    - { post_url: "https://www.instagram.com/p/DgcJRxWknpX/", author: "@shiho_zekkei", posted_at: 2026-12-02, likes: 944, note: "千本鳥居のトンネルを巡るカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DWVlV8-EWX9/", author: "@suzubell2022", posted_at: 2026-03-25, likes: 647, note: "鳥居の参道越しに津和野の町と青野山を望む写真" }
+    - { post_url: "https://www.instagram.com/p/DL4xH9bP6eI/", author: "@varitres23", posted_at: 2025-07-09, likes: 381, note: "表参道の千本鳥居の写真" }
+    - { post_url: "https://www.instagram.com/reel/DTCrsIYDwZL/", author: "@popoyae", posted_at: 2026-01-03, likes: 334, note: "社殿と境内の参拝リール" }
+    - { post_url: "https://www.instagram.com/p/DdeEe_4E_Ic/", author: "@_manboo_34", posted_at: 2026-09-19, likes: 313, note: "千本鳥居と社殿のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DcaQvhDga-i/", author: "@ta1010da", posted_at: 2026-08-23, likes: 273, note: "家族で訪れた参拝記録（住所明記）" }
+    - { post_url: "https://www.instagram.com/p/DX6TsrXkcAt/", author: "@varitres23", posted_at: 2026-05-04, likes: 270, note: "千本鳥居の構図を切り取った写真" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-13
+  note: "Google Maps MCP: resolve_names（太皷谷稲成神社＋津和野町後田409）confidence HIGHで place_id ChIJR3Ola_stWzURsSwOaTHC8z4、search_placesでも名称・住所一致、CID 4536182767163944113。出典・関連投稿はいずれも津和野町の同神社を示し同名別所との取り違えなし。公式サイトのお知らせ更新2026-12-11・12-12と直近参拝投稿で長期休館・閉館なしを確認。いいね数は全件直接照会値"

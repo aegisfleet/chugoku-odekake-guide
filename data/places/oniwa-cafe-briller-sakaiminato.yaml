@@ -1,0 +1,43 @@
+slug: oniwa-cafe-briller-sakaiminato
+name: お庭カフェ briller
+kind: shop
+tags: [カフェ, ランチ, グルテンフリー, 子連れ, 庭]
+area: { prefecture: 鳥取県, label: 境港市・大正町 }
+summary: 境港駅から徒歩約5分、水木しげるロードにも近い住宅街にある、庭付きのグルテンフリーカフェ。野菜をたっぷり使ったランチプレート「野菜びより」と米粉の「カレーびより」が紹介されることが多く、木の温もりのある店内と庭席でゆっくり過ごせる。子ども向けの席や遊び道具も用意され、子連れでも利用しやすい店として投稿が集まっている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DSzaus9EqBW/"
+  author: "@252hi565"
+maps_url: "https://www.google.com/maps/search/?api=1&query=お庭カフェ+briller+境港市大正町126"
+maps_cid: "4255378702540659675"
+maps_place_id: "ChIJTfYqTABVVjUR29uyTWIkDjs"
+featured: false
+status: active
+added_at: 2026-12-13
+
+official:
+  instagram: "@briller_oniwa_tottori"
+  instagram_url: "https://www.instagram.com/briller_oniwa_tottori/"
+
+highlights: [野菜びより, カレーびより, グルテンフリーのランチ, 煮込みハンバーグ, 庭席, 子ども向けの席と遊び道具]
+
+related_posts:
+  captured_at: 2026-12-13
+  found_count: 30
+  items:
+    - { post_url: "https://www.instagram.com/p/DSzaus9EqBW/", author: "@252hi565", posted_at: 2025-12-28, likes: 1217, note: "野菜びよりランチの訪問記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DYovaA-pI6V/", author: "@yonago_shinkin", posted_at: 2026-05-22, likes: 1068, note: "野菜たっぷりランチを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DRWIAhtkhv8/", author: "@toupon2005", posted_at: 2025-11-22, likes: 600, note: "店内と庭、ランチの訪問記録" }
+    - { post_url: "https://www.instagram.com/p/DVnh_6ziHix/", author: "@nana.media0330", posted_at: 2026-03-08, likes: 480, note: "グルテンフリーランチ2種の紹介" }
+    - { post_url: "https://www.instagram.com/p/DUO2jh6E9wp/", author: "@cafe___m_k", posted_at: 2026-02-01, likes: 417, note: "野菜日和プレートと店内の記録" }
+    - { post_url: "https://www.instagram.com/p/DZyhpoyHQcl/", author: "@sanin_cafe_trip", posted_at: 2026-06-20, likes: 349, note: "野菜びよりとカレーびよりの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DQocyBekZY4/", author: "@shimatori.2kidsmama", posted_at: 2025-11-04, likes: 214, note: "子連れ目線で店内とランチを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DbN3y-IlDpV/", author: "@anco_p1220", posted_at: 2026-07-25, likes: 199, note: "野菜びよりランチの訪問記録" }
+    - { post_url: "https://www.instagram.com/reel/DZw0qwrsftp/", author: "@sanin_cafe_trip", posted_at: 2026-06-19, likes: 172, note: "庭を眺める店内とランチのリール" }
+    - { post_url: "https://www.instagram.com/reel/DQ-dsriE3Fp/", author: "@tottorimagazine", posted_at: 2025-11-13, note: "オープン紹介のリール（いいね数取得不可）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-13
+  note: "Google Maps MCP: resolve_names（お庭カフェ ブリエ 鳥取県境港市大正町126）confidence HIGHで ChIJTfYqTABVVjUR29uyTWIkDjs、search_placesでも名称・住所（境港市大正町126）・公式Instagramが一致し cid=4255378702540659675。出典・関連投稿の住所ヒントと一致し同名別店・別支店ではない。公式 @briller_oniwa_tottori の2026-12-03投稿と12月営業日カレンダーで営業継続を確認。関連投稿は全件投稿URL直接照会値（末尾1件はいいね取得不可）"

@@ -1,0 +1,44 @@
+slug: yunokura-tsuruya
+name: 湯の蔵 つるや
+kind: stay
+tags: [温泉旅館, 元酒蔵, 源泉かけ流し, 貸切風呂, 日帰り温泉]
+area: { prefecture: 岡山県, label: 真庭市・湯原温泉 }
+summary: 湯原温泉にある、全13室の元造り酒屋を生かした温泉旅館。源泉かけ流しのアルカリ性単純温泉を大浴場や貸切風呂、露天風呂付き客室で楽しめ、中庭や酒蔵時代の面影を残す館内も見どころ。個室での食事や地酒の試飲、館内のオオサンショウウオの展示でも知られる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DcQmxSFzkfG/"
+  author: "@kmoglog_okayama"
+maps_url: "https://www.google.com/maps/search/?api=1&query=湯の蔵+つるや+真庭市湯原温泉144"
+maps_cid: "17632907102004410934"
+maps_place_id: "ChIJ_ewBMOiDVjURNnpvDJartPQ"
+featured: false
+status: active
+added_at: 2026-12-13
+
+official:
+  instagram: "@yunokura_tsuruya"
+  instagram_url: "https://www.instagram.com/yunokura_tsuruya/"
+  website: "http://www.yunokura.co.jp/"
+  website_label: 公式サイト
+
+highlights: [元造り酒屋の温泉旅館, 源泉かけ流しのアルカリ性単純温泉, 貸切風呂, 露天風呂付き客室, 個室食と地酒の試飲, オオサンショウウオの展示]
+
+related_posts:
+  captured_at: 2026-12-13
+  found_count: 46
+  items:
+    - { post_url: "https://www.instagram.com/reel/DcQmxSFzkfG/", author: "@kmoglog_okayama", posted_at: 2026-08-20, likes: 231, note: "元造り酒屋の旅館と源泉かけ流しの湯、日帰り入浴を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DR6P0T9D411/", author: "@amenoayawa_os", posted_at: 2025-12-06, likes: 154, note: "露天風呂付き客室、大浴場、会席料理と朝食を記録した冬の宿泊記" }
+    - { post_url: "https://www.instagram.com/p/DXq5MTzEbKc/", author: "@yukiya_onsen_snow", posted_at: 2026-04-28, likes: 114, note: "アルカリ性単純温泉の源泉かけ流しと貸切風呂、オオサンショウウオを紹介" }
+    - { post_url: "https://www.instagram.com/p/DWymPq_FA5n/", author: "@onsennosusume", posted_at: 2026-04-06, likes: 66, note: "内湯と露天がつながる岩風呂と中庭、鶴のマークを紹介する入浴記" }
+    - { post_url: "https://www.instagram.com/p/DT6lRSRkmHd/", author: "@yunokura_tsuruya", posted_at: 2026-01-25, likes: 60, note: "雪に覆われた旅館と湯原温泉の朝の風景（公式）" }
+    - { post_url: "https://www.instagram.com/p/DFR48DNJKfy/", author: "@yunokura_tsuruya", posted_at: 2025-01-26, likes: 56, note: "館内のオオサンショウウオのぬいぐるみやモザイク像の展示（公式）" }
+    - { post_url: "https://www.instagram.com/reel/DRzLj9YEmbE/", author: "@yunokura_tsuruya", posted_at: 2025-12-03, likes: 55, note: "雨に濡れる中庭と庭園を映したリール（公式）" }
+    - { post_url: "https://www.instagram.com/p/DTAKt3xkt8w/", author: "@yunokura_tsuruya", posted_at: 2026-01-02, likes: 54, note: "雪景色の中庭と夕暮れの館内の様子（公式）" }
+    - { post_url: "https://www.instagram.com/p/DWvijcukr3N/", author: "@yunokura_tsuruya", posted_at: 2026-04-05, likes: 49, note: "満開の桜と鶴の暖簾がある旅館入口の春の風景（公式）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-13
+  note: "住所は真庭市湯原温泉144。出典投稿のキャプション住所、関連投稿の住所記載、公式Instagramプロフィール、Googleマップ（Maps MCP resolve_names HIGH、search_placesで名称・住所・公式URL一致、CID 17632907102004410934）が一致。湯原温泉 八景や姉妹宿の我無らんとは別施設。公式Instagramの2026-12-03投稿で営業継続を確認。まとめ投稿と姉妹宿主役の投稿は除外。いいね数は全件直接照会値"
