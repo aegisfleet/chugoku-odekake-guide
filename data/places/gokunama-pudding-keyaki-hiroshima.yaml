@@ -1,0 +1,42 @@
+slug: gokunama-pudding-keyaki-hiroshima
+name: 極生プリン専門店 欅
+kind: shop
+tags: [スイーツ, プリン, テイクアウト, 専門店]
+area: { prefecture: 広島県, label: 広島市安佐北区・亀山 }
+summary: 北陸で人気のプリン専門店の広島の店舗で、県内ではここだけで味わえるという濃厚で滑らかなプリンが看板。ミルクと卵の風味がしっかり感じられるスイートやビターのほか、ホワイトチョコ、抹茶、広島レモンちーず、ブルーベリーなどフレーバーが豊富で、イベント出店も行っている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DgHj0tchPYJ/"
+  author: "@yuki_gourmet_hiroshima"
+maps_url: "https://www.google.com/maps/search/?api=1&query=極生プリン専門店+欅+広島市安佐北区亀山2-2-25"
+maps_cid: "17612634526415311500"
+maps_place_id: "ChIJ40bYcACdWjURjNLDOcmlbPQ"
+featured: false
+status: active
+added_at: 2026-12-14
+
+official:
+  instagram: "@pudding_keyaki_17"
+  instagram_url: "https://www.instagram.com/pudding_keyaki_17/"
+
+highlights:
+  - 濃厚で滑らかな極生プリン
+  - スイートとビターの食べ比べ
+  - ホワイトチョコや抹茶など豊富なフレーバー
+  - イベント出店も実施
+
+related_posts:
+  captured_at: 2026-12-14
+  found_count: 15
+  items:
+    - { post_url: "https://www.instagram.com/p/DfdwllQH1Kf/", author: "@ka_zu8305", posted_at: 2026-11-07, likes: 133, note: "スイートとビターを味比べした投稿。住所も明記" }
+    - { post_url: "https://www.instagram.com/reel/DgHj0tchPYJ/", author: "@yuki_gourmet_hiroshima", posted_at: 2026-11-24, likes: 123, note: "住所・駐車場・フレーバーを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DfdzOQAkbeB/", author: "@pudding_keyaki_17", posted_at: 2026-11-07, likes: 85, note: "公式アカウントによる来店投稿のリポスト" }
+    - { post_url: "https://www.instagram.com/p/DLqoIyBygva/", author: "@pudding_keyaki_17", posted_at: 2025-07-03, likes: 78, note: "公式アカウントのイベント出店のお知らせ" }
+    - { post_url: "https://www.instagram.com/p/DgBz_2hkkh-/", author: "@yoshihiro__ueno", posted_at: 2026-11-21, likes: 54, note: "抹茶・広島レモンちーずなど5種を購入した記録" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-14
+  note: "Mapsはresolve_names HIGH、search_placesで住所（安佐北区亀山2-2-25）・電話・公式Instagramが出典投稿と一致。いいね数は投稿URL直接照会値。店名を「優」と記した投稿1件は別店の可能性を排除できないため関連投稿から除外。found_countはInstagram検索で確認できた関連投稿の下限。"
