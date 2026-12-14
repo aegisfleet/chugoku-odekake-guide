@@ -11,7 +11,7 @@ source:
 maps_url: "https://www.google.com/maps/search/?api=1&query=宮島+錦水館+廿日市市宮島町1133"
 maps_cid: "13741218361584250173"
 maps_place_id: "ChIJhUU9NrGwWjURPe1Nt0udsr4"
-featured: false
+featured: true
 status: active
 added_at: 2026-12-09
 

@@ -21,24 +21,25 @@ official:
   website: "https://aucoffeecraft.stores.jp/"
   website_label: 公式オンラインストア
 
-highlights: [厚切りトーストとラテのセット, ハートのラテアート, 濃厚ブラウニー, 季節限定のさつまいもラテ]
+highlights: [厚切りトーストとラテのセット, ハートのラテアート, 濃厚ブラウニー, 季節限定のさつまいもラテ, 音楽イベント（DJ Day／リスニングセッション）]
 
 related_posts:
-  captured_at: 2026-11-23
-  found_count: 30
+  captured_at: 2026-12-14
+  found_count: 38
   items:
-    - { post_url: "https://www.instagram.com/p/DfRT5B2nQR8/", author: "@gokuhima", posted_at: 2026-11-03, likes: 12, note: "カフェラテと濃厚ブラウニーのセットを紹介するカルーセル（出典投稿）" }
     - { post_url: "https://www.instagram.com/p/DU0O2mTk0TL/", author: "@__yk._", posted_at: 2026-02-16, likes: 960, note: "木のトレーにのせた厚切りトーストとカフェの朝食" }
     - { post_url: "https://www.instagram.com/p/DRZXqpxk4r1/", author: "@__yk._", posted_at: 2025-11-23, likes: 730, note: "赤みのあるカウンターでの厚切りトーストのトレー" }
     - { post_url: "https://www.instagram.com/reel/DQgZAtpAeAf/", author: "@yuta_hiroshima_gourmet", posted_at: 2025-11-01, likes: 450, note: "家具店に併設してオープンした新しいカフェの店内ツアー" }
+    - { post_url: "https://www.instagram.com/reel/DTfFubpkiLZ/", author: "@gourmet0711", posted_at: 2026-01-14, likes: 360, note: "小田億ファインズ内のカフェ紹介リール" }
     - { post_url: "https://www.instagram.com/p/DSqRjz0Ez43/", author: "@modoki_maru", posted_at: 2025-12-24, likes: 310, note: "桃と苺のショートケーキなど季節のスイーツを紹介" }
+    - { post_url: "https://www.instagram.com/reel/DXshKCKzPZ9/", author: "@hiroshima_kaze_journal", posted_at: 2026-04-29, likes: 300, note: "木のトレーとコーヒーの静かな映像紹介" }
+    - { post_url: "https://www.instagram.com/reel/DSeB3bmkeqE/", author: "@modoki_maru", posted_at: 2025-12-20, likes: 290, note: "家具店内カフェでのトレー提供の様子" }
     - { post_url: "https://www.instagram.com/reel/DReRORwkcNq/", author: "@hiroshima_lunch_gorigori", posted_at: 2025-11-25, likes: 220, note: "ラテアートのコーヒーとカヌレ、チョコレートケーキのトレー" }
+    - { post_url: "https://www.instagram.com/reel/DfkJxXNSt9X/", author: "@hiroshima_lunch_gorigori", posted_at: 2026-11-10, likes: 220, note: "家具店内カフェのプロモーション動画" }
     - { post_url: "https://www.instagram.com/p/DQqkTaPktKH/", author: "@kuishinbou_chan_k", posted_at: 2025-11-05, likes: 180, note: "木のトレーにのせたペアリングセットの紹介" }
-    - { post_url: "https://www.instagram.com/reel/DQyvnEREzfr/", author: "@yurpon", posted_at: 2025-11-08, likes: 170, note: "オープン祝いの花とともに紹介する新しいカフェ" }
-    - { post_url: "https://www.instagram.com/p/DbYL9pcGkfg/", author: "@sunny856", posted_at: 2026-07-29, likes: 170, note: "家具店の中のカフェでの食事と店内の様子" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-23
-  note: "Googleマップの店舗情報（横川町1-4-34 小田億ビル1F、営業中）と公式アカウントの1周年投稿（2026-11-01）で営業を確認。2026-11-23再確認では公式サイト・オンラインストアとも現行で稼働、閉店・移転の兆候なし。ただし2026年11月の投稿活動は今回の調査手段では確認できず"
+  checked_at: 2026-12-14
+  note: "Googleマップの店舗情報（横川町1-4-34 小田億ビル1F、営業中）と公式アカウントの1周年投稿（2026-11-01）で営業を確認。2026-11-23再確認では公式サイト・オンラインストアとも現行で稼働、閉店・移転の兆候なし。ただし2026年11月の投稿活動は今回の調査手段では確認できず。2026-12-14再確認: 公式投稿2026-12-09（音楽イベント告知）・来訪投稿2026-12-10で営業継続を確実に確認、閉店・移転の兆候なし。関連投稿は再検索で38件確認"

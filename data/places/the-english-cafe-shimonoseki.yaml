@@ -21,18 +21,21 @@ official:
   website: "https://theenglishpottery.co/"
   website_label: 公式サイト
 
-highlights: [スコーン, アップルパイ, マフィン, 陶芸体験]
+highlights: [スコーン, アップルパイ, マフィン, 陶芸体験, アフタヌーンティー]
 
 related_posts:
-  captured_at: 2026-11-19
-  found_count: 3
+  captured_at: 2026-12-14
+  found_count: 6
   items:
     - { post_url: "https://www.instagram.com/reel/DR9BuqpDRw6/", author: "@_burugourmet", posted_at: 2025-12-07, likes: 2300, note: "英国風の建物と店内を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DfCe2wfgXbN/", author: "@fuku__warai", posted_at: 2026-10-28, likes: 89, note: "アフタヌーンティーと陶器、店内を巡るカルーセル" }
     - { post_url: "https://www.instagram.com/p/DQdXaslgZWx/", author: "@theenglishcafeandpottery", posted_at: 2025-10-31, likes: 73, note: "地図で場所を案内する公式投稿" }
+    - { post_url: "https://www.instagram.com/reel/DYdc9KKzP9V/", author: "@maman_gourmet", posted_at: 2026-05-18, likes: 25, note: "アップルパイやサンドイッチと陶芸工房を巡るリール" }
     - { post_url: "https://www.instagram.com/p/DQv2gwokvq9/", author: "@yamaguchi.trip", posted_at: 2025-11-07, likes: 14, note: "陶芸園の器とカフェを紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DRws0eFCZqY/", author: "@rum26_52", posted_at: 2025-12-02, likes: 5, note: "外観から店内、季節の飾りまでを巡るカルーセル" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-19
-  note: "Googleマップにピンあり（place_id 612304240411399、営業中）。住所は下関市長府川端2-1-11で公式サイト・出典投稿と一致。旧下関英国領事館のtearoom Lizとは別店舗。出典投稿のいいね数は検索結果の表示（2.3K）による"
+  checked_at: 2026-12-14
+  note: "Googleマップにピンあり（place_id 612304240411399、営業中）。住所は下関市長府川端2-1-11で公式サイト・出典投稿と一致。旧下関英国領事館のtearoom Lizとは別店舗。出典投稿のいいね数は検索結果の表示（2.3K）による。2026-12-14再確認: 来訪投稿2026-10-28と公式サイトの稼働で営業継続を確認、閉店・移転の兆候なし。関連投稿は再検索で6件確認"

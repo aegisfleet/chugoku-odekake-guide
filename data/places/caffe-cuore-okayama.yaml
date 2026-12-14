@@ -24,11 +24,12 @@ official:
 highlights: [おまかせコースとイタリアワインのペアリング, 地元食材の前菜と手作りパスタ, 西川緑道公園を望む窓際の席]
 
 related_posts:
-  captured_at: 2026-11-23
-  found_count: 35
+  captured_at: 2026-12-14
+  found_count: 47
   items:
     - { post_url: "https://www.instagram.com/reel/DcN0Tj7BMrL/", author: "@food_okayama", posted_at: 2026-08-19, likes: 680, note: "おまかせコースとワインペアリングを紹介するリール（出典投稿）" }
     - { post_url: "https://www.instagram.com/p/DRtVr8CE6Df/", author: "@mari.s.w.11", posted_at: 2025-12-01, likes: 420, note: "ステーキとイカスミパスタ、誕生日の乾杯を写したカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DdguyLKh_n6/", author: "@taka_yosibu", posted_at: 2026-09-20, likes: 330, note: "西川緑道を歩いて訪れる来訪リール" }
     - { post_url: "https://www.instagram.com/reel/DfdLj6TyXBM/", author: "@okayamafood77", posted_at: 2026-11-07, likes: 320, note: "ディナーコースを紹介する夜のリール" }
     - { post_url: "https://www.instagram.com/p/DHIg9_4Sj0J/", author: "@anjuchan0611", posted_at: 2025-03-13, likes: 250, note: "前菜・パスタ2種・メイン・デザートのフルコースのカルーセル" }
     - { post_url: "https://www.instagram.com/p/DFH7PxnS1Ah/", author: "@cuore0301", posted_at: 2025-01-22, likes: 210, note: "公式: 平和町への移転を告知する画像" }
@@ -40,5 +41,5 @@ related_posts:
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-23
-  note: "Googleマップのピン（place_id 856422787306379、営業中）と住所（岡山市北区平和町7-2 パークサイド3階）を確認。完全予約制（前日までの予約必須）で、ランチ・ディナーともおまかせコースのみ。2025年3月に南区から平和町へ移転しており、移転前の住所が載る古い情報源と取り違えないこと"
+  checked_at: 2026-12-14
+  note: "Googleマップのピン（place_id 856422787306379、営業中）と住所（岡山市北区平和町7-2 パークサイド3階）を確認。完全予約制（前日までの予約必須）で、ランチ・ディナーともおまかせコースのみ。2025年3月に南区から平和町へ移転しており、移転前の住所が載る古い情報源と取り違えないこと。2026-12-14再確認: 公式投稿2026-12-13ほか活発な発信で営業継続を確実に確認、閉店・移転の兆候なし（倉敷のcuoreは別店）。関連投稿は再検索で47件確認（公式投稿を含む下限）"

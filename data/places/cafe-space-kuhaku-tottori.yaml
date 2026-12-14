@@ -17,14 +17,15 @@ official:
   instagram: "@cafespace_kuhaku_"
   instagram_url: "https://www.instagram.com/cafespace_kuhaku_/"
 
-highlights: [オムライス, お弁当, ビストロ25とのコラボ, 昼営業のカフェ]
+highlights: [オムライス, お弁当, ビストロ25とのコラボ, 昼営業のカフェ, ホットサンド, オムカレー]
 
 related_posts:
-  captured_at: 2026-11-19
-  found_count: 6
+  captured_at: 2026-12-14
+  found_count: 12
   items:
     - { post_url: "https://www.instagram.com/p/DZqo611CPq5/", author: "@tottorizumu", posted_at: 2026-06-17, likes: 570, note: "オープン当初の店内とメニューを紹介するカルーセル（出典投稿）" }
-    - { post_url: "https://www.instagram.com/p/DbFt-1zAbgI/", author: "@tottori_trip_", posted_at: 2026-07-29, likes: 310, note: "オムライスを中心にオープンを紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DbFt-1zAbgI/", author: "@tottori_trip_", posted_at: 2026-07-29, likes: 320, note: "オムライスを中心にオープンを紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/De-V7SJTr5d/", author: "@estudiotaku", posted_at: 2026-10-26, likes: 160, note: "ビストロ25のオムライスとオムカレーを紹介する最新来訪リール" }
     - { post_url: "https://www.instagram.com/p/DeWA4MDn-K_/", author: "@tottorinoto", posted_at: 2026-10-11, likes: 110, note: "サニーバルの昼営業としてのカフェを紹介するカルーセル" }
     - { post_url: "https://www.instagram.com/reel/DZ3ZLPgzzvg/", author: "@estudiotaku", posted_at: 2026-06-21, likes: 110, note: "オープン直後の店内を紹介するリール" }
     - { post_url: "https://www.instagram.com/reel/DeNYdEfhgSo/", author: "@cafespace_kuhaku_", posted_at: 2026-10-08, likes: 68, note: "ビストロ25とのコラボ営業を紹介する公式リール" }
@@ -33,5 +34,5 @@ related_posts:
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-19
-  note: "店舗はSunny Side Bar（鳥取市弥生町302-2）の昼営業で、同住所のGoogleマップのピンあり（place_id 970652491358330、営業中）。とっとりずむの開店記事と複数投稿で2026-06-01オープンと昼営業の形態を確認"
+  checked_at: 2026-12-14
+  note: "店舗はSunny Side Bar（鳥取市弥生町302-2）の昼営業で、同住所のGoogleマップのピンあり（place_id 970652491358330、営業中）。とっとりずむの開店記事と複数投稿で2026-06-01オープンと昼営業の形態を確認。2026-12-14再確認: 最新来訪投稿2026-10-26・公式2026-10-08で営業継続を確認、閉店・移転の兆候なし（11月以降の投稿は検索で未確認）。関連投稿は再検索で12件確認"

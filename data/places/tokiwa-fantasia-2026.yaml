@@ -25,18 +25,19 @@ official:
 highlights: [約24万個のLED, 色が変わるツリーの仕掛け, 三方向に広がる光のトンネル]
 
 related_posts:
-  captured_at: 2026-11-22
+  captured_at: 2026-12-14
   found_count: 48
   items:
+    - { post_url: "https://www.instagram.com/reel/Dgj6gDwggEd/", author: "@haru_film.jp", posted_at: 2026-12-05, likes: 1400, note: "山口で行きたいイルミネーションとして巡る夜景リール" }
     - { post_url: "https://www.instagram.com/reel/Df4IsxQBHLm/", author: "@moto.i_31", posted_at: 2026-11-18, likes: 800, note: "夜の園内を巡るリール（出典投稿）" }
     - { post_url: "https://www.instagram.com/reel/Df4Y5PXBNQB/", author: "@yamaneminami", posted_at: 2026-11-18, likes: 670, note: "夜の園内を巡るツアー動画" }
     - { post_url: "https://www.instagram.com/reel/Df4JRMuhqDj/", author: "@yamaguchi_navi", posted_at: 2026-11-18, likes: 550, note: "ファンタジアとナイトミュージアムを紹介する動画" }
+    - { post_url: "https://www.instagram.com/reel/DgHecGyS1hv/", author: "@sa_tyon0219", posted_at: 2026-11-24, likes: 510, note: "一人称で園内を歩く来訪リール" }
     - { post_url: "https://www.instagram.com/reel/Df9SLmYMcKK/", author: "@yamaguchi_tokotoko", posted_at: 2026-11-20, likes: 460, note: "19回目の開催と山口トップクラスの規模をうたう動画" }
+    - { post_url: "https://www.instagram.com/reel/DgPYeIlI5yr/", author: "@mipikamimi33", posted_at: 2026-11-27, likes: 410, note: "光のトンネルを歩く来訪リール" }
     - { post_url: "https://www.instagram.com/reel/Df7JaEwyp_i/", author: "@kanetou_nozomi", posted_at: 2026-11-19, likes: 390, note: "公式アンバサダー本人のリール" }
     - { post_url: "https://www.instagram.com/p/Df6B9MZE2N2/", author: "@yamaguchi.charm.guide", posted_at: 2026-11-19, likes: 340, note: "日程と見どころを紹介するカルーセル" }
     - { post_url: "https://www.instagram.com/p/Df64bjcgRy9/", author: "@yamaneminami", posted_at: 2026-11-19, likes: 290, note: "夜の園内の様子を紹介するカルーセル" }
-    - { post_url: "https://www.instagram.com/p/Df6Dsd2H6zn/", author: "@ube_kanko", posted_at: 2026-11-19, likes: 260, note: "宇部観光コンベンション協会の紹介カルーセル" }
-    - { post_url: "https://www.instagram.com/reel/Df9N-DazUqh/", author: "@yamaguchi_spot", posted_at: 2026-11-20, likes: 240, note: "女性が光の演出を巡る動画" }
 
 notices:
   - { date: "2026-11-22", text: "12月31日・1月1日は休演です（宇部市プレスリリースによる）。" }
@@ -44,5 +45,5 @@ notices:
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-22
-  note: "Googleマップのときわ遊園地のピン（place_id 467541616126899、営業中）と住所（宇部市則貞3-4-1）を確認。期間2026-11-22〜2027-01-11は宇部市プレスリリースで確認。ナイトミュージアムは開催日が金・土・日・祝と12月24日のみでファンタジアと異なるため、主役はファンタジアに絞った。期間を「2027年1月5日まで」とする投稿は公式発表と食い違うため関連投稿から除外"
+  checked_at: 2026-12-14
+  note: "Googleマップのときわ遊園地のピン（place_id 467541616126899、営業中）と住所（宇部市則貞3-4-1）を確認。期間2026-11-22〜2027-01-11は宇部市プレスリリースで確認。ナイトミュージアムは開催日が金・土・日・祝と12月24日のみでファンタジアと異なるため、主役はファンタジアに絞った。期間を「2027年1月5日まで」とする投稿は公式発表と食い違うため関連投稿から除外。2026-12-14再確認: 宇部市プレスリリースで期間2026-11-22〜2027-01-11に変更なし、公式・来訪投稿2026-12-11まで確認し開催継続（12月6日は悪天候で単日中止、過去のためnotices不要）。関連投稿は2026年開催分28件確認で既存48件を据え置き"

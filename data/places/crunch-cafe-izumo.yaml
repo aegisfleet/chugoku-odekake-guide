@@ -19,13 +19,14 @@ official:
   instagram: "@_crunchcafe_"
   instagram_url: "https://www.instagram.com/_crunchcafe_/"
 
-highlights: [深煎りコーヒー, グリルサンド, クッキーアイス]
+highlights: [深煎りコーヒー, グリルサンド, クッキーアイス, ぜんざいバター]
 
 related_posts:
-  captured_at: 2026-11-22
-  found_count: 27
+  captured_at: 2026-12-14
+  found_count: 37
   items:
-    - { post_url: "https://www.instagram.com/p/DF4HnCnyfce/", author: "@adaken3", posted_at: 2025-02-09, likes: 5, note: "オープン直後の来訪者による外観とコーヒー・焼き菓子の紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DUa0_YbiU7V/", author: "@_crunchcafe_", posted_at: 2026-02-06, likes: 90, note: "公式: 店舗正面と看板、のれん" }
+    - { post_url: "https://www.instagram.com/p/DPaUQPKEhtA/", author: "@yuki950515", posted_at: 2025-10-05, likes: 86, note: "店構えから始まる来訪カルーセル" }
     - { post_url: "https://www.instagram.com/p/DHddIaxJcrv/", author: "@_crunchcafe_", posted_at: 2025-03-21, likes: 57, note: "公式: 夜の外観と看板、のれん" }
     - { post_url: "https://www.instagram.com/p/DOR4cLLE4Cs/", author: "@_crunchcafe_", posted_at: 2025-09-06, likes: 54, note: "公式: アイスコーヒーとミルク・ゼリー入りドリンク" }
     - { post_url: "https://www.instagram.com/p/DbM0vHFJut3/", author: "@_crunchcafe_", posted_at: 2026-07-25, likes: 54, note: "公式: 6通りの組み合わせで作るクッキーアイス" }
@@ -41,5 +42,5 @@ notices:
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-22
-  note: "Googleマップのピン（place_id 1908819583110992、営業中）と住所（出雲市大社町杵築南872-2）を確認。公式アカウントが2026年10月・11月の営業カレンダーを投稿しており営業継続を確認。夜営業は前日までの予約必須。出典投稿の反応は小さいが、公式アカウントの投稿を中心に関連投稿27件を確認"
+  checked_at: 2026-12-14
+  note: "Googleマップのピン（place_id 1908819583110992、営業中）と住所（出雲市大社町杵築南872-2）を確認。公式アカウントが2026年10月・11月の営業カレンダーを投稿しており営業継続を確認。夜営業は前日までの予約必須。出典投稿の反応は小さいが、公式アカウントの投稿を中心に関連投稿27件を確認。2026-12-14再確認: 公式投稿2026-10-31（11月営業カレンダー）と2026年11月の取材記事で営業継続を確認、閉店・移転の兆候なし。関連投稿は再検索で37件確認（公式投稿を含む下限）"

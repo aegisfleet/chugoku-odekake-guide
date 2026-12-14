@@ -11,7 +11,7 @@ source:
 maps_url: "https://www.google.com/maps/search/?api=1&query=湯の蔵+つるや+真庭市湯原温泉144"
 maps_cid: "17632907102004410934"
 maps_place_id: "ChIJ_ewBMOiDVjURNnpvDJartPQ"
-featured: false
+featured: true
 status: active
 added_at: 2026-12-13
 
