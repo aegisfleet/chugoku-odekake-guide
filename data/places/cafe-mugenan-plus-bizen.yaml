@@ -1,0 +1,44 @@
+slug: cafe-mugenan-plus-bizen
+name: Cafe MUGENAN +
+kind: shop
+tags: [カフェ, 備前焼, コーヒー, スイーツ]
+area: { prefecture: 岡山県, label: 備前市・伊部 }
+summary: 備前焼工房・夢幻庵の敷地内に併設されたカフェで、木々に囲まれた開放的な空間が特徴。備前焼の器でコーヒーや手作りスイーツを楽しめ、同じコーヒーを備前焼と陶器のカップで比べる飲み比べも紹介されている。店内では備前焼の作品も並び、器を見ながらゆっくり過ごせる場所。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DKJz8-6h16S/"
+  author: "@chinami_okayama_trip"
+maps_url: "https://www.google.com/maps/search/?api=1&query=Cafe+MUGENAN%2B+備前市伊部2697"
+maps_cid: "6232853560206658967"
+maps_place_id: "ChIJVWx_-QprVDURl40lOUqLf1Y"
+featured: false
+status: active
+added_at: 2026-12-14
+
+official:
+  instagram: "@cafe_mugenan_plus"
+  instagram_url: "https://www.instagram.com/cafe_mugenan_plus/"
+  website: "https://mugenan.co.jp/cafe-mugenan-plus/"
+  website_label: 公式サイト
+
+highlights: [備前焼の器で飲むコーヒー, 珈琲の飲み比べセット, おとなのプリン, デザートプレート, 夢幻庵備前焼工房に併設]
+
+related_posts:
+  captured_at: 2026-12-14
+  found_count: 29
+  items:
+    - { post_url: "https://www.instagram.com/reel/DKJz8-6h16S/", author: "@chinami_okayama_trip", posted_at: 2025-05-27, likes: 4166, note: "緑に囲まれた備前焼カフェとして、デザートプレートやプリンを紹介するリール（出典投稿、住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DUmBqB_kyE1/", author: "@okayamafood77", posted_at: 2026-02-10, likes: 972, note: "備前市伊部の住所を添えて店内やメニューを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DNMNVB2zzJN/", author: "@attttsuuun", posted_at: 2025-08-10, likes: 784, note: "備前焼と陶器のカップでコーヒーを飲み比べ、プリンなども紹介する投稿" }
+    - { post_url: "https://www.instagram.com/p/Dg4dDf2ErNb/", author: "@okayama_drive", posted_at: 2026-12-13, likes: 214, note: "直近の訪問で飲み比べセットや手作りスイーツを紹介する投稿（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DKo5r9lSoIU/", author: "@___.sao__", posted_at: 2025-06-08, likes: 139, note: "苺のレアチーズと備前焼で飲むカフェラテを紹介する投稿" }
+    - { post_url: "https://www.instagram.com/p/DE9l3UKyFwT/", author: "@okayama_mencafe", posted_at: 2025-01-18, likes: 130, note: "工房併設の店内でロールケーキやティラミスなどを紹介する投稿" }
+    - { post_url: "https://www.instagram.com/p/DPYhQQrkx6Y/", author: "@selected_eateat", posted_at: 2025-10-04, likes: 96, note: "備前焼の器でコーヒーとプリンを楽しんだ訪問記録" }
+    - { post_url: "https://www.instagram.com/p/DguBp-luqTw/", author: "@cafe_mugenan_plus", posted_at: 2026-12-08, likes: 74, note: "公式: 冬のスイーツと12月の営業案内を知らせる直近投稿" }
+    - { post_url: "https://www.instagram.com/p/DGupRu4Sqn9/", author: "@noriko3283", posted_at: 2025-03-02, likes: 71, note: "備前焼の器と空間、コーヒーとケーキを紹介する投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-14
+  note: "Google Maps MCP: resolve_names HIGH、search_placesで名称・住所（岡山県備前市伊部2697）・公式サイト一致、place_id ChIJVWx_-QprVDURl40lOUqLf1Y・CID 6232853560206658967取得。出典投稿・公式プロフィールとも同住所で同名別店ではない。公式 @cafe_mugenan_plus の直近投稿（2026-12-08、12月11〜13日の営業案内）と第三者の直近投稿（2026-12-13）で営業継続を確認。単独主役の投稿のみ採用。いいね数は全件投稿URL直接照会値"

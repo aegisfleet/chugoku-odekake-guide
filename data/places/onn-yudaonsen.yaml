@@ -1,0 +1,44 @@
+slug: onn-yudaonsen
+name: お宿 Onn 湯田温泉
+kind: stay
+tags: [温泉宿, 湯田温泉, 和モダン, ビュッフェ]
+area: { prefecture: 山口県, label: 山口市・湯田温泉 }
+summary: 湯田温泉の中心部にある和モダンな温泉宿。靴を脱いでくつろげる小上がりスタイルの客室が特徴で、隣接する温泉施設「ふくふくの湯」の大浴場・露天風呂・岩盤浴やサウナも利用できる。夕食ビュッフェでは瓦そばなど山口らしい料理も並び、温泉と食事の両方を楽しみたい滞在に向く。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DMH418BBqI9/"
+  author: "@tuna_hiroshima"
+maps_url: "https://www.google.com/maps/search/?api=1&query=お宿+Onn+湯田温泉+山口市湯田温泉4-5-2"
+maps_cid: "4334429734025307349"
+maps_place_id: "ChIJAXe6djKXRDUR1SR42OD8Jjw"
+featured: false
+status: active
+added_at: 2026-12-14
+
+official:
+  instagram: "@onn_yudaonsen"
+  instagram_url: "https://www.instagram.com/onn_yudaonsen/"
+  website: "https://www.onn-yudaonsen.com/"
+  website_label: 公式サイト
+
+highlights: [隣接温泉施設「ふくふくの湯」, 瓦そばを含む夕食ビュッフェ, 和モダンな小上がり客室, 岩盤浴・サウナ, 湯田温泉駅から徒歩圏内]
+
+related_posts:
+  captured_at: 2026-12-14
+  found_count: 24
+  items:
+    - { post_url: "https://www.instagram.com/reel/DMH418BBqI9/", author: "@tuna_hiroshima", posted_at: 2025-07-15, likes: 4337, note: "客室と夕食ビュッフェを紹介する宿泊リール（出典投稿、住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DYeWt8vCqtZ/", author: "@tuna_hiroshima", posted_at: 2026-05-18, likes: 695, note: "再訪時の温泉とビュッフェを紹介するリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DZuTNTOgQjI/", author: "@yamaneminami", posted_at: 2026-06-18, likes: 565, note: "宿泊時の客室などを写したカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DdeI72QKKQb/", author: "@tuna_hiroshima", posted_at: 2026-09-19, likes: 335, note: "宿泊の様子を紹介する短いリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DM2XcSehp9l/", author: "@yoshimitsu_kondo", posted_at: 2025-08-02, likes: 136, note: "一人旅での宿泊を記録した写真" }
+    - { post_url: "https://www.instagram.com/p/DOaHBoHkTPn/", author: "@onn_yudaonsen", posted_at: 2025-09-09, likes: 108, note: "公式: じゃらんアワード受賞を伝える投稿" }
+    - { post_url: "https://www.instagram.com/p/DgAR8xpuD9o/", author: "@onn_yudaonsen", posted_at: 2026-11-21, likes: 50, note: "公式: じゃらん OF THE YEAR 受賞を伝える直近投稿" }
+    - { post_url: "https://www.instagram.com/p/DQLmyRqEfVV/", author: "@dai_kimura_dk", posted_at: 2025-10-23, likes: 49, note: "湯田温泉滞在時の外観などを写した写真" }
+    - { post_url: "https://www.instagram.com/p/DEB6IqOyDzv/", author: "@annyan22", posted_at: 2024-12-25, likes: 42, note: "入口と館内を写した宿泊カルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-14
+  note: "Google Maps MCP: resolve_names HIGH、search_placesで名称・住所（山口県山口市湯田温泉4丁目5-2）一致、place_id ChIJAXe6djKXRDUR1SR42OD8Jjw・CID 4334429734025307349取得。出典投稿にも同住所表記あり。公式 @onn_yudaonsen の直近投稿（2026-11-21、じゃらん OF THE YEAR 受賞報告）で営業継続を確認。湯河原の同系列宿など別施設の投稿は除外し、湯田温泉の当館単独主役の投稿のみ採用。いいね数は全件投稿URL直接照会値"

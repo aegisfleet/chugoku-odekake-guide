@@ -1,0 +1,44 @@
+slug: miyajima-saryo-senkei
+name: 宮島茶寮 千景
+kind: shop
+tags: [和カフェ, 甘味処, 抹茶, 古民家カフェ]
+area: { prefecture: 広島県, label: 廿日市市・宮島 }
+summary: 宮島・紅葉谷の入口近く、老舗旅館の離れを改装した和モダンな茶寮。庭を眺める落ち着いた空間で、七輪で自分で焼く団子や、自分で組み立てる季節のフルーツ大福と最中のセット、一杯ずつ点てる抹茶などが楽しめる。夜はバーとしても営業する。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DPtIBVsAe7a/"
+  author: "@yuta_hiroshima_gourmet"
+maps_url: "https://www.google.com/maps/search/?api=1&query=宮島茶寮+千景+廿日市市宮島町南町346"
+maps_cid: "14388398940506358971"
+maps_place_id: "ChIJw6OxOgCxWjURuwR9d5rcrcc"
+featured: false
+status: active
+added_at: 2026-12-14
+
+official:
+  instagram: "@senkei_miyajima"
+  instagram_url: "https://www.instagram.com/senkei_miyajima/"
+  website: "https://senkei-miyajima.com/"
+  website_label: 公式サイト
+
+highlights: [七輪で焼く団子, 自分で作るフルーツ大福と最中, 抹茶ラテ, 庭を眺める和モダンな空間, 夜はバー営業]
+
+related_posts:
+  captured_at: 2026-12-14
+  found_count: 28
+  items:
+    - { post_url: "https://www.instagram.com/reel/DPtIBVsAe7a/", author: "@yuta_hiroshima_gourmet", posted_at: 2025-10-12, likes: 3883, note: "開店直前にフルーツ大福・七輪団子・抹茶ラテを紹介するリール（出典投稿、住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DgC-9PlOPnh/", author: "@hiroshima_stylog", posted_at: 2026-11-22, likes: 2164, note: "紅葉谷の茶寮として団子・大福と夜のバーを紹介するリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DgYnjoByXDG/", author: "@hiroshima_lunch_gorigori", posted_at: 2026-11-30, likes: 926, note: "宮島散策の合間に寄る和カフェとして紹介するリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/Dbzvp9kSiac/", author: "@valeskamariaa", posted_at: 2026-08-08, likes: 478, note: "宮島の茶寮の外観と店内を写したリール" }
+    - { post_url: "https://www.instagram.com/reel/Dbxn4B5tlhT/", author: "@kimberleynutbey", posted_at: 2026-08-08, likes: 441, note: "雨の宮島で立ち寄った茶寮を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DS3lb3dEsSS/", author: "@chizugohan_hiroshina", posted_at: 2025-12-29, likes: 291, note: "ぶどう大福と最中を中心に紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DRbYaAJE-w6/", author: "@caolina_tavola", posted_at: 2025-11-23, note: "内装デザイン担当者による店内・外観のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DSCHluFErkK/", author: "@kuishinbou_chan_k", posted_at: 2025-12-08, note: "フルーツ大福セットと七輪団子を写したカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DW2mju-Ew_C/", author: "@izumiii_ru", posted_at: 2026-04-07, note: "フルーツ大福セットと七輪団子を写したカルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-14
+  note: "Google Maps MCP: resolve_namesはMEDIUM（別IDのため採用せず）、search_placesで名称・住所（廿日市市宮島町南町346番地）が公式プロフィール・出典投稿の住所と一致した結果のplace_id ChIJw6OxOgCxWjURuwR9d5rcrcc・CID 14388398940506358971を記録。公式 @senkei_miyajima の直近投稿は2025-10-23だが、第三者の訪問投稿が2026-11-22・2026-11-30にもあり営業継続を確認。いいね数は直接照会で取得できたもののみ記載（取得不可の3件は省略し末尾配置）"

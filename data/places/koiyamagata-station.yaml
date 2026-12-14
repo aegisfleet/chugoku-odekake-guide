@@ -1,0 +1,47 @@
+slug: koiyamagata-station
+name: 恋山形駅
+kind: spot
+tags: [駅, 恋愛成就, ピンク, フォトスポット, 智頭急行]
+area: { prefecture: 鳥取県, label: 八頭郡智頭町・大内 }
+summary: 智頭急行智頭線の無人駅で、駅名に「恋」がつく全国でも珍しい駅の一つ。駅舎やホーム、駅名標、ベンチ、恋ポストまでピンクとハートで統一され、恋愛成就を願うスポットとして親しまれている。ハート型絵馬や恋が叶う鐘もあり、山あいの静かな駅が写真映えする空間になっている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DReZWj2jwCF/"
+  author: "@tottori_trip_scenery"
+maps_url: "https://www.google.com/maps/search/?api=1&query=恋山形駅+鳥取県八頭郡智頭町大内159-3"
+maps_cid: "7373919756941776822"
+maps_place_id: "ChIJYxcignCjVTURtte_QvNsVWY"
+featured: false
+status: active
+added_at: 2026-12-14
+
+official:
+  instagram: "@chizukyu"
+  instagram_url: "https://www.instagram.com/chizukyu/"
+  website: "https://www.chizukyu.co.jp/chizukyu/syaryou_eki/eki/koiyamagata/"
+  website_label: 公式サイト（智頭急行）
+
+highlights: [ピンク一色の駅舎とホーム, ハート型の駅名標, 恋ポスト, ハート型絵馬, 恋が叶う鐘, 駅へ続く恋ロード]
+
+notices:
+  - { date: "2026-12-14", text: "山間の無人駅で、周辺に食事処はなく駐車場も数台分のみのため、公式サイトでは普通列車の利用が案内されています。特急列車が高速で通過するので、ホームや踏切付近では十分ご注意ください（智頭急行公式サイトの案内による）" }
+
+related_posts:
+  captured_at: 2026-12-14
+  found_count: 49
+  items:
+    - { post_url: "https://www.instagram.com/reel/DReZWj2jwCF/", author: "@tottori_trip_scenery", posted_at: 2025-11-25, likes: 3494, note: "一面ピンクの駅を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Ddm01s-kusj/", author: "@o_chan975", posted_at: 2026-09-23, likes: 1801, note: "バイクで訪れた駅舎・恋ポスト・ホームのカルーセル（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DXtwoCMDZoQ/", author: "@chizukyu", posted_at: 2026-04-29, likes: 1661, note: "公式: 駅へ続くピンクの坂道「恋ロード」を写した投稿" }
+    - { post_url: "https://www.instagram.com/p/DYZSo-9H_3W/", author: "@taira60s", posted_at: 2026-05-16, likes: 406, note: "恋ポストやハートのモニュメントを写した訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DNxc636YrK2/", author: "@kisekinote", posted_at: 2025-08-25, likes: 402, note: "ハート型駅名標やピンクのベンチなどを写した写真（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DS0reNGE5-P/", author: "@tabivit_japan", posted_at: 2025-12-29, likes: 358, note: "駅全体をめぐる写真ツアーのカルーセル（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DD-wgogtGla/", author: "@tottorizumu", posted_at: 2024-12-25, likes: 336, note: "恋愛成就スポットとして駅を紹介するリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DWBHgAkDY57/", author: "@chizukikaku", posted_at: 2026-03-18, likes: 318, note: "智頭町公式: クラウドファンディングで完成した駅のトイレ落成を伝える投稿" }
+    - { post_url: "https://www.instagram.com/reel/DPI9R9xEaTi/", author: "@katurayukio", posted_at: 2025-09-28, likes: 279, note: "恋ポストや絵馬、恋の待合室などを紹介するリール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-14
+  note: "Google Maps MCP: resolve_namesはMEDIUMでplace_id ChIJYxcignCjVTURtte_QvNsVWY、search_placesで名称・住所（鳥取県八頭郡智頭町大内、公式住所159-3と一致）を確認しCID 7373919756941776822取得。なお近接して同名・同住所の観光スポット側ピン（ChIJGUAuCkGjVTURkGeh5mKHflk、公式サイトリンク付き）も存在するが、resolve_namesの返却値である鉄道駅側ピンを採用。出典投稿は鳥取の恋山形駅単独主役で、関連投稿複数に大内159-3の住所表記あり。営業継続は智頭町公式@chizukikakuの直近投稿（2026-12-11、恋山形駅紹介）と智頭急行公式サイトの駅ページ存続で確認。いいね数は全件投稿URL直接照会値、posted_atはJST日付"

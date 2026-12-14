@@ -1,0 +1,48 @@
+slug: sanbe-shizenkan-sahimel
+name: 島根県立三瓶自然館サヒメル
+kind: activity
+tags: [自然史博物館, プラネタリウム, 子連れ, 雨の日]
+area: { prefecture: 島根県, label: 大田市・三瓶町 }
+summary: 三瓶山のふもとにある県立の自然史博物館。島根の自然や生きもの、化石の展示に加え、プラネタリウムで星空も楽しめる。季節ごとの企画展や子ども向けの遊びスペースもあり、雨の日でも親子で半日から1日過ごせる施設。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DX4WY59hCXR/"
+  author: "@shimane_izumo_main"
+maps_url: "https://www.google.com/maps/search/?api=1&query=島根県立三瓶自然館サヒメル+大田市三瓶町多根1121-8"
+maps_cid: "18387386758584014945"
+maps_place_id: "ChIJ-6WiNo6rUDURYRgfHdYeLf8"
+featured: false
+status: active
+added_at: 2026-12-14
+
+official:
+  instagram: "@sahimel_sanbe"
+  instagram_url: "https://www.instagram.com/sahimel_sanbe/"
+  website: "https://www.nature-sanbe.jp/sahimel/"
+  website_label: 公式サイト
+
+highlights: [プラネタリウム, 化石・生きものの展示, 季節の企画展, 子ども向け遊びスペース, 三瓶山の自然展示]
+
+notices:
+  - { date: "2026-12-14", text: "冬の企画展『第47回SSP展〜自然を楽しむ科学の眼〜』が2026年12月19日から2027年1月24日まで開催されます（公式Instagramの案内による）" }
+  - { date: "2026-12-14", text: "年末年始は休館日があります（Googleマップ表示では2026年12月27日・28日と12月30日から2027年1月1日が休館）。行く前に公式情報をご確認ください" }
+
+related_posts:
+  captured_at: 2026-12-14
+  found_count: 30
+  items:
+    - { post_url: "https://www.instagram.com/reel/DX4WY59hCXR/", author: "@shimane_izumo_main", posted_at: 2026-05-03, likes: 164, note: "子連れで1日楽しめる施設として常設展と遊びスペースを紹介するリール（出典投稿、住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DXyN10Xu9Zc/", author: "@sahimel_sanbe", posted_at: 2026-04-30, likes: 125, note: "公式: プラネタリウムの星空体験を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DbuGkdupfFU/", author: "@sahimel_sanbe", posted_at: 2026-08-06, likes: 116, note: "公式: 夏の特別企画展と化石・海竜展示を案内するリール" }
+    - { post_url: "https://www.instagram.com/reel/Dbr7ohEyB-R/", author: "@oda_city_hakkutsu", posted_at: 2026-08-05, likes: 113, note: "親子で企画展とドームシアター、工作体験を回る様子を紹介するリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DV0Y9DyEX0C/", author: "@oda_city_hakkutsu", posted_at: 2026-03-13, likes: 94, note: "雪景色の館周辺で野鳥観察をした様子を写したリール" }
+    - { post_url: "https://www.instagram.com/reel/DLwiC-1RU7a/", author: "@sanbegurumi", posted_at: 2025-07-06, likes: 72, note: "地元グループが館内展示と三瓶山の火山の歴史を学んだ見学リール" }
+    - { post_url: "https://www.instagram.com/reel/DgoRurCz2DW/", author: "@sahimel_sanbe", posted_at: 2026-12-06, likes: 70, note: "公式: 冬の企画展『第47回SSP展』を案内するリール" }
+    - { post_url: "https://www.instagram.com/reel/DbAyCUKTZ2m/", author: "@kei_shimane_odekake", posted_at: 2026-07-20, likes: 64, note: "子どもと企画展の巨大展示や体験コーナーを楽しむ様子を紹介するリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DNVfyC8ztkA/", author: "@emma__yun", posted_at: 2025-08-14, note: "太陽系の展示とプラネタリウムを見た訪問写真（いいね数取得不可）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-14
+  note: "Google Maps MCP: resolve_names HIGH、search_placesで名称・住所（大田市三瓶町多根1121-8）一致、place_id ChIJ-6WiNo6rUDURYRgfHdYeLf8・CID 18387386758584014945取得。公式 @sahimel_sanbe プロフィールにも同住所表記、直近投稿（2026-12-06）で冬の企画展（2026-12-19〜2027-01-24）案内があり営業継続を確認。出典投稿・関連投稿にも同住所表記あり。いいね数は取得不可の1件を除き全件直接照会値"
