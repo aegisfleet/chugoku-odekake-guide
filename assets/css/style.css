@@ -148,10 +148,9 @@ h1, h2, h3 { letter-spacing: -.01em; }
 .fav-count { position: absolute; top: 0; right: -2px; background: #e04836; color: #fff; min-width: 18px; height: 18px; border-radius: 999px; font-size: 10px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; padding: 0 5px; }
 .fav-count[hidden] { display: none; }
 .header-fav-text { display: none; }
-/* PC幅: お気に入りをテキスト付きピルにし、テーマ切替と位置を入れ替える（お気に入り→テーマの順） */
+/* PC幅: お気に入りをテキスト付きピルにする（表示順はDOM順＝Tab順に合わせ、テーマ切替→お気に入り） */
 @media (min-width: 721px) {
-  .header-fav { order: 4; width: auto; padding: 0 14px; border-radius: 999px; gap: 6px; border: 1px solid var(--filter-border); background: var(--surface); }
-  .theme-toggle { order: 5; }
+  .header-fav { width: auto; padding: 0 14px; border-radius: 999px; gap: 6px; border: 1px solid var(--filter-border); background: var(--surface); }
   .header-fav:hover { background: var(--surface-subtle); }
   .header-fav-text { display: inline; font-size: 13px; font-weight: 600; color: var(--text); white-space: nowrap; }
   .header-fav .fav-count { top: -4px; right: -4px; }
