@@ -1,0 +1,47 @@
+slug: onomichi-senkouji
+name: 千光寺（尾道）
+kind: spot
+tags: [寺院, 絶景, 尾道水道, 七佛めぐり, 石段]
+area: { prefecture: 広島県, label: 尾道市・東土堂町 }
+summary: 尾道市東土堂町、大宝山の中腹に建つ古刹で、公式サイトでは806年の弘法大師開基と伝えられる。舞台造りの本堂は「赤堂」の名でも知られ、境内からは尾道水道と向島、坂の街並みを一望できる。玉の岩や鼓岩などの巨岩群も見どころで、尾道七佛めぐりの一寺としても参拝者が多い。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DLvbyxczBIf/"
+  author: "@onomichi.senkouji"
+maps_url: "https://www.google.com/maps/search/?api=1&query=千光寺+尾道市東土堂町15-1"
+maps_cid: "12822827166751449678"
+maps_place_id: "ChIJd8AuAbQBUTURTuJysl7V87E"
+featured: false
+status: active
+added_at: 2026-12-15
+
+official:
+  instagram: "@onomichi.senkouji"
+  instagram_url: "https://www.instagram.com/onomichi.senkouji/"
+  website: "https://www.senkouji.jp/"
+  website_label: 公式サイト
+
+highlights: [舞台造りの本堂「赤堂」, 尾道水道の眺望, 玉の岩, 鼓岩（ポンポン岩）, 尾道七佛めぐり]
+
+notices:
+  - { date: "2026-12-15", text: "千光寺山ロープウェイは2026年12月7日〜25日運休（公式サイト2026/12/06告知）。千光寺自体は参拝可能で、徒歩（山麓から約15分）または千光寺公園駐車場から徒歩約5分でアクセスできる" }
+
+related_posts:
+  captured_at: 2026-12-15
+  found_count: 9
+  items:
+    - { post_url: "https://www.instagram.com/p/DLvbyxczBIf/", author: "@onomichi.senkouji", posted_at: 2025-07-06, likes: 2218, note: "境内から尾道港・市街を望む眺望（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DLQjvaHT-mZ/", author: "@onomichi.senkouji", posted_at: 2025-06-24, likes: 1945, note: "境内へ続く石段の眺め" }
+    - { post_url: "https://www.instagram.com/reel/DWcV8SiE9tp/", author: "@onomichi.senkouji", posted_at: 2026-03-29, likes: 1501, note: "枝垂れ桜と提灯の夕景リール" }
+    - { post_url: "https://www.instagram.com/p/DFbMUMnTl0I/", author: "@onomichi.senkouji", posted_at: 2025-01-30, likes: 1369, note: "境内からの尾道水道の眺望" }
+    - { post_url: "https://www.instagram.com/p/DYJ8cOdke6T/", author: "@onomichi.senkouji", posted_at: 2026-05-10, likes: 1319, note: "高台から望む尾道市街と海" }
+    - { post_url: "https://www.instagram.com/p/DRUCgcBEkW8/", author: "@onomichi.senkouji", posted_at: 2025-11-21, likes: 1155, note: "瀬戸内の島々を望む眺望" }
+    - { post_url: "https://www.instagram.com/p/DQ6YTZpkocJ/", author: "@onomichi.senkouji", posted_at: 2025-11-11, likes: 1064, note: "紅葉越しの尾道水道の眺望" }
+    - { post_url: "https://www.instagram.com/p/DaJSxkLT4VD/", author: "@onomichi.senkouji", posted_at: 2026-06-29, likes: 1023, note: "本堂の屋根越しに望む市街と海" }
+    - { post_url: "https://www.instagram.com/p/DgTMv41z_4n/", author: "@onomichi.senkouji", posted_at: 2026-11-29, likes: 785, note: "本堂から望む尾道の街並み" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-15
+  note: "Google Maps MCP: resolve_names HIGH、search_placesで名称・住所（尾道市東土堂町15-1）・公式サイト一致、place_id ChIJd8AuAbQBUTURTuJysl7V87E・CID取得。公式IGプロフィール所在地・公式サイトと住所一致。公式サイト2026/12/06告知と公式IG直近投稿2026-11-29で参拝継続を確認。出典・関連9件は全件投稿URL直接照会値で単独主役のみ採用"

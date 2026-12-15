@@ -1,0 +1,45 @@
+slug: cafe-michele-hamada
+name: カフェ・ミシェル
+kind: shop
+tags: [カフェ, フレンチカフェ, ランチ, パフェ, 浜田]
+area: { prefecture: 島根県, label: 浜田市・相生町 }
+summary: 2006年から続く浜田市のフレンチカフェ。フランスの古いアパートを思わせるアンティークな店内で、席ごとにカーテンで仕切られた落ち着いた空間が特徴。彩り豊かなサラダプレートと一緒に楽しむスペアリブなどのランチや、海老のマカロニグラタンといった定番メニュー、季節ごとに替わるパフェが人気。ランチからカフェタイムまでゆっくり過ごせる一軒。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DZgMBWckvHa/"
+  author: "@cafe_account_shimane"
+maps_url: "https://www.google.com/maps/search/?api=1&query=カフェ・ミシェル+浜田市相生町1411-5"
+maps_cid: "9412004703294010806"
+maps_place_id: "ChIJif_-ecFZWjURtjUlJGkonoI"
+featured: false
+status: active
+added_at: 2026-12-15
+
+official:
+  instagram: "@cafemichele_hamada"
+  instagram_url: "https://www.instagram.com/cafemichele_hamada/"
+
+highlights: [ミシェル特製スペアリブ, 季節のパフェ, 海老のマカロニグラタン, 鶏もも肉のランチ]
+
+notices:
+  - { date: "2026-12-15", text: "営業は水〜土曜が中心のため、訪問前に公式Instagramで営業日を確認してください。駐車場に限りがあり、混雑時は乗り合わせや時間制限の案内が公式投稿に出ています。" }
+
+related_posts:
+  captured_at: 2026-12-15
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/p/DZgMBWckvHa/", author: "@cafe_account_shimane", posted_at: 2026-06-13, likes: 177, note: "出典投稿: スペアリブのランチプレートと店内の紹介カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DUzkClUExNs/", author: "@cafemichele_hamada", posted_at: 2026-02-16, likes: 78, note: "公式: いちごとメレンゲのパフェと週替わりランチの案内" }
+    - { post_url: "https://www.instagram.com/p/DYdyLRxmcHU/", author: "@cafemichele_hamada", posted_at: 2026-05-18, likes: 71, note: "公式: 20周年と柑橘パフェ、夏のシュトーレンの案内" }
+    - { post_url: "https://www.instagram.com/p/DSjv1NgkyIU/", author: "@cafemichele_hamada", posted_at: 2025-12-22, likes: 58, note: "公式: クリスマス予約商品の受け渡し営業の案内" }
+    - { post_url: "https://www.instagram.com/p/DIsZYasyKN7/", author: "@cafemichele_hamada", posted_at: 2025-04-21, likes: 57, note: "公式: ハーブ香る柑橘のパフェとランチメニュー" }
+    - { post_url: "https://www.instagram.com/p/DEThPITyt2R/", author: "@cafemichele_hamada", posted_at: 2025-01-02, likes: 57, note: "公式: 年始の営業案内とオードブル" }
+    - { post_url: "https://www.instagram.com/p/Dc-GwlnGa6t/", author: "@cafemichele_hamada", posted_at: 2026-09-07, likes: 54, note: "公式: 秋芳梨のパフェとランチメニュー" }
+    - { post_url: "https://www.instagram.com/p/DQlLZs9E45l/", author: "@cafemichele_hamada", posted_at: 2025-11-03, likes: 53, note: "公式: クリスマスオードブル等の予約案内" }
+    - { post_url: "https://www.instagram.com/p/DeY3O24GWt_/", author: "@cafemichele_hamada", posted_at: 2026-10-12, likes: 48, note: "公式: 栗とカシスのパフェとランチメニュー" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-15
+  note: "Google Maps MCP: resolve_names HIGH、search_placesで名称・住所（浜田市相生町1411-5）・公式IG一致、place_id ChIJif_-ecFZWjURtjUlJGkonoI・CID取得。出典投稿・公式プロフィール・Mapsピンの住所が三者一致し同名別店ではない。公式IG直近投稿2026-12-13で営業継続を確認。いいね数は全件投稿URL直接照会値"

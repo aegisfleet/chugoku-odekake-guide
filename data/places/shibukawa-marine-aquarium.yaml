@@ -1,0 +1,47 @@
+slug: shibukawa-marine-aquarium
+name: 渋川マリン水族館（玉野海洋博物館）
+kind: activity
+tags: [水族館, 瀬戸内海, アザラシ, ふれあい体験, 子連れ]
+area: { prefecture: 岡山県, label: 玉野市・渋川 }
+summary: 渋川海岸のすぐそばにある、1953年開館のレトロな水族館。瀬戸内海の生き物を中心に約180種を展示し、ゴマフアザラシやウミガメ、キタオットセイにも会える。館内はコンパクトで回りやすく、日曜のふれあいデーなど生き物と触れ合う企画も行われている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DOGduICkuBi/"
+  author: "@ishi1813"
+maps_url: "https://www.google.com/maps/search/?api=1&query=渋川マリン水族館+玉野市渋川2丁目6-1"
+maps_cid: "7302422536540596196"
+maps_place_id: "ChIJQcUi3__kUzUR5CdPaptqV2U"
+featured: false
+status: active
+added_at: 2026-12-15
+
+official:
+  instagram: "@shibumari_official"
+  instagram_url: "https://www.instagram.com/shibumari_official/"
+  website: "https://www.city.tamano.lg.jp/site/kaihaku/"
+  website_label: 公式サイト
+
+highlights: [瀬戸内海の生き物中心の展示, ゴマフアザラシ「うるち」と「もち丸」, キタオットセイ, ウミガメ, ふれあいタイドプールのカブトガニ, 日曜のふれあいデー, 船を立体的に見る空間再現ディスプレイ, 標本を展示する陳列館]
+
+notices:
+  - { date: "2026-12-15", text: "公式Instagramの2026-11-17投稿によると、12月は水曜と12月29〜31日が休館、1月1〜3日は開館予定。訪問前に公式情報で要確認。" }
+
+related_posts:
+  captured_at: 2026-12-15
+  found_count: 18
+  items:
+    - { post_url: "https://www.instagram.com/reel/DOGduICkuBi/", author: "@ishi1813", posted_at: 2025-09-02, likes: 323, note: "レトロな館内と瀬戸内海の魚を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DW-7O_GCJkX/", author: "@tamano.chiikiokoshi.kanko", posted_at: 2026-04-11, likes: 295, note: "寄贈された船の空間再現ディスプレイを紹介" }
+    - { post_url: "https://www.instagram.com/reel/DSZSwtokaxT/", author: "@tamanocity_official", posted_at: 2025-12-17, likes: 217, note: "ゴマフアザラシ2頭の餌やりタイム" }
+    - { post_url: "https://www.instagram.com/p/DetS4nkTveH/", author: "@shibumari_official", posted_at: 2026-10-20, likes: 216, note: "公式: アザラシふれあい体験の案内" }
+    - { post_url: "https://www.instagram.com/reel/DHkb6VPzmNE/", author: "@shibumari_official", posted_at: 2025-03-23, likes: 179, note: "公式: ゴマフアザラシ「もち丸」の誕生日" }
+    - { post_url: "https://www.instagram.com/reel/Dbzn5SshkgU/", author: "@tamanocity_official", posted_at: 2026-08-08, likes: 166, note: "ふれあいタイドプールに仲間入りしたカブトガニ" }
+    - { post_url: "https://www.instagram.com/p/DYCaZ22k04j/", author: "@brastify", posted_at: 2026-05-07, likes: 162, note: "タコなど館内の生き物を写したカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DLwtuPtzAf2/", author: "@shibumari_official", posted_at: 2025-07-06, likes: 137, note: "公式: キタオットセイ「おとちゃん」の誕生日" }
+    - { post_url: "https://www.instagram.com/p/DMBz5SiznIv/", author: "@tamanocity_official", posted_at: 2025-07-12, likes: 135, note: "日曜ふれあいデーのお魚ふれあい体験" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-15
+  note: "Google Maps MCP: resolve_names HIGH、search_placesで同一place_id ChIJQcUi3__kUzUR5CdPaptqV2U、名称・住所（玉野市渋川2丁目6-1）・公式URL一致、CID取得。公式IG直近投稿2026-11-23と2026-11-17の休館日告知で閉館・冬季休業でないことを確認。出典・関連9件は全件投稿URL直接照会値、まとめ投稿は除外"
