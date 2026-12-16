@@ -112,7 +112,7 @@
   {{ range first 1 . }}{{ partial "place-feature.html" . }}{{ end }}
   {{ if gt (len .) 1 }}
   <div class="grid grid--section">
-    {{ range first 2 (after 1 .) }}{{ partial "place-card.html" . }}{{ end }}
+    {{ range first 3 (after 1 .) }}{{ partial "place-card.html" . }}{{ end }}
   </div>
   {{ end }}
   <div class="home-more-wrap">
