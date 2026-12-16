@@ -123,7 +123,7 @@
 {{ $routes := slice }}
 {{ range hugo.Data.routes }}{{ $routes = $routes | append . }}{{ end }}
 {{ $routes = sort $routes "week_of" "desc" }}
-{{ with first 1 $routes }}
+{{ with first 3 $routes }}
 <section class="home-section">
   <div class="section-head">
     <span class="section-bar section-bar--grid"></span>
