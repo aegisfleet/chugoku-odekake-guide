@@ -1,0 +1,40 @@
+slug: blackjack-higashihiroshima
+name: ブラックジャック東広島店
+kind: activity
+tags: [ゲームセンター, クレーンゲーム, 子連れ, 屋内]
+area: { prefecture: 広島県, label: 東広島市西条町・御薗宇 }
+summary: 2026年10月9日にリニューアルオープンした東広島のゲームセンター。ぬいぐるみやフィギュアに加えて、カップ麺やお菓子、ラップや柔軟剤などの食品・日用品、さらに玉ねぎやじゃがいも、りんごといった青果までクレーンゲームの景品になっているのが特徴で、11月にはメダルコーナーを終えてクレーンゲームエリアがさらに広がった。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/Dg9uIl6tWFA/"
+  author: "@hiroshima_lunchsan"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ブラックジャック東広島店+東広島市西条町御薗宇"
+maps_cid: "12871052538971098371"
+maps_place_id: "ChIJ991BY29vUDURAw3DJhcqn7I"
+featured: false
+status: active
+added_at: 2026-12-16
+
+official:
+  instagram: "@saijobj"
+  instagram_url: "https://www.instagram.com/saijobj/"
+
+highlights:
+  - 青果や日用品まで景品になるクレーンゲーム
+  - 玉ねぎ14個が1プレイ100円で狙える台も
+  - 2026年10月リニューアルでクレーンエリア拡大
+  - 駐車場ありでファミリーでも行きやすい
+
+related_posts:
+  captured_at: 2026-12-16
+  found_count: 3
+  items:
+    - { post_url: "https://www.instagram.com/reel/De38qj2yHEU/", author: "@mogx2club", posted_at: 2026-10-24, likes: 759, note: "リニューアル直後に訪れ、青果や食品景品を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/Dg9uIl6tWFA/", author: "@hiroshima_lunchsan", posted_at: 2026-12-15, likes: 401, note: "青果コーナーや日用品景品を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DflhgZXn2mm/", author: "@crazine_net", posted_at: 2026-11-10, likes: 0, note: "11月6日のリニューアルでメダルコーナーが終わりクレーンエリアが広がったことを伝える投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-16
+  note: "Mapsはresolve_names HIGH、search_placesで西条町御薗宇の住所が出典投稿と一致。いいね数は投稿URL直接照会値。found_countはInstagram検索で確認できた関連投稿の下限。"
