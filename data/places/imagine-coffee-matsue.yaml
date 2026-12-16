@@ -1,0 +1,44 @@
+slug: imagine-coffee-matsue
+name: IMAGINE.COFFEE
+kind: shop
+tags: [カフェ, 自家焙煎コーヒー, スイーツ, モーニング, 夜カフェ]
+area: { prefecture: 島根県, label: 松江市・伊勢宮 }
+summary: 松江駅近くの伊勢宮で、朝のモーニングから夜遅くまで開いているコーヒー屋。自家焙煎のスペシャルティコーヒーを軸に、ガトーショコラやシュークリームなどのスイーツ、コーヒー豆の販売まで幅広く手がける。2階の和室席もあり、打ち合わせから飲んだ後の一杯まで、時間帯を問わず立ち寄れる街の拠点のような一軒。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DU5iAsYkouZ/"
+  author: "@shimane_gourmet98"
+maps_url: "https://www.google.com/maps/search/?api=1&query=IMAGINE.COFFEE+松江市伊勢宮町503-1"
+maps_cid: "6668585669860814279"
+maps_place_id: "ChIJlZjNjOIEVzURx21QxlWTi1w"
+featured: false
+status: active
+added_at: 2026-12-16
+
+official:
+  instagram: "@imagine_coffee_"
+  instagram_url: "https://www.instagram.com/imagine_coffee_/"
+  website: "https://imagine-coffee.com/"
+  website_label: 公式通販
+
+highlights: [自家焙煎のスペシャルティコーヒー, ガトーショコラ, シュークリーム・焼き菓子, モーニングから夜カフェまで, コーヒー豆販売]
+
+related_posts:
+  captured_at: 2026-12-16
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/reel/DU5iAsYkouZ/", author: "@shimane_gourmet98", posted_at: 2026-02-18, likes: 475, note: "夜の店内紹介リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DfZRR8-Bib6/", author: "@shimane_meshiroku", posted_at: 2026-11-06, likes: 260, note: "シュークリームとスコーンの訪問リール" }
+    - { post_url: "https://www.instagram.com/p/DDwiY3sPnOV/", author: "@anco_p1220", posted_at: 2024-12-19, likes: 205, note: "カフェラテとガトーショコラ、店内の写真巡り" }
+    - { post_url: "https://www.instagram.com/reel/DI3RTgJBwKZ/", author: "@aramado55", posted_at: 2025-04-25, likes: 139, note: "モーニングと2階和室席の紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DMXiaf_yTTM/", author: "@mjjpgv", posted_at: 2025-07-21, likes: 81, note: "旅の終わりに立ち寄った店内の記録" }
+    - { post_url: "https://www.instagram.com/p/DbALReQPUQq/", author: "@lonely_cafe_days", posted_at: 2026-07-20, likes: 80, note: "夜のアイスコーヒーとガトーショコラ" }
+    - { post_url: "https://www.instagram.com/p/DXrrvZWk9kT/", author: "@imagine_coffee_", posted_at: 2026-04-29, likes: 79, note: "公式の営業案内（伊勢宮店）" }
+    - { post_url: "https://www.instagram.com/p/DgFSDEczQnE/", author: "@s__aku_3", posted_at: 2026-11-23, likes: 39, note: "店舗外観の写真" }
+    - { post_url: "https://www.instagram.com/p/DfmnCgnGUiZ/", author: "@dawn_fujisawa_tomomi", posted_at: 2026-11-11, likes: 31, note: "朝活での訪問記録" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-16
+  note: "公式プロフィール・出典キャプション・Google Maps MCP（resolve_names HIGH、search_placesで名称・住所一致）の3者で松江市伊勢宮町503-1が一致。焙煎所（芋町）と出雲店は別店舗として除外。公式の2026年12月の営業案内で営業継続を確認。いいね数は全件投稿URL直接照会値。まとめ・イベント出店・別店舗の投稿は除外"

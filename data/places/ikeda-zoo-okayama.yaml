@@ -1,0 +1,47 @@
+slug: ikeda-zoo-okayama
+name: 池田動物園
+kind: activity
+tags: [動物園, ホワイトタイガー, キリン, エサやり体験, 子連れ, ナイトズー]
+area: { prefecture: 岡山県, label: 岡山市北区・京山 }
+summary: 岡山市中心部に近い京山の斜面を利用した、1953年開園の民間の動物園。ホワイトタイガーやアミメキリン、レッサーパンダなど多くの動物に出会え、エサやり体験やふれあい広場など、動物との距離の近さが魅力。夏にはイルミネーションで彩られる夜の動物園イベントも開かれる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DbrMH-xJ4uO/"
+  author: "@mayu_okym715"
+maps_url: "https://www.google.com/maps/search/?api=1&query=池田動物園+岡山市北区京山2-5-1"
+maps_cid: "6141756305508612772"
+maps_place_id: "ChIJM08xKVYGVDURpDrbxtHmO1U"
+featured: false
+status: active
+added_at: 2026-12-16
+
+official:
+  instagram: "@love_ikedazoo"
+  instagram_url: "https://www.instagram.com/love_ikedazoo/"
+  website: "https://ikedazoo.jp/"
+  website_label: 公式サイト
+
+highlights: [ホワイトタイガー「サン」, アミメキリンを間近で見られる, エサやり体験・ふれあい広場, 夏の「光のナイトズー」]
+
+notices:
+  - { date: "2026-12-16", text: "高病原性鳥インフルエンザの防疫のため、2026年10月1日から当面、水鳥のエサやりとふれあい広場のコールダック・ヒヨコ展示が中止されています（公式サイト2026-09-30発表）" }
+
+related_posts:
+  captured_at: 2026-12-16
+  found_count: 23
+  items:
+    - { post_url: "https://www.instagram.com/reel/DbrMH-xJ4uO/", author: "@mayu_okym715", posted_at: 2026-08-06, likes: 427, note: "光のナイトズーのイルミネーションを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DbuzW5yS4w7/", author: "@mickey_okayama.gourmet", posted_at: 2026-08-07, likes: 359, note: "光のナイトズーの夜の動物と屋台グルメを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/Dazh5XGynTM/", author: "@love_ikedazoo", posted_at: 2026-07-15, likes: 202, note: "ブチハイエナの誕生日会を知らせる公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DbRd1HJFN9f/", author: "@okayama.kodomo", posted_at: 2026-07-27, likes: 175, note: "光のナイトズー2026の開催日を案内する投稿" }
+    - { post_url: "https://www.instagram.com/p/DFoKKK7tDu2/", author: "@okayama.kodomo", posted_at: 2025-02-04, likes: 174, note: "開園72周年記念祭の案内投稿" }
+    - { post_url: "https://www.instagram.com/p/DeQ14Kxn_b4/", author: "@onestep_okayama", posted_at: 2026-10-09, likes: 139, note: "秋のイベントを紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DQ_adtjEj6U/", author: "@love_ikedazoo", posted_at: 2025-11-13, likes: 117, note: "体験イベントを知らせる公式投稿" }
+    - { post_url: "https://www.instagram.com/reel/DaorbqES3hF/", author: "@love_ikedazoo", posted_at: 2026-07-11, likes: 116, note: "光のナイトズー2026を知らせる公式リール" }
+    - { post_url: "https://www.instagram.com/p/DXpuSWEjHmk/", author: "@okayama.kodomo", posted_at: 2026-04-28, likes: 91, note: "GWイベント2026の案内投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-16
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（岡山市北区京山2丁目5-1）・公式サイト一致。公式サイト2026-12-13付お知らせで営業継続を確認。鳥類ふれあい一部中止をnoticesに記録。まとめ投稿は除外。いいね数は全件投稿URL直接照会値"

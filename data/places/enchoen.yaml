@@ -1,0 +1,47 @@
+slug: enchoen
+name: 中国庭園 燕趙園
+kind: spot
+tags: [中国庭園, 雑技ショー, 衣装レンタル, フォトスポット, 東郷温泉]
+area: { prefecture: 鳥取県, label: 東伯郡湯梨浜町・引地 }
+summary: 東郷池のほとり、東郷温泉の近くにある日本最大級の本格中国庭園で、鳥取県と中国・河北省の友好のシンボルとして造られた。黄色い瑠璃瓦の建物や池・橋・回廊が園内に広がり、門をくぐると異国情緒あふれる景観が楽しめる。中国雑技ショーや漢服・チャイナドレスの衣装レンタルもあり、散策と合わせて体験型の楽しみ方ができる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DTw7UsCES6I/"
+  author: "@miika157"
+maps_url: "https://www.google.com/maps/search/?api=1&query=中国庭園+燕趙園+湯梨浜町引地565-1"
+maps_cid: "5776007563566089153"
+maps_place_id: "ChIJ_2jY-rDdVTURwYNTxkaAKFA"
+featured: false
+status: active
+added_at: 2026-12-16
+
+official:
+  instagram: "@enchoen_garden"
+  instagram_url: "https://www.instagram.com/enchoen_garden/"
+  website: "https://www.encho-en.com/"
+  website_label: 公式サイト
+
+highlights: [黄色い瑠璃瓦の建物群, 池と橋・回廊の庭園景観, 中国雑技ショー, 漢服・チャイナドレスの衣装レンタル]
+
+notices:
+  - { date: "2026-12-16", text: "隣接する道の駅「燕趙園」（引地563-1）とは別の施設です。中国雑技ショーの演目は日によって変わる場合があります。休園日やイベント日程は公式サイトでご確認ください" }
+
+related_posts:
+  captured_at: 2026-12-16
+  found_count: 50
+  items:
+    - { post_url: "https://www.instagram.com/p/DIknIcBhV8C/", author: "@usamimi_gram", posted_at: 2025-04-18, likes: 100, note: "開園30周年とGWイベントを伝える投稿" }
+    - { post_url: "https://www.instagram.com/reel/DQHRLWiAYof/", author: "@shingo_tatebe", posted_at: 2025-10-22, likes: 73, note: "皇家園林の景観と雑技ショーを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DOSuoYjEWzT/", author: "@enchoen_garden", posted_at: 2025-09-07, likes: 71, note: "公式による推しスポット紹介" }
+    - { post_url: "https://www.instagram.com/p/DL3LdT-zXWm/", author: "@ogawa_kouta", posted_at: 2025-07-09, likes: 59, note: "門から園内各所を写した訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DKg8vA2xfoo/", author: "@toshimasayamashita", posted_at: 2025-06-05, likes: 45, note: "黄色い瑠璃瓦の建物を正面から写した写真" }
+    - { post_url: "https://www.instagram.com/p/Dgr2s3ciz1G/", author: "@chocobacky2021", posted_at: 2026-12-08, likes: 28, note: "燕趙園イルミネーション2026初日の夜景写真" }
+    - { post_url: "https://www.instagram.com/p/DI-2MZsSQdX/", author: "@chubu_tottori", posted_at: 2025-04-28, likes: 24, note: "鳥取中部の観光スポット紹介" }
+    - { post_url: "https://www.instagram.com/reel/DTw7UsCES6I/", author: "@miika157", posted_at: 2026-01-21, note: "園内をめぐるリール（出典投稿、いいね数取得不可）" }
+    - { post_url: "https://www.instagram.com/p/DeT2KDbIFAb/", author: "@megmeg426", posted_at: 2026-10-10, note: "漢服で散策した訪問カルーセル（いいね数取得不可）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-16
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（湯梨浜町引地565-1）一致。隣接する道の駅燕趙園（563-1）とは別ピン。公式サイト2026-12-13付お知らせとイルミネーション告知で営業継続を確認。最大反応のまとめ投稿は除外。いいね数は投稿URL直接照会値、取得不可2件はlikes省略で末尾配置"

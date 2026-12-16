@@ -1,0 +1,45 @@
+slug: fukuyama-castle
+name: 福山城
+kind: spot
+tags: [城, 歴史, 博物館, ライトアップ, 駅近]
+area: { prefecture: 広島県, label: 福山市・丸之内 }
+summary: JR福山駅の北口から歩いてすぐの場所にそびえる城で、1622年に築かれた城郭の天守や櫓が見どころ。天守の中は福山城博物館になっており、城や歴代藩主にまつわる展示と体験コンテンツを楽しめる。夜にはライトアップされた姿を撮る投稿も多く、昼と夜で違う表情を見せる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DZzugEzSVGc/"
+  author: "@moriwaki46_official"
+maps_url: "https://www.google.com/maps/search/?api=1&query=福山城+福山市丸之内1丁目8"
+maps_cid: "2893999643364225959"
+maps_place_id: "ChIJaSoAVuQQUTURp_PUsleNKSg"
+featured: false
+status: active
+added_at: 2026-12-16
+
+official:
+  website: "https://fukuyamajo.jp/"
+  website_label: 公式サイト
+
+highlights: [1622年築城の五重天守と櫓・城門, 天守内の福山城博物館の展示と体験コンテンツ, JR福山駅北口から徒歩約5分, 夜のライトアップ姿]
+
+notices:
+  - { date: "2026-12-16", text: "天守内の福山城博物館には休館日（月曜・年末など）があります。入館目的の場合は公式サイトでご確認ください" }
+
+related_posts:
+  captured_at: 2026-12-16
+  found_count: 14
+  items:
+    - { post_url: "https://www.instagram.com/p/DZzugEzSVGc/", author: "@moriwaki46_official", posted_at: 2026-06-20, likes: 1103, note: "夜の福山城とFUKUYAMA文字モニュメント（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DMTcITPzetm/", author: "@h.takachan.7", posted_at: 2025-07-20, likes: 300, note: "夜の福山城ライトアップを複数角度で" }
+    - { post_url: "https://www.instagram.com/p/DFXUIA5s7_u/", author: "@visitjapanhk", posted_at: 2025-01-28, likes: 201, note: "天守全景と福山駅からの案内" }
+    - { post_url: "https://www.instagram.com/reel/DWQuoRUpo7R/", author: "@nikonikonikonn", posted_at: 2026-03-24, likes: 107, note: "石垣・階段を歩く一人称リール" }
+    - { post_url: "https://www.instagram.com/p/DD8ilNHyMfj/", author: "@fukuyama_castle", posted_at: 2024-12-24, likes: 76, note: "福山城博物館友の会公式の年末年始休館案内" }
+    - { post_url: "https://www.instagram.com/p/DVhxso4kqiy/", author: "@yutsuchiyanchiyan", posted_at: 2026-03-06, likes: 75, note: "晴天の天守全景" }
+    - { post_url: "https://www.instagram.com/p/DQ6Jw1fEool/", author: "@shinji_negi", posted_at: 2025-11-11, likes: 52, note: "駅前から見た福山城" }
+    - { post_url: "https://www.instagram.com/p/DJswkaLTJXx/", author: "@fumi_in00", posted_at: 2025-05-16, likes: 44, note: "FUKUYAMAモニュメント越しの天守" }
+    - { post_url: "https://www.instagram.com/p/DTM8UW9D--8/", author: "@koji.ogasawara", posted_at: 2026-01-07, likes: 37, note: "新幹線車窓から撮影した福山城" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-16
+  note: "Google Maps MCP resolve_names HIGH、search_placesで福山市立福山城博物館・丸之内1丁目8-8・公式サイト一致。公式サイトの開館案内で営業継続を確認。@fukuyama_castleは博物館友の会公式のためofficialには入れず。まとめ・人物主役投稿は除外。いいね数は全件投稿URL直接照会値"

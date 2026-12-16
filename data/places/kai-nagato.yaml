@@ -1,0 +1,44 @@
+slug: kai-nagato
+name: 界 長門
+kind: stay
+tags: [温泉旅館, 星野リゾート, 露天風呂付き客室, 会席料理, 温泉街そぞろ歩き]
+area: { prefecture: 山口県, label: 長門市・長門湯本温泉 }
+summary: 音信川沿いの長門湯本温泉に建つ、星野リゾートの温泉旅館。江戸時代の御茶屋屋敷をモチーフにした造りで、徳地和紙や萩焼、大内塗など山口の工芸を取り入れた客室が特徴。とろりとした源泉かけ流しの湯に浸かったあとは、川沿いの遊歩道や温泉街のそぞろ歩きも楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DEZ_oTqSBET/"
+  author: "@hiroshima.tro"
+maps_url: "https://www.google.com/maps/search/?api=1&query=界+長門+長門市深川湯本2229-1"
+maps_cid: "16387790667976110134"
+maps_place_id: "ChIJR5gcedRnQzURNnAtSskgbeM"
+featured: false
+status: active
+added_at: 2026-12-16
+
+official:
+  instagram: "@hoshinoresorts.kai"
+  instagram_url: "https://www.instagram.com/hoshinoresorts.kai/"
+  website: "https://hoshinoresorts.com/ja/hotels/kainagato/"
+  website_label: 公式サイト
+
+highlights: [ご当地部屋「長門五彩の間」, 源泉かけ流しの湯, 赤間硯を使うご当地楽「大人の墨あそび」, あけぼのカフェのどらやき]
+
+related_posts:
+  captured_at: 2026-12-16
+  found_count: 16
+  items:
+    - { post_url: "https://www.instagram.com/p/DEom14ySD3T/", author: "@ayaka_ichihara", posted_at: 2025-01-10, likes: 4115, note: "露天風呂付き客室での雪見風呂など滞在カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DXJdC_ikzG2/", author: "@ooooooayumioooooo", posted_at: 2026-04-15, likes: 1534, note: "桜の季節の滞在と墨あそび体験" }
+    - { post_url: "https://www.instagram.com/p/DHk5yi-NcRn/", author: "@hoshinoresorts.kai", posted_at: 2025-03-24, likes: 1171, note: "公式によるご当地部屋「長門五彩の間」の紹介" }
+    - { post_url: "https://www.instagram.com/p/DVCfkWuElAT/", author: "@mikifukuda0000", posted_at: 2026-02-22, likes: 165, note: "夕食のふぐひれ酒の写真" }
+    - { post_url: "https://www.instagram.com/reel/DTxrGS5ie34/", author: "@tabibito_ka", posted_at: 2026-01-21, likes: 131, note: "宿泊紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DItFYbPhzPe/", author: "@colocal_jp", posted_at: 2025-04-21, likes: 119, note: "ご当地部屋と会席、墨遊びの紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DXVkwlbE3o0/", author: "@yumoto.mirai", posted_at: 2026-04-20, likes: 110, note: "長門湯本温泉公式によるお宿紹介シリーズ第1回" }
+    - { post_url: "https://www.instagram.com/p/DNfVhpQzbO2/", author: "@kai__hoshino", posted_at: 2025-08-18, likes: 68, note: "あけぼのカフェと大人の墨あそびを中心にした滞在カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DaYzuQqS3G4/", author: "@hana728711", posted_at: 2026-07-05, likes: 23, note: "2度目の宿泊リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-16
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（長門市深川湯本2229-1）一致。他県の界ブランド施設と切り分け済み。公式ページの現行公開で営業継続を確認。出典投稿はいいね非公開のためrelated_postsには入れず、関連9件は全件投稿URL直接照会値。キャンペーン告知・温泉街全体の投稿は除外"
