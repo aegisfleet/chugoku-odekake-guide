@@ -1,0 +1,45 @@
+slug: ever-green-sera
+name: local kitchen & cafe Ever Green
+kind: shop
+tags: [カフェ, ランチ, チキン南蛮, テラス席犬同伴可, 国道432号沿い]
+area: { prefecture: 広島県, label: 世羅町・本郷 }
+summary: 世羅町・国道432号沿い、旧洋菓子店の建物を改装して2026年10月8日にオープンしたランチ＆カフェ。チキン南蛮や塩麹唐揚げなどの定食ランチが中心で、植物の多い木の温もりのある店内と、外壁の大きな絵が目印。テラス席は犬同伴も可能。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DeoqBH9SOaz/"
+  author: "@masa38842"
+maps_url: "https://www.google.com/maps/search/?api=1&query=Ever+Green+世羅町本郷688-1"
+maps_cid: "9642912957654395616"
+maps_place_id: "ChIJ1bvPFQDlUDUR4GoAoT6C0oU"
+featured: false
+status: active
+added_at: 2026-12-17
+
+official:
+  instagram: "@_be_ever_green_"
+  instagram_url: "https://www.instagram.com/_be_ever_green_/"
+
+highlights: [2026年10月8日オープン, チキン南蛮などの定食ランチ, 外壁の大きな壁画, テラス席は犬同伴可, 旧洋菓子店の建物を改装]
+
+notices:
+  - { date: "2026-12-17", text: "定休日は水曜・木曜で、11:00オープン・ランチ終了次第閉店（公式プロフィール）。12月19・20日はランチ休み、年末は12月27日まで営業と公式が案内している" }
+
+related_posts:
+  captured_at: 2026-12-17
+  found_count: 17
+  items:
+    - { post_url: "https://www.instagram.com/reel/DeoqBH9SOaz/", author: "@masa38842", posted_at: 2026-10-18, likes: 344, note: "世羅の新店でランチしたツーリング記録リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DeUPbBgmmEh/", author: "@_be_ever_green_", posted_at: 2026-10-10, likes: 239, note: "公式のランチメニュー紹介" }
+    - { post_url: "https://www.instagram.com/p/De6pRz3nXDf/", author: "@nobu.rock0121", posted_at: 2026-10-25, likes: 188, note: "世羅町観光案内人の来店ランチ記録（住所明記）" }
+    - { post_url: "https://www.instagram.com/p/Ddyxnf_o-BL/", author: "@_be_ever_green_", posted_at: 2026-09-27, likes: 173, note: "公式のオープン日告知" }
+    - { post_url: "https://www.instagram.com/p/DcOQC5yGnUJ/", author: "@_be_ever_green_", posted_at: 2026-08-19, likes: 169, note: "公式の祭り限定営業の告知（開店前）" }
+    - { post_url: "https://www.instagram.com/p/DdB8IPZmp_9/", author: "@_be_ever_green_", posted_at: 2026-09-08, likes: 140, note: "公式の店内改装工事の記録" }
+    - { post_url: "https://www.instagram.com/p/DeQAkfwzkmi/", author: "@tatsuya32226morito", posted_at: 2026-10-09, likes: 83, note: "旧洋菓子店から新店への建物の変化" }
+    - { post_url: "https://www.instagram.com/p/DemOn1pI7TM/", author: "@mzk0917", posted_at: 2026-10-17, likes: 62, note: "オープン祝いの来店カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DeQuCGZTISR/", author: "@natunatu83", posted_at: 2026-10-09, likes: 45, note: "外壁の壁画と店内の来店リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-17
+  note: "Google Maps MCP resolve_namesはMEDIUM、search_placesで同一IDの「Ever Green」（世羅町本郷688-1）が返り名称・町名・業態・番地で照合一致。来店投稿とMapsは本郷688-1で一致、公式プロフィールbioは668-1表記で一桁違いのため688-1を採用。同名の他県店とは別店。公式ストーリーズで2026-12-06の来店対応と12月営業日案内を確認し営業継続。いいね数は全件投稿URL直接照会値"

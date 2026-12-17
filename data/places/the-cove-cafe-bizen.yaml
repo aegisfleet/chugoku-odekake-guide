@@ -1,0 +1,44 @@
+slug: the-cove-cafe-bizen
+name: THE COVE CAFE
+kind: shop
+tags: [カフェ, 海の見えるカフェ, ランチ, スイーツ]
+area: { prefecture: 岡山県, label: 備前市・日生 }
+summary: 日生湾に面した海沿いに立つ、アメリカ西海岸風をうたうカフェ。大きな窓とテラス席から海を眺めながら、パスタやパエリアなどのランチや、ケーキ類のスイーツを楽しめる。日生らしい牡蠣を使ったメニューも紹介されており、海辺のドライブの立ち寄り先として投稿が集まっている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DaG9IB-Dzvc/"
+  author: "@nyan.fumi"
+maps_url: "https://www.google.com/maps/search/?api=1&query=THE+COVE+CAFE+備前市日生町寒河2360-20"
+maps_cid: "2766229066130066558"
+maps_place_id: "ChIJDQrI8Z1nVDURfgwL9q2eYyY"
+featured: false
+status: active
+added_at: 2026-12-17
+
+official:
+  instagram: "@thecovecafe0401"
+  instagram_url: "https://www.instagram.com/thecovecafe0401/"
+  website: "http://www.the-cove-cafe.com/"
+  website_label: 公式サイト
+
+highlights: [海を望む大きな窓とテラス席, アメリカ西海岸風の店内, パスタやパエリアなどのランチ, バスクチーズケーキやミルフィーユなどのスイーツ, 牡蠣を使った日生らしいメニュー]
+
+related_posts:
+  captured_at: 2026-12-17
+  found_count: 29
+  items:
+    - { post_url: "https://www.instagram.com/reel/DfHQdjdxEJF/", author: "@thecovecafe0401", posted_at: 2026-10-30, likes: 1290, note: "公式による海辺の立地と店内の雰囲気を伝えるリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DaG9IB-Dzvc/", author: "@nyan.fumi", posted_at: 2026-06-28, likes: 411, note: "海沿いのロケーションとミルフィーユを紹介するカルーセル（出典投稿、住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DdI7p0fPv7M/", author: "@okayama_gurme_2mst1", posted_at: 2026-09-11, likes: 395, note: "海を眺める店内とケーキを紹介するリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/Dfbz3OTBdPw/", author: "@promoting_okayama_channel", posted_at: 2026-11-06, likes: 310, note: "日生湾を望む西海岸風シーサイドカフェとして紹介するリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DejJ4lFxLze/", author: "@thecovecafe0401", posted_at: 2026-10-16, likes: 243, note: "公式による海を眺める店内の様子を伝えるリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/De1J3FOxOmt/", author: "@thecovecafe0401", posted_at: 2026-10-23, likes: 164, note: "公式による海辺の景色と店内の雰囲気を伝えるリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DY9WSLNvm2x/", author: "@moka.reopapa", posted_at: 2026-05-30, likes: 63, note: "パスタやパエリアなど多彩なメニューを紹介するリール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/De3VRn5mdMK/", author: "@relax_qchan", posted_at: 2026-10-24, likes: 39, note: "海辺の席でステーキライスを楽しんだ訪問記録（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/Dg_7oq1x856/", author: "@thecovecafe0401", posted_at: 2026-12-16, likes: 34, note: "公式による牡蠣を使った日替わりメニューを知らせる直近投稿（住所表記あり）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-17
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（備前市日生町寒河2360-20）・公式サイトが公式プロフィールおよび出典投稿と一致。同名・類似名の別店は除外。公式の直近投稿2026-12-16で営業継続を確認。候補プール記載の牛窓方面ではなく日生町が所在地。いいね数は全件投稿URL直接照会値"

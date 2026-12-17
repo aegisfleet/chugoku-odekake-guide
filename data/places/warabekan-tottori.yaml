@@ -1,0 +1,47 @@
+slug: warabekan-tottori
+name: わらべ館
+kind: activity
+tags: [ミュージアム, 童謡・唱歌, おもちゃ, 体験, 子連れ]
+area: { prefecture: 鳥取県, label: 鳥取市・西町 }
+summary: 鳥取市中心部にある、童謡・唱歌とおもちゃをテーマにした体験型ミュージアム。1階の童謡の部屋には昭和初期の木造教室の再現や音で遊べる展示、2・3階のおもちゃの部屋には世界のおもちゃの展示や、実際に触って遊べる広場・おもちゃ工房があり、雨の日でも世代を問わず楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DNxZsYSJ53x/"
+  author: "@mlaalm88"
+maps_url: "https://www.google.com/maps/search/?api=1&query=わらべ館+鳥取市西町3-202"
+maps_cid: "3391090627729885250"
+maps_place_id: "ChIJX8aK0paPVTURQgj_ivWSDy8"
+featured: false
+status: active
+added_at: 2026-12-17
+
+official:
+  instagram: "@warabekan_official"
+  instagram_url: "https://www.instagram.com/warabekan_official/"
+  website: "https://warabe.or.jp/"
+  website_label: 公式サイト
+
+highlights: [童謡・唱歌とおもちゃの体験型ミュージアム, 昭和初期の木造教室の再現, 世界のおもちゃの展示, 触って遊べるあそぼう広場・おもちゃ工房, からくり時計]
+
+notices:
+  - { date: "2026-12-17", text: "2027年1月4日〜2月下旬に館内（アトリウム）改修工事を実施。開館は通常どおりだが、足場設置により通路が狭くなる・通行できない場所があり、2月中旬〜下旬はスロープ通行不可のため2・3階間は中央エレベーター利用（公式サイト2026-11-29発表）" }
+
+related_posts:
+  captured_at: 2026-12-17
+  found_count: 48
+  items:
+    - { post_url: "https://www.instagram.com/p/DNxZsYSJ53x/", author: "@mlaalm88", posted_at: 2025-08-25, likes: 310, note: "フロアごとの展示と住所まで紹介する訪問カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DSH4t-7AUba/", author: "@okayama_trip", posted_at: 2025-12-11, likes: 141, note: "子連れ目線で全フロアの遊びどころを紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DaZVTFHz3hh/", author: "@tottori_kankou", posted_at: 2026-07-05, likes: 123, note: "鳥取市観光コンベンション協会による館内紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DaYBu2yk9w5/", author: "@tottori_kankou", posted_at: 2026-07-04, likes: 121, note: "おもちゃとあそびの企画展の案内投稿" }
+    - { post_url: "https://www.instagram.com/p/DGxaonYsHN2/", author: "@warabekan_official", posted_at: 2025-03-04, likes: 96, note: "開館30周年に向けた来館イベントの公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DacgLcbgb_f/", author: "@warabekan_official", posted_at: 2026-07-06, likes: 67, note: "開館31周年記念日の入館無料を知らせる公式投稿" }
+    - { post_url: "https://www.instagram.com/reel/DX3psNNp1Jx/", author: "@warabekan_official", posted_at: 2026-05-03, likes: 50, note: "入口の券売機導入と入館経路を紹介する公式リール" }
+    - { post_url: "https://www.instagram.com/reel/DMuUWfMBpqa/", author: "@uruki_loverssoul", posted_at: 2025-07-30, likes: 28, note: "特別展の館内探検リール" }
+    - { post_url: "https://www.instagram.com/p/DHVxhFOBg9_/", author: "@masa_camera_tottori", posted_at: 2025-03-18, likes: 26, note: "洋館風の外観写真と基本情報を紹介する投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-17
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称「わらべ館」・住所 鳥取市西町3丁目202・公式サイトが一致。出典・関連投稿の住所表記とも一致し同名別施設ではない。公式Instagram直近投稿2026-12-14〜15、公式サイトに12月のイベント掲載で開館継続。2027年1〜2月の館内工事は開館継続のままnoticesに記載。いいね数は全件投稿URL直接照会値"

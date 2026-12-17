@@ -1,0 +1,45 @@
+slug: susa-hornfels
+name: 須佐ホルンフェルス
+kind: spot
+tags: [断層, 地層, 景勝地, 萩ジオパーク, 国指定名勝・天然記念物]
+area: { prefecture: 山口県, label: 萩市・須佐 }
+summary: 日本海に面した断崖に、灰白色と黒色の縞模様がくっきり刻まれた大断層。約1500万年前のマグマの熱で焼き固められた地層で、国指定名勝・天然記念物の須佐湾を代表する景観。駐車場から遊歩道を降りて、真下から見上げたり岩肌に触れたりできる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DaPtVg5k6Ke/"
+  author: "@hara.da72"
+maps_url: "https://www.google.com/maps/search/?api=1&query=須佐ホルンフェルス+萩市須佐高山北海岸"
+maps_cid: "5691815611514784833"
+maps_place_id: "ChIJTcCJqYZHWzURQYxcYyRk_U4"
+featured: false
+status: active
+added_at: 2026-12-17
+
+official:
+  website: "https://www.hagishi.com/search/detail.php?d=1100198"
+  website_label: 萩市観光協会公式サイト
+
+highlights: [灰白色と黒色の縞模様の大断層, 約1500万年前のマグマの熱でできた地層, 国指定名勝・天然記念物「須佐湾」の代表景観, 遊歩道で断崖下まで降りて真下から見上げられる, 萩ジオパークのジオサイト]
+
+notices:
+  - { date: "2026-12-17", text: "岩場は足元が悪いため注意が必要（萩市観光協会公式サイトの案内）。滑りやすいため歩きやすい靴が推奨されている" }
+
+related_posts:
+  captured_at: 2026-12-17
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/DaPtVg5k6Ke/", author: "@hara.da72", posted_at: 2026-07-01, likes: 3304, note: "縞模様の岩壁を捉えたカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DcD7hJxC2Ly/", author: "@tuna_hiroshima", posted_at: 2026-08-15, likes: 1171, note: "地層の迫力を伝える紹介リール（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DKE1VwEz1d4/", author: "@miyahara_mutsumi", posted_at: 2026-05-25, likes: 1042, note: "断崖を間近で見た訪問記録" }
+    - { post_url: "https://www.instagram.com/p/DapjJBthY9K/", author: "@varitres23", posted_at: 2026-07-11, likes: 385, note: "縞模様の明瞭さと成り立ちの解説付き訪問記録" }
+    - { post_url: "https://www.instagram.com/p/DPn21qZj0W7/", author: "@uru_uru2020", posted_at: 2025-10-10, likes: 86, note: "高さや成り立ちを解説した訪問記録" }
+    - { post_url: "https://www.instagram.com/p/DbnfctbCWxq/", author: "@umechika1208", posted_at: 2026-08-04, likes: 83, note: "訪問記録カルーセル" }
+    - { post_url: "https://www.instagram.com/p/Df3BmqjGf73/", author: "@yuzuta_sanpo", posted_at: 2026-11-18, likes: 66, note: "ミルフィーユのような断層の写真" }
+    - { post_url: "https://www.instagram.com/reel/DRwOpHEkmCY/", author: "@1001cherryblossom1001", posted_at: 2025-12-02, likes: 54, note: "強風の海岸を歩く訪問リール" }
+    - { post_url: "https://www.instagram.com/p/DFKR3w7PHxC/", author: "@ishi_coro_coro", posted_at: 2025-01-23, note: "念願の訪問を伝える断崖の写真（いいね数は直接照会で取得不可のため省略）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-17
+  note: "Google Maps MCP resolve_names HIGH、search_places第1位が名称一致・住所 萩市須佐高山北海岸で、出典投稿の所在地と関連投稿の住所表記が一致。近傍のペンション・駐車場・休憩所は別ピンとして除外。萩市観光協会公式ページで現行案内を確認し閉鎖なし。出典投稿は単独主役。いいね数は取得できたものは全件投稿URL直接照会値"
