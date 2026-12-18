@@ -1,0 +1,47 @@
+slug: hiroshima-orizuru-tower
+name: おりづるタワー
+kind: spot
+tags: [展望台, 原爆ドーム隣, 折り鶴, 夜景, ルーフトップバー]
+area: { prefecture: 広島県, label: 広島市中区・大手町 }
+summary: 原爆ドームの東隣に立つ複合施設で、屋上展望台「ひろしまの丘」から平和記念公園や広島市街を一望できる。折った鶴をガラス張りの壁へ投入する体験や、らせんスロープとすべり台、物産館やカフェもあり、昼と夕暮れで景色の表情が変わる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/Dd_JHs-CYD-/"
+  author: "@konoha_tsukamoto"
+maps_url: "https://www.google.com/maps/search/?api=1&query=おりづるタワー+広島市中区大手町1-2-1"
+maps_cid: "14178183066394151964"
+maps_place_id: "ChIJyz9bjQyiWjURHMzhMGEGw8Q"
+featured: false
+status: active
+added_at: 2026-12-18
+
+official:
+  instagram: "@orizuru_tower"
+  instagram_url: "https://www.instagram.com/orizuru_tower/"
+  website: "https://www.orizurutower.jp/"
+  website_label: 公式サイト
+
+highlights: [屋上展望台ひろしまの丘, 折り鶴を投入するおりづるの壁, らせんスロープとすべり台, 夕暮れから夜景への変化, 物産館とカフェ]
+
+notices:
+  - { date: "2026-12-18", text: "2026年12月31日と2027年1月12日〜13日は休館予定のため、訪問前に公式サイトで営業日を確認すること" }
+
+related_posts:
+  captured_at: 2026-12-18
+  found_count: 18
+  items:
+    - { post_url: "https://www.instagram.com/p/Dd_JHs-CYD-/", author: "@konoha_tsukamoto", posted_at: 2026-10-02, likes: 4449, note: "ファーストトスセレモニーの記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DeBsBzWNDcH/", author: "@jasjasmitann", posted_at: 2026-10-03, likes: 258, note: "初めて訪れた日の館内めぐりリール" }
+    - { post_url: "https://www.instagram.com/p/DgEr6i2kbq9/", author: "@nknenkenxx", posted_at: 2026-11-22, likes: 68, note: "外観と展望フロアの昼の来訪記録" }
+    - { post_url: "https://www.instagram.com/p/DeNBh6yTKby/", author: "@ai._camera", posted_at: 2026-10-07, likes: 64, note: "折り鶴の展示と展望台からの眺め" }
+    - { post_url: "https://www.instagram.com/reel/DdoBtHRxpxc/", author: "@rooftopbar_orizurutower", posted_at: 2026-09-23, likes: 54, note: "屋上バーから夕焼けが夜景に変わる様子" }
+    - { post_url: "https://www.instagram.com/reel/DKHHKDHyil6/", author: "@pierrotgrama", posted_at: 2025-05-26, likes: 52, note: "住所明記の館内ウォークスルー" }
+    - { post_url: "https://www.instagram.com/p/DYPCMWeEa9B/", author: "@kirari.takeuchi_official", posted_at: 2026-05-12, note: "家族で折り鶴を折った来訪記録（いいね数非公開）" }
+    - { post_url: "https://www.instagram.com/p/De0eK1yk5y2/", author: "@moco.camera", posted_at: 2026-10-22, note: "展望台から撮った広島の夜景（いいね数非公開）" }
+    - { post_url: "https://www.instagram.com/p/DeOndFDkirO/", author: "@chanry_trip", posted_at: 2026-10-06, note: "夕方から夜のルーフトップの雰囲気（いいね数非公開）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-18
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（広島市中区大手町1-2-1）・公式サイト一致。出典投稿は場所タグ付きで単独主役。公式プロフィールの所在地表記も一致。いいね数は投稿URL直接照会値で、非公開3件は数値を省略し末尾に配置"

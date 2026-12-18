@@ -1,0 +1,47 @@
+slug: fbi-daisen
+name: FBI DAISEN
+kind: stay
+tags: [キャンプ, グランピング, 大山, サウナ, カフェバー, 犬同伴可]
+area: { prefecture: 鳥取県, label: 伯耆町・小林 }
+summary: 大山の西麓の森に広がるキャンプ場で、キャビンやスタイリングテント、フリーサイトなど泊まり方を選べる。サウナやプール、カフェ＆バー、週末の大きな焚き火もあり、雪の季節のキャンプまで通年で楽しめる場所として紹介されている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DOU1SBTEc_5/"
+  author: "@mayuta8.yoga"
+maps_url: "https://www.google.com/maps/search/?api=1&query=FBI+DAISEN+伯耆町小林706"
+maps_cid: "11751241450660689859"
+maps_place_id: "ChIJg8vwNDH1VjURw_d5sNbLFKM"
+featured: false
+status: active
+added_at: 2026-12-18
+
+official:
+  instagram: "@fbi_daisen"
+  instagram_url: "https://www.instagram.com/fbi_daisen/"
+  website: "https://fbi-camping.com/daisen/"
+  website_label: 公式サイト
+
+highlights: [大山の麓の森のキャンプ場, キャビンとスタイリングテント, サウナとプール, カフェ＆バー, 雪中キャンプ]
+
+notices:
+  - { date: "2026-12-18", text: "2026年12月29日〜2027年1月5日は休業予定のため、予約前に公式サイトで営業日を確認すること" }
+
+related_posts:
+  captured_at: 2026-12-18
+  found_count: 22
+  items:
+    - { post_url: "https://www.instagram.com/reel/DZxJ0Ucp0ym/", author: "@sen_nin369", posted_at: 2026-06-19, likes: 288, note: "キャンプ場開放日の会場の様子" }
+    - { post_url: "https://www.instagram.com/p/Db2vAGipCnG/", author: "@sen_nin369", posted_at: 2026-08-10, likes: 174, note: "場内イベントの告知ポスター" }
+    - { post_url: "https://www.instagram.com/p/DFHBnwWBWcP/", author: "@fbi_daisen", posted_at: 2025-01-21, likes: 107, note: "公式による大型キャビンの紹介" }
+    - { post_url: "https://www.instagram.com/p/DYZF1e7E83v/", author: "@fbi_daisen", posted_at: 2026-05-16, likes: 93, note: "公式の場内マーケットイベント告知" }
+    - { post_url: "https://www.instagram.com/p/DOU1SBTEc_5/", author: "@mayuta8.yoga", posted_at: 2025-09-07, likes: 73, note: "キャビンに泊まった来訪記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DIztMBWBR3m/", author: "@fbi_daisen", posted_at: 2025-04-23, likes: 64, note: "公式のプレミアム電源サイト紹介" }
+    - { post_url: "https://www.instagram.com/p/DH7_4XpBXos/", author: "@fbi_daisen", posted_at: 2025-04-02, likes: 58, note: "公式の受付内ショップ紹介" }
+    - { post_url: "https://www.instagram.com/reel/DRn9k3cE0Uy/", author: "@fbi_daisen", posted_at: 2025-11-28, likes: 54, note: "公式の雪景色と冬の楽しみ方" }
+    - { post_url: "https://www.instagram.com/p/DRylljRk5CX/", author: "@fbi_daisen", posted_at: 2025-12-02, likes: 47, note: "公式の初雪と雪中キャンプ案内" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-18
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（伯耆町小林706）・公式サイト一致。出典投稿は場所タグ付きの宿泊記録で単独主役。公式サイトは年中キャンプ可能と案内し、Mapsの年末年始休業例外をnoticesに記載。いいね数は全件投稿URL直接照会値"

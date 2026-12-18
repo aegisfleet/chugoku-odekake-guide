@@ -1,0 +1,44 @@
+slug: soil-nagatoyumoto
+name: SOIL Nagatoyumoto
+kind: stay
+tags: [温泉宿, 長門湯本温泉, サウナ, レストラン, デザインホテル]
+area: { prefecture: 山口県, label: 長門市・深川湯本 }
+summary: 長門湯本温泉の音信川沿いに2025年3月に開業した、温泉街とつながることを掲げる宿。客室は全室リバービューで、最上階の展望サウナや薪窯イタリアンのレストラン、アクティビティセンターを備え、宿泊者は近くの立ち寄り湯「恩湯」も利用できる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DVPsifbj84K/"
+  author: "@yasuko_kuramoto_yakko"
+maps_url: "https://www.google.com/maps/search/?api=1&query=SOIL+Nagatoyumoto+長門市深川湯本2257"
+maps_cid: "3788772202044090387"
+maps_place_id: "ChIJhxdFAsBnQzURE2i2dT5slDQ"
+featured: false
+status: active
+added_at: 2026-12-18
+
+official:
+  instagram: "@soil_nagatoyumoto"
+  instagram_url: "https://www.instagram.com/soil_nagatoyumoto/"
+  website: "https://soilis.co/nagatoyumoto/"
+  website_label: 公式サイト
+
+highlights: [2025年3月15日開業, 全室リバービュー, 最上階の展望サウナ, 宿泊者は恩湯を利用可能, 2026年度グッドデザイン賞受賞]
+
+related_posts:
+  captured_at: 2026-12-18
+  found_count: 22
+  items:
+    - { post_url: "https://www.instagram.com/reel/DVPsifbj84K/", author: "@yasuko_kuramoto_yakko", posted_at: 2026-02-26, likes: 917, note: "恩湯の利用特典に触れた宿泊記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DOdWqPykmbb/", author: "@relux_jp", posted_at: 2025-09-11, likes: 802, note: "客室とサウナとレストランの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DYy-GYBhYp8/", author: "@yamaneminami", posted_at: 2026-05-26, likes: 556, note: "ミニマルな客室の宿泊記録" }
+    - { post_url: "https://www.instagram.com/p/DDqVOJxzOIF/", author: "@yumoto.mirai", posted_at: 2024-12-16, likes: 514, note: "長門湯本温泉公式による開業日告知" }
+    - { post_url: "https://www.instagram.com/p/DeeWSehn0tA/", author: "@___akane___akane___", posted_at: 2026-10-14, likes: 430, note: "温泉とサウナと食事の滞在記録" }
+    - { post_url: "https://www.instagram.com/p/DetuTNcE98g/", author: "@yumoto.mirai", posted_at: 2026-10-20, likes: 362, note: "グッドデザイン賞受賞の告知" }
+    - { post_url: "https://www.instagram.com/p/DIIhXxmzNq-/", author: "@yamaguchiube", posted_at: 2025-04-06, likes: 252, note: "地元ニュースによる開業紹介" }
+    - { post_url: "https://www.instagram.com/reel/DHNXaZJz_u4/", author: "@yumoto.mirai", posted_at: 2025-03-14, likes: 232, note: "開業式の記録" }
+    - { post_url: "https://www.instagram.com/reel/DH4bHwfzMHe/", author: "@yumoto.mirai", posted_at: 2025-03-31, likes: 142, note: "雑誌掲載の告知" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-18
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（長門市深川湯本2257）・公式サイト一致。出典投稿は場所タグ付きの宿泊記録で単独主役。界 長門など同温泉街の別宿とは区別した。いいね数は全件投稿URL直接照会値"

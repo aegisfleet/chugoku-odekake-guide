@@ -1,0 +1,47 @@
+slug: shimane-museum-ancient-izumo
+name: 島根県立古代出雲歴史博物館
+kind: activity
+tags: [博物館, 出雲大社隣, 国宝青銅器, 神話シアター, 歴史]
+area: { prefecture: 島根県, label: 出雲市・大社町杵築東 }
+summary: 出雲大社の東隣にある県立博物館で、荒神谷遺跡の銅剣や加茂岩倉遺跡の銅鐸など国宝の青銅器を一堂に見ることができる。耐震改修を終えて2026年10月1日にリニューアルオープンし、神話シアターや総合展示室も刷新された。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DdgXAjUGihC/"
+  author: "@izumoguide"
+maps_url: "https://www.google.com/maps/search/?api=1&query=島根県立古代出雲歴史博物館+出雲市大社町杵築東99-4"
+maps_cid: "17499644907744153389"
+maps_place_id: "ChIJqbBzkL1cVzURLU-QlVM62_I"
+featured: false
+status: active
+added_at: 2026-12-18
+
+official:
+  instagram: "@rekihaku"
+  instagram_url: "https://www.instagram.com/rekihaku/"
+  website: "https://www.izm.ed.jp/"
+  website_label: 公式サイト
+
+highlights: [2026年10月1日リニューアルオープン, 国宝の青銅器419点, 神話シアター, 出雲大社の東隣, 総合展示室の刷新]
+
+notices:
+  - { date: "2026-12-18", text: "休館日は原則として毎月第1・第3火曜日で、11月〜2月は17時閉館のため、訪問前に公式サイトで開館日を確認すること" }
+
+related_posts:
+  captured_at: 2026-12-18
+  found_count: 22
+  items:
+    - { post_url: "https://www.instagram.com/p/DdgXAjUGihC/", author: "@izumoguide", posted_at: 2026-09-20, likes: 1613, note: "リニューアルオープンの案内（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DdYTrcolGDw/", author: "@susajinja", posted_at: 2026-09-17, likes: 1448, note: "特別展への所蔵品引き渡しの記録" }
+    - { post_url: "https://www.instagram.com/reel/Dd6BEcah6mS/", author: "@shimane.goen", posted_at: 2026-09-30, likes: 1255, note: "島根県によるリニューアル紹介リール" }
+    - { post_url: "https://www.instagram.com/p/Dd6RbRXGYJk/", author: "@izumo365", posted_at: 2026-09-30, likes: 518, note: "再開館前日のカウントダウン看板" }
+    - { post_url: "https://www.instagram.com/p/DNc0dtXBfnP/", author: "@izumoguide", posted_at: 2025-08-17, likes: 301, note: "改修休館中の利用可能エリア案内" }
+    - { post_url: "https://www.instagram.com/p/Dd5OI6hAO4V/", author: "@rekihaku", posted_at: 2026-09-29, likes: 122, note: "公式の再開館前日カウントダウン" }
+    - { post_url: "https://www.instagram.com/p/DFv7-2LJxTf/", author: "@akihata.jp", posted_at: 2025-02-06, likes: 85, note: "長期休館前の来館記録" }
+    - { post_url: "https://www.instagram.com/p/DeMdvQxkglA/", author: "@mikamo_keisuke", posted_at: 2026-10-07, likes: 79, note: "リニューアル後の来館記録" }
+    - { post_url: "https://www.instagram.com/p/DHhtF9jyg6d/", author: "@shimane_kagura", posted_at: 2025-03-22, likes: 61, note: "長期休館前の来館記録" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-18
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（出雲市大社町杵築東99-4）・公式サイト一致。2025年4月からの改修休館を経て2026年10月1日に再開館したことを出典投稿と来館投稿で確認。いいね数は全件投稿URL直接照会値"
