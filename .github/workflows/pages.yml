@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # 日次再ビルド（06:37 JST）: 日付表示（イベント終了判定・「あとN日」等）を当日に追いつかせる。
+  # 以前はMuseのcronがworkflow_dispatchを叩いていたが、2026-12-19にこちらへ移行。
+  schedule:
+    - cron: '37 21 * * *'
 
 permissions:
   contents: read
