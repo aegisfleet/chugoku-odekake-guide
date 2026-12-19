@@ -1,0 +1,44 @@
+slug: shoin-jinja-hagi
+name: 松陰神社
+kind: spot
+tags: [神社, 吉田松陰, 松下村塾, 世界遺産, 御朱印, 歴史スポット]
+area: { prefecture: 山口県, label: 萩市・椿東 }
+summary: 吉田松陰を祀る、萩市椿東の神社。境内には高杉晋作や伊藤博文らが学んだ松下村塾が残り、世界文化遺産「明治日本の産業革命遺産」の構成資産になっている。松門神社や幽囚の旧宅、歴史館など、松陰ゆかりの場所を一度に巡れる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DPEA5kZEbMu/"
+  author: "@eri.1228.1788"
+maps_url: "https://www.google.com/maps/search/?api=1&query=松陰神社+山口県萩市椿東1537"
+maps_cid: "17707358388548815740"
+maps_place_id: "ChIJvUUorJWvRDURfEv8A6MsvfU"
+featured: false
+status: active
+added_at: 2026-12-19
+
+official:
+  instagram: "@shoinjinja_hagi"
+  instagram_url: "https://www.instagram.com/shoinjinja_hagi/"
+  website: "https://showin-jinja.or.jp/"
+  website_label: 公式サイト
+
+highlights: [世界遺産の松下村塾, 松門神社（塾生53柱）, 吉田松陰幽囚の旧宅, 宝物殿・至誠館, 御朱印]
+
+related_posts:
+  captured_at: 2026-12-19
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/DPEA5kZEbMu/", author: "@eri.1228.1788", posted_at: 2025-09-26, likes: 1244, note: "大鳥居から境内、松下村塾までを巡る写真集（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DPGj0CBkSAp/", author: "@eri.1228.1788", posted_at: 2025-09-27, likes: 800, note: "末社・松門神社と松下村塾を中心に紹介" }
+    - { post_url: "https://www.instagram.com/p/DRCL2_ggePE/", author: "@___pink_rabbit____", posted_at: 2025-11-14, likes: 332, note: "御朱印帳と拝殿、萩観光での初参拝の記録" }
+    - { post_url: "https://www.instagram.com/reel/DScmIfogey5/", author: "@yoshifumi223", posted_at: 2025-12-19, likes: 267, note: "石鳥居から境内を歩く参拝動画" }
+    - { post_url: "https://www.instagram.com/p/DUK8r-zkiL0/", author: "@kuri_manjyu2106", posted_at: 2026-01-31, likes: 221, note: "鳥居と境内の眺め、松陰と塾生への思いを綴る投稿" }
+    - { post_url: "https://www.instagram.com/reel/DJIaEkKSych/", author: "@m_minako0120", posted_at: 2025-05-02, likes: 137, note: "朱い鳥居と境内を静かに巡る動画" }
+    - { post_url: "https://www.instagram.com/p/DKUJyxmz3N8/", author: "@lingmudeyi33", posted_at: 2025-05-31, likes: 99, note: "山口御朱印巡りで訪れた際の御朱印と境内" }
+    - { post_url: "https://www.instagram.com/p/DJeH4puy_pG/", author: "@shokunincom", posted_at: 2025-05-10, likes: 92, note: "松下村塾の建物と吉田松陰の足跡を紹介" }
+    - { post_url: "https://www.instagram.com/p/DNWahCYTaKA/", author: "@majyo_oy", posted_at: 2025-08-15, note: "「至誠」の御朱印を中心とした参拝記録（いいね数非公開のため末尾）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-19
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（萩市椿東1537）・公式サイト一致。出典投稿本文にも山口県萩市鎮座と明記。東京都世田谷区若林の松陰神社とは住所・公式サイトで切り分け。公式サイト・公式Instagramとも現行で閉館情報なし。採用投稿はいずれも萩の松陰神社境内が単独主役、いいね数は投稿URL直接照会値（非公開1件は省略・末尾）"

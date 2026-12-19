@@ -1,0 +1,41 @@
+slug: lulu-cafe-hiroshima
+name: LULU CAFE
+kind: shop
+tags: [カフェ, 新店, 発酵ドリンク, 手づくりケーキ, グルテンフリー, 十日市町]
+area: { prefecture: 広島県, label: 広島市中区・十日市町 }
+summary: 2026年12月6日に広島市中区十日市町にオープンした、身体にやさしい飲みものと手づくりケーキのカフェ。日替わりの発酵・酵素ドリンクと、シフォンケーキやレモンケーキなどの焼き菓子が中心で、グルテンフリー（米粉）のケーキが出る日もある。中庭を眺める窓際席など、落ち着いた店内でゆっくり過ごせる12席ほどの小さなお店。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DhCnv-JxxGr/"
+  author: "@hiroshima_lunch_gorigori"
+maps_url: "https://www.google.com/maps/search/?api=1&query=LULU+CAFE+広島市中区十日市町1-4-24"
+maps_cid: "9915241330270142408"
+maps_place_id: "ChIJO4qLdDOjWjURyP8F6XQDmok"
+featured: false
+status: active
+added_at: 2026-12-19
+
+official:
+  instagram: "@_lulu_cafe"
+  instagram_url: "https://www.instagram.com/_lulu_cafe/"
+
+highlights: [発酵・酵素ドリンク, シフォンケーキ, レモンケーキ, グルテンフリーのケーキ, 中庭を眺める窓際席]
+
+notices:
+  - { date: "2026-12-19", text: "2026年12月は定休日の木曜に加え土曜も休みと複数投稿で案内されているため、来店前に公式アカウントで営業日を確認すること" }
+
+related_posts:
+  captured_at: 2026-12-19
+  found_count: 5
+  items:
+    - { post_url: "https://www.instagram.com/reel/DhCnv-JxxGr/", author: "@hiroshima_lunch_gorigori", posted_at: 2026-12-17, likes: 489, note: "12月オープンの新店として店内とシフォンケーキを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DguQN-vTq0d/", author: "@hima.cafe0524", posted_at: 2026-12-09, likes: 343, note: "酵素ドリンクとレモンケーキ・シフォンケーキのセレクトを紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/Dg7MSybxqFC/", author: "@mori.629", posted_at: 2026-12-14, likes: 124, note: "中庭を眺める窓際席とシフォンケーキ・深煎り珈琲を紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DhBnvy0E3j_/", author: "@kuishinbo.2020", posted_at: 2026-12-17, likes: 27, note: "りんごとラ・フランスの発酵ドリンクとレモンケーキのカルーセル" }
+    - { post_url: "https://www.instagram.com/p/Dg-M5PUknGl/", author: "@taka.asd0516", posted_at: 2026-12-15, likes: 4, note: "シフォンケーキとガトーショコラ、発酵ドリンクのカルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-19
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（広島市中区十日市町1-4-24）・公式Instagram一致。出典・関連5投稿すべて同住所を明記し単独主役。2026-12-06オープン直後で公式最新投稿2026-12-16、閉店兆候なし。他地域の同名店とは住所・公式アカウントで切り分け。いいね数は投稿URL直接照会値（@mori.629分はsocial.searchのpost_url直接照会値）"

@@ -1,0 +1,36 @@
+slug: kiwis-cafe-bizen
+name: "KIWI'S cafe"
+kind: shop
+tags: [カフェ, 海の見えるカフェ, ハワイアンカフェ, ランチ, モーニング, スイーツ]
+area: { prefecture: 岡山県, label: 備前市・日生町寒河 }
+summary: 日生大橋や寒河湾を望む海沿いに立つ、白壁に赤い扉が目印の一軒家カフェ。ハワイアンな雰囲気の店内とテラス席で、モーニングのホットサンドや日替ランチ、手作りケーキを海の景色と一緒に楽しめる。窓際の席から船や橋を眺める時間そのものが投稿で繰り返し紹介されている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DgAUIiJyMId/"
+  author: "@yukichamg"
+maps_url: "https://www.google.com/maps/search/?api=1&query=KIWI'S+cafe+備前市日生町寒河282-25"
+maps_cid: "14701558247959358866"
+maps_place_id: "ChIJjUG37WNnVDURku1UllVtBsw"
+featured: false
+status: active
+added_at: 2026-12-19
+
+highlights: [寒河湾と日生大橋を望む窓際・テラス席, ハワイアンな雰囲気の店内, パスタ系・ごはん系から選べる日替ランチ, モーニングのホットサンド, 手作りケーキとフラペチーノ類]
+
+related_posts:
+  captured_at: 2026-12-19
+  found_count: 7
+  items:
+    - { post_url: "https://www.instagram.com/reel/DgAUIiJyMId/", author: "@yukichamg", posted_at: 2026-11-21, likes: 262, note: "白壁の建物から海と日生大橋を望む店内・テラスとモーニングを紹介するリール（出典投稿、住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DGA5us6yMsI/", author: "@polaristokyo", posted_at: 2025-02-13, likes: 127, note: "窓際席でケーキセットとフラペチーノを楽しむ様子と外観のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DfoNvHJnyuF/", author: "@strawberry_0624", posted_at: 2026-11-12, likes: 33, note: "海を望む窓際でオムライスとケーキを味わう訪問記録（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DfwKiE5HdP_/", author: "@fine.today.193", posted_at: 2026-11-15, likes: 24, note: "オムライスと赤い扉の外観、湾の景色を収めたカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DYHycbqkyr9/", author: "@hinase.mocktail", posted_at: 2026-05-09, likes: 21, note: "日生モクテル参加店として瀬戸内レモンとキウイのフラペチーノを紹介（住所表記あり）" }
+    - { post_url: "https://www.instagram.com/p/DGeq4ibz0EN/", author: "@okamurago0903", posted_at: 2025-02-25, note: "海沿いの特等席とラテアート、メニューを紹介するカルーセル（いいね数取得不可）" }
+    - { post_url: "https://www.instagram.com/p/DGheSTYzZuD/", author: "@okamurago0903", posted_at: 2025-02-26, note: "赤い椅子の店内とホットサンド等のメニューを紹介するカルーセル（いいね数取得不可）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-19
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（備前市日生町寒河282-25）一致。候補記録の牛窓方面は誤りで所在地は日生町。出典ほか複数投稿に同住所の表記あり、2026-11-12・11-15の訪問投稿と観光情報ページ最終更新2026-11-20で営業継続。公式Instagram・公式サイトは確認できずofficialは省略。採用投稿は全て同店単独主役、いいね数は投稿URL直接照会値（取得不可2件は省略・末尾）"

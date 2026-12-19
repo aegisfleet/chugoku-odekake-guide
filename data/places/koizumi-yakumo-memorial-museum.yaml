@@ -1,0 +1,44 @@
+slug: koizumi-yakumo-memorial-museum
+name: 小泉八雲記念館
+kind: spot
+tags: [文学館, 小泉八雲, 怪談, ばけばけ, 塩見縄手]
+area: { prefecture: 島根県, label: 松江市・奥谷町 }
+summary: 松江城下の塩見縄手、小泉八雲旧居の西隣に立つ市立の文学館。八雲の遺愛品・直筆原稿や著書を通して、ギリシャ生まれの作家が松江で何を見聞きし、『怪談』などにどう結実したかをたどれる。妻セツやゆかりの人物を扱う企画展、再現された書斎、朗読コーナーも見どころで、朝ドラ『ばけばけ』の世界を深掘りする入口になる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DWVDtybCa9s/"
+  author: "@maruyamafumio2026"
+maps_url: "https://www.google.com/maps/search/?api=1&query=小泉八雲記念館+松江市奥谷町322"
+maps_cid: "10852285298322842035"
+maps_place_id: "ChIJkb2w5wcFVzURsyG6H_sPm5Y"
+featured: false
+status: active
+added_at: 2026-12-19
+
+official:
+  instagram: "@lafcadio_hearn_memorial_museum"
+  instagram_url: "https://www.instagram.com/lafcadio_hearn_memorial_museum/"
+  website: "https://www.hearn-museum-matsue.jp/"
+  website_label: 公式サイト
+
+highlights: [八雲の遺愛品と直筆原稿, 再現された書斎, 企画展, 佐野史郎の朗読コーナー, ミュージアムショップ]
+
+related_posts:
+  captured_at: 2026-12-19
+  found_count: 27
+  items:
+    - { post_url: "https://www.instagram.com/p/DdlEzOfiYKK/", author: "@lafcadio_hearn_memorial_museum", posted_at: 2026-09-21, likes: 412, note: "公式による小泉セツ企画展の閉幕報告" }
+    - { post_url: "https://www.instagram.com/p/Dg_jikSjD5O/", author: "@lafcadio_hearn_memorial_museum", posted_at: 2026-12-15, likes: 373, note: "公式の館長コラム、講演・イベントの振り返り" }
+    - { post_url: "https://www.instagram.com/p/DPDCBlhEkkv/", author: "@lafcadio_hearn_memorial_museum", posted_at: 2025-09-25, likes: 372, note: "公式による八雲忌と遺髪塔前の焼香台の案内" }
+    - { post_url: "https://www.instagram.com/p/DculOR1pMX8/", author: "@lafcadio_hearn_memorial_museum", posted_at: 2026-08-31, likes: 148, note: "公式による小泉八雲月間とセツ展クロージング企画の案内" }
+    - { post_url: "https://www.instagram.com/p/DROf3rYCXNt/", author: "@lafcadio_hearn_memorial_museum", posted_at: 2025-11-18, likes: 133, note: "公式によるセツ企画展レクチャーの案内" }
+    - { post_url: "https://www.instagram.com/p/DdnSpUXpwtu/", author: "@lafcadio_hearn_memorial_museum", posted_at: 2026-09-22, likes: 120, note: "公式による西田千太郎企画展オープニングの案内" }
+    - { post_url: "https://www.instagram.com/p/DWVDtybCa9s/", author: "@maruyamafumio2026", posted_at: 2026-03-25, likes: 35, note: "入口の大型モニターと館内展示を見た訪問記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DPhy9qxAMot/", author: "@massy_massy2025", posted_at: 2025-10-07, likes: 32, note: "記念館外観と館内をめぐるリール" }
+    - { post_url: "https://www.instagram.com/p/DcJVI1gGCMB/", author: "@sakataka1004", posted_at: 2026-08-17, likes: 11, note: "『ばけばけ』の聖地として記念館を訪れたカルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-19
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（松江市奥谷町322）・公式サイト一致。公式Instagram 2026-12-18投稿で年末年始も通常開館と案内。東隣の小泉八雲旧居（北堀町315）や焼津の同名記念館とは別施設で、採用投稿は記念館単独のものに限定。いいね数は全件投稿URL直接照会値"
