@@ -1,0 +1,41 @@
+slug: akigen-itsukaichi
+name: あなご処 安芸元
+kind: shop
+tags: [あなご, テイクアウト, 老舗, 寿司]
+area: { prefecture: 広島県, label: 広島市佐伯区・五日市中央 }
+summary: 広島市佐伯区五日市で40年以上続く穴子の老舗で、営業は10時から売り切れまでの約4時間、お持ち帰り専門。大きな穴子を丸ごと1本使った特上地あなご巻きやにぎり巻詰合せが知られ、売り切れ次第終了のため早めの来店がすすめられている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/De_iKl-SAWb/"
+  author: "@hiroshima_pato"
+maps_url: "https://www.google.com/maps/search/?api=1&query=あなご処+安芸元+広島市佐伯区五日市中央"
+maps_cid: "7325333729451185781"
+maps_place_id: "ChIJeUFi64m8WjURdRYgNTfQqGU"
+featured: false
+status: active
+added_at: 2026-12-19
+
+official:
+  instagram: "@akigenhiroshima"
+  instagram_url: "https://www.instagram.com/akigenhiroshima/"
+
+highlights:
+  - 40年以上続く穴子の老舗
+  - 穴子丸ごと1本の特上地あなご巻き
+  - 10時から売り切れまでのお持ち帰り専門
+  - 駐車場あり（ビル手前のP4・P5）
+
+related_posts:
+  captured_at: 2026-12-19
+  found_count: 4
+  items:
+    - { post_url: "https://www.instagram.com/reel/De5Z03szIMg/", author: "@morika_hiroshima", posted_at: 2026-10-24, likes: 3302, note: "40年以上続く穴子の老舗として紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/De_iKl-SAWb/", author: "@hiroshima_pato", posted_at: 2026-10-27, likes: 1810, note: "特上地あなご巻きなどを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DZbrGe5Ebz1/", author: "@vivasaekiku", posted_at: 2026-06-10, likes: 109, note: "佐伯区のあなごの名店として紹介する投稿" }
+    - { post_url: "https://www.instagram.com/reel/De2w24Jqyfm/", author: "@akigenhiroshima", posted_at: 2026-10-23, likes: 61, note: "公式アカウントによる炭火で穴子を焼く様子のリール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-19
+  note: "Mapsはresolve_names HIGH、search_placesで五日市中央7-12-15の住所と公式Instagramが一致。いいね数は投稿URL直接照会値。found_countはInstagram検索で確認できた関連投稿の下限。"
