@@ -1,0 +1,43 @@
+slug: mobisq-seamall-shimonoseki
+name: モビスク シーモール下関店
+kind: activity
+tags: [ゴーカート, 屋内, 子連れ, 新スポット]
+area: { prefecture: 山口県, label: 下関市竹崎町・シーモール下関 }
+summary: 2026年12月18日にシーモール下関3階にオープンした、中国地方初の室内電動ゴーカート場。スピンやドリフトが楽しめるクレイジーカートのほか、キッズカーや下関店のみのキッズバイクなど年齢に合わせた乗り物がそろい、時間内は自由に乗り換えできる。屋内施設なので雨の日や寒い日でも楽しめる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DhIT2AvTDzC/"
+  author: "@yama_q_chan"
+maps_url: "https://www.google.com/maps/search/?api=1&query=モビスク+シーモール下関店+下関市竹崎町"
+maps_cid: "1964744584380377160"
+maps_place_id: "ChIJi1WS7Za9QzURSGhdMsosRBs"
+featured: false
+status: active
+added_at: 2026-12-20
+
+official:
+  instagram: "@mobi_sq"
+  instagram_url: "https://www.instagram.com/mobi_sq/"
+  website: "https://mobi-sq.com/"
+  website_label: 公式サイト
+
+highlights:
+  - 中国地方初の室内電動ゴーカート場
+  - スピンやドリフトが楽しめるクレイジーカート
+  - 1歳から乗れるキッズカー（保護者リモコン操作）
+  - 時間内は自由に乗り換えOK
+
+related_posts:
+  captured_at: 2026-12-20
+  found_count: 4
+  items:
+    - { post_url: "https://www.instagram.com/reel/DhIT2AvTDzC/", author: "@yama_q_chan", posted_at: 2026-12-19, likes: 1396, note: "オープン翌日に乗り物の種類や料金を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DhHF5WNTQ7q/", author: "@yamaguchi.discovery__2", posted_at: 2026-12-18, likes: 71, note: "子供と一緒に楽しむ様子を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DhJpmCyomw8/", author: "@moshimoshi.kameyo", posted_at: 2026-12-19, likes: 18, note: "ニューオープンを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DhFXstwH8G0/", author: "@mobi_sq", posted_at: 2026-12-18, likes: 17, note: "公式アカウントによるオープン当日の告知投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-20
+  note: "Mapsはresolve_names HIGH、search_placesで竹崎町4-4-8シーモール下関3Fの住所と電話番号が出典投稿と一致。いいね数は投稿URL直接照会値。found_countはInstagram検索で確認できた関連投稿の下限。"
