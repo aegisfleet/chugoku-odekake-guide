@@ -1,0 +1,38 @@
+slug: kamosu-jinja-matsue
+name: 神魂神社
+kind: spot
+tags: [神社, 国宝, 大社造, 意宇六社, 御朱印, 歴史スポット, パワースポット]
+area: { prefecture: 島根県, label: 松江市・大庭町 }
+summary: 松江市大庭町に鎮座する、伊弉冊大神と伊弉諾大神を祀る古社。本殿は現存する大社造の社殿の中で最も古いとされ、国宝に指定されている。木々に囲まれた境内へ石段を上がると、高床式の本殿が静かに佇み、出雲大社とは異なる古い形式の造りを間近で見られる。意宇六社の一社で、縁結びや安産のご利益でも知られる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/Dg3YDTVSad8/"
+  author: "@garapagos_scenictrip"
+maps_url: "https://www.google.com/maps/search/?api=1&query=神魂神社+島根県松江市大庭町563"
+maps_cid: "6300371636622065487"
+maps_place_id: "ChIJY7yLOEwbVzURT__NaZ9qb1c"
+featured: false
+status: active
+added_at: 2026-12-20
+
+highlights: [国宝の本殿（現存最古の大社造）, 石段と木々に囲まれた参道, 末社貴布禰稲荷両神社（重要文化財）, 御朱印, 意宇六社の一社]
+
+related_posts:
+  captured_at: 2026-12-20
+  found_count: 17
+  items:
+    - { post_url: "https://www.instagram.com/reel/Dg3YDTVSad8/", author: "@garapagos_scenictrip", posted_at: 2026-12-13, likes: 1791, note: "国宝本殿と境内を巡り、出雲大社との造りの違いにも触れる動画（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DTabgUwkgtJ/", author: "@akabou.kenpapaexpress", posted_at: 2026-01-12, likes: 274, note: "雨の日の参拝で感じた境内の静けさを綴る動画" }
+    - { post_url: "https://www.instagram.com/reel/DbVFstZyqW1/", author: "@hachi_jinja_tabi", posted_at: 2026-07-28, likes: 256, note: "木々に囲まれた境内と国宝本殿をゆっくり巡る動画" }
+    - { post_url: "https://www.instagram.com/p/DZFR__VieHr/", author: "@m.nana888", posted_at: 2026-06-02, likes: 177, note: "石段の参道から手水舎、拝殿までを巡る写真集" }
+    - { post_url: "https://www.instagram.com/p/Des0DHNH9fG/", author: "@nkzw_tko", posted_at: 2026-10-20, likes: 149, note: "社号の読み方から本殿の彩色の歴史まで紹介する参拝記録" }
+    - { post_url: "https://www.instagram.com/p/Dd_VoSAH2ww/", author: "@goshuin_mitsuo", posted_at: 2026-10-02, likes: 82, note: "御朱印と高床式の社殿、境内社を巡る写真集" }
+    - { post_url: "https://www.instagram.com/reel/DMJi8OLT4Dn/", author: "@yumitan0923", posted_at: 2025-07-16, likes: 54, note: "島根の国宝の一つとして本殿と由緒を紹介する動画" }
+    - { post_url: "https://www.instagram.com/p/DUMkS8KEwgf/", author: "@yuugurekaka", posted_at: 2026-01-31, likes: 36, note: "高床式本殿の外観を写した一枚" }
+    - { post_url: "https://www.instagram.com/p/DfxOUERI7fM/", author: "@humisshi_.__._976", posted_at: 2026-11-16, note: "御朱印と石段、本殿を巡る写真集（いいね数非公開のため末尾）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-20
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（松江市大庭町563）一致。採用投稿はいずれも松江市大庭町の神魂神社が単独主役で、出典投稿本文にも同住所を明記。直近投稿（2026-12-13）とMapsの常時参拝可表示で閉館情報なし。公式Instagram・公式サイトは特定できず official は省略。いいね数は投稿URL直接照会値（非公開1件は省略・末尾）"

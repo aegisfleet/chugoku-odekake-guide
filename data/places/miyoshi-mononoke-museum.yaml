@@ -1,0 +1,47 @@
+slug: miyoshi-mononoke-museum
+name: 三次もののけミュージアム
+kind: activity
+tags: [博物館, 妖怪, 体験型展示, 子連れ, 室内スポット]
+area: { prefecture: 広島県, label: 三次市・三次町 }
+summary: 妖怪研究家・湯本豪一のコレクションを核にした、広島県三次市の妖怪専門博物館。正式名称は湯本豪一記念日本妖怪博物館で、三次を舞台にした妖怪物語「稲生物怪録」の展示や、描いた妖怪が画面の中で動き出すチームラボの体験型展示「妖怪遊園地」があり、資料展示と遊びの両方を楽しめる。季節ごとの企画展も開かれている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DL_iBg2yNCI/"
+  author: "@burawaka"
+maps_url: "https://www.google.com/maps/search/?api=1&query=三次もののけミュージアム+広島県三次市三次町1691-4"
+maps_cid: "8210358989436200545"
+maps_place_id: "ChIJh8dTLxy_UDURYabHIwAO8XE"
+featured: false
+status: active
+added_at: 2026-12-20
+
+official:
+  instagram: "@mononoke0426"
+  instagram_url: "https://www.instagram.com/mononoke0426/"
+  website: "https://miyoshi-mononoke.jp/"
+  website_label: 公式サイト
+
+highlights: [湯本豪一コレクション, 稲生物怪録の展示, チームラボ妖怪遊園地, 季節ごとの企画展, もののけの日]
+
+notices:
+  - { date: "2026-12-20", text: "年末年始は2026年12月26日から2027年1月1日まで休館し、1月2日から開館する（公式サイト2026年12月6日付お知らせ）。通常の休館日は水曜日" }
+
+related_posts:
+  captured_at: 2026-12-20
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/DTT2LORj04x/", author: "@mononoke0426", posted_at: 2026-01-10, likes: 228, note: "公式による冬の常設展の展示資料紹介" }
+    - { post_url: "https://www.instagram.com/reel/DL_iBg2yNCI/", author: "@burawaka", posted_at: 2025-07-12, likes: 217, note: "チームラボ妖怪遊園地を中心に館内を巡る動画（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DO2Mdkfkoym/", author: "@myk_mam", posted_at: 2025-09-21, likes: 133, note: "外観から館内の妖怪展示までの来館記録" }
+    - { post_url: "https://www.instagram.com/p/DeOBtDYl5_B/", author: "@mononoke0426", posted_at: 2026-10-08, likes: 122, note: "公式による新春企画展の予告" }
+    - { post_url: "https://www.instagram.com/reel/DbnoZRiTRfY/", author: "@otopapa.odekake", posted_at: 2026-08-04, likes: 58, note: "子連れ目線で展示と妖怪遊園地を紹介する動画" }
+    - { post_url: "https://www.instagram.com/reel/DeRidb8JpQc/", author: "@hiroshima_kids", posted_at: 2026-10-09, likes: 45, note: "描いた妖怪が動き出す体験展示を中心とした子連れ向け紹介動画" }
+    - { post_url: "https://www.instagram.com/p/Dd1bMNmk-OH/", author: "@takashifub0411", posted_at: 2026-09-28, likes: 29, note: "外観と館内展示を巡る来館の写真記録" }
+    - { post_url: "https://www.instagram.com/p/DfoWAY6Eih2/", author: "@susumumasamori", posted_at: 2026-11-12, likes: 22, note: "新春企画展の開会に合わせた館内の紹介" }
+    - { post_url: "https://www.instagram.com/p/DggvgNePFoB/", author: "@mononoke0426", posted_at: 2026-12-04, likes: 20, note: "公式による月例イベント「もののけの日」の案内" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-20
+  note: "Google Maps MCP resolve_names HIGH、search_placesで正式名称・住所（三次市三次町1691-4）・公式サイト一致。同住所の交流館ピンとは別プレイスとして切り分け。出典投稿本文にも正式名称と住所が明記。公式サイトは2026年12月6日付で年末年始休館（12/26〜1/1、1/2開館）を告知し、公式Instagramは2026年12月4日に12月20日のイベント開催を案内しており閉館していない。採用投稿はいずれも当館が単独主役、いいね数は投稿URL直接照会値"

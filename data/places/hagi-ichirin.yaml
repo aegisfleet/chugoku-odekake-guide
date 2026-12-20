@@ -1,0 +1,44 @@
+slug: hagi-ichirin
+name: 宵待ちの宿 萩一輪
+kind: stay
+tags: [温泉旅館, 露天風呂付客室, オーシャンビュー, 会席料理, 足湯テラス, 菊ヶ浜]
+area: { prefecture: 山口県, label: 萩市・菊ヶ浜 }
+summary: 菊ヶ浜の目の前に建つ、はぎ温泉の温泉旅館。日本海を望む露天風呂付客室が15室あり、夕日や波音を眺めながら湯に浸かれる。足湯テラスや貸切風呂、萩の旬の食材を使った会席料理も楽しめ、海辺でゆっくり過ごす滞在に向いている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DU-EC-dCUH-/"
+  author: "@k.fujiyan"
+maps_url: "https://www.google.com/maps/search/?api=1&query=宵待ちの宿+萩一輪+萩市堀内482-2"
+maps_cid: "8888260709946019686"
+maps_place_id: "ChIJC5uHaGWvRDURZs9kDwZyWXs"
+featured: false
+status: active
+added_at: 2026-12-20
+
+official:
+  instagram: "@hagiichirin"
+  instagram_url: "https://www.instagram.com/hagiichirin/"
+  website: "https://www.hagi-ichirin.co.jp/"
+  website_label: 公式サイト
+
+highlights: ["15室の露天風呂付客室", 日本海を望む足湯テラス, 萩の旬を味わう会席料理, 貸切風呂・貸切サウナ, ウェルカムドリンクと無料サービス]
+
+related_posts:
+  captured_at: 2026-12-20
+  found_count: 40
+  items:
+    - { post_url: "https://www.instagram.com/p/DEzNlVaCvj8/", author: "@hagiichirin", posted_at: 2025-01-14, likes: 85, note: "公式による夕暮れの足湯テラスの紹介" }
+    - { post_url: "https://www.instagram.com/p/DU-EC-dCUH-/", author: "@k.fujiyan", posted_at: 2026-02-20, likes: 48, note: "テラス付き露天風呂や足湯、無料サービスを楽しんだ宿泊記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DXQmj0_k_Ro/", author: "@hagiichirin", posted_at: 2026-04-18, likes: 45, note: "公式による館内でゆっくり過ごす日の過ごし方紹介" }
+    - { post_url: "https://www.instagram.com/p/DPaDvL8AUXy/", author: "@kazuchi.ogawa", posted_at: 2025-10-05, likes: 28, note: "夫婦での山口旅行で宿泊した際の足湯や館内の記録" }
+    - { post_url: "https://www.instagram.com/reel/DgubEavMXv7/", author: "@hagiichirin", posted_at: 2026-12-09, likes: 28, note: "公式による1泊2日の滞在イメージ動画" }
+    - { post_url: "https://www.instagram.com/p/Dd-2nhxkwuN/", author: "@hitotsu_hitotsu", posted_at: 2026-10-02, likes: 26, note: "オーシャンビューの客室に泊まった記録" }
+    - { post_url: "https://www.instagram.com/p/DPBGKnhk15i/", author: "@reiko__de__reiko", posted_at: 2025-09-25, likes: 26, note: "海を眺める足湯のひととき" }
+    - { post_url: "https://www.instagram.com/reel/DSV71Jtk6Eh/", author: "@pinkrosedeco328", posted_at: 2025-12-17, likes: 11, note: "冬の海を見ながら足湯とドリンクを楽しんだ宿泊記録" }
+    - { post_url: "https://www.instagram.com/p/DfPAnRNk4ci/", author: "@miumarch", posted_at: 2026-11-02, note: "会席料理と貸切露天風呂、海辺の足湯を楽しんだ宿泊記録（いいね数非公開のため末尾）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-20
+  note: "Google Maps MCP resolve_names「萩一輪 萩市」「宵待ちの宿萩一輪」ともHIGHで同一place_id、search_placesで名称・住所（萩市堀内482-2）・電話・公式サイト一致、CID取得。住所に菊ヶ浜を含む照会はMEDIUMで別IDを返したため採用せず、HIGH照会とsearch_placesで一致したIDを記録。公式サイト現行公開、公式Instagram直近投稿2026-12-09で営業継続を確認、休業・閉館情報なし。出典は第三者の宿泊投稿で単独主役、位置タグも宵待ちの宿萩一輪。採用投稿は全件投稿URL直接照会で著者・日付・いいね数確認（非公開1件は省略・末尾）"

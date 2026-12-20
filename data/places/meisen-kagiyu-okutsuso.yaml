@@ -1,0 +1,47 @@
+slug: meisen-kagiyu-okutsuso
+name: 名泉鍵湯 奥津荘
+kind: stay
+tags: [温泉旅館, 奥津温泉, 足元湧出, 源泉かけ流し, 登録有形文化財, 日帰り入浴]
+area: { prefecture: 岡山県, label: 鏡野町・奥津温泉 }
+summary: 鏡野町・奥津温泉に立つ、1927年創業の木造旅館で、建物は国の登録有形文化財。浴槽の底から源泉が湧き出す足元湧出の湯が名物で、座って浸かる鍵湯と、深い湯船に立って入る立湯がある。貸切風呂や日帰り入浴もあり、吉井川沿いの静かな温泉街で歴史ある湯殿を味わえる宿。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DWjMUWHE8OQ/"
+  author: "@hatabo_toyama"
+maps_url: "https://www.google.com/maps/search/?api=1&query=名泉鍵湯+奥津荘+岡山県苫田郡鏡野町奥津48"
+maps_cid: "4049467107879573124"
+maps_place_id: "ChIJRVjH5-3SVTURhFbKLuGYMjg"
+featured: false
+status: active
+added_at: 2026-12-20
+
+official:
+  instagram: "@okutsuso"
+  instagram_url: "https://www.instagram.com/okutsuso/"
+  website: "https://okutsuso.com/"
+  website_label: 公式サイト
+
+highlights: [足元から湧き出す源泉かけ流しの湯, 鍵湯と立湯, ステンドグラスとタイルの貸切風呂, 登録有形文化財の木造建築, 棟方志功ゆかりの館内展示, 日帰り入浴]
+
+notices:
+  - { date: "2026-12-20", text: "公式Instagramの2026年9月13日投稿によると、宿泊は原則12歳以上が対象。2027年3月からは、子どもの長期休暇中に限り、3歳以上・対象客室限定で子連れの予約を受け付ける予定で、対象期間外は従来通り12歳以上とされている。予約前に公式サイトで最新条件を確認すること" }
+
+related_posts:
+  captured_at: 2026-12-20
+  found_count: 30
+  items:
+    - { post_url: "https://www.instagram.com/p/DWjMUWHE8OQ/", author: "@hatabo_toyama", posted_at: 2026-03-31, likes: 410, note: "貸切風呂と立湯を中心に、宿泊で湯を満喫した記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Dg7RwgNkpK4/", author: "@tsunanoyu", posted_at: 2026-12-14, likes: 370, note: "鍵湯の熱めの湯と湯量の迫力を伝える直近の訪問記録" }
+    - { post_url: "https://www.instagram.com/p/DZaBZxVEmqx/", author: "@onsen8732", posted_at: 2026-06-10, likes: 263, note: "足元湧出の湯と渋い建物の佇まいを紹介" }
+    - { post_url: "https://www.instagram.com/p/DX3F-QyER27/", author: "@yukiya_onsen_snow", posted_at: 2026-05-03, likes: 141, note: "深さのある立湯と有形文化財の宿を詳しく紹介" }
+    - { post_url: "https://www.instagram.com/p/Db2VxebiTbx/", author: "@moon_hotsprings_onstagram", posted_at: 2026-08-10, likes: 116, note: "立ち寄り入浴で熱めの湯と館内の雰囲気を体験した記録" }
+    - { post_url: "https://www.instagram.com/p/DWOeFuOFC2W/", author: "@onsennosusume", posted_at: 2026-03-23, likes: 108, note: "住所付きで貸切風呂の泉の湯とステンドグラスを紹介" }
+    - { post_url: "https://www.instagram.com/p/DfoLl9ykxgo/", author: "@atsuko31229", posted_at: 2026-11-12, likes: 78, note: "木造建築と鍵湯・立湯、客室風呂まで巡る宿泊記録" }
+    - { post_url: "https://www.instagram.com/p/DQWNwUaCV_Z/", author: "@onsen2ikou", posted_at: 2025-10-28, likes: 78, note: "鏡野町の鍵湯で知られる温泉旅館として外観と湯を紹介" }
+    - { post_url: "https://www.instagram.com/p/DgaD5IiErv8/", author: "@non1959", posted_at: 2026-12-01, likes: 72, note: "文化財の建築意匠と鍵湯の清らかな湯に感動した訪問記" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-20
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（岡山県苫田郡鏡野町奥津48）・公式サイト一致。出典・関連投稿はいずれも奥津荘が単独主役で、位置タグまたは本文で奥津温泉・奥津荘と特定でき、いいね数は投稿URL直接照会値。公式サイトは2026年11月22日付の最新情報まで更新されており、公式Instagramも現行で閉館情報なし。宿泊年齢条件の変更予定は公式Instagram投稿を根拠にnoticesへ記録"

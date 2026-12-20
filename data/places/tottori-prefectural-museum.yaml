@@ -1,0 +1,48 @@
+slug: tottori-prefectural-museum
+name: 鳥取県立博物館
+kind: spot
+tags: [博物館, 歴史, 自然史, 企画展, 鳥取城跡, 久松公園, 雨の日]
+area: { prefecture: 鳥取県, label: 鳥取市・東町（久松公園・鳥取城跡） }
+summary: 鳥取城跡と久松公園の一角にある県立博物館。鳥取の自然や歴史、民俗、美術工芸を扱う通常展示に加え、郷土ゆかりの人物や資料を掘り下げる企画展、学芸員によるギャラリートーク、関連イベントが開かれる。城跡散策と合わせて立ち寄れる、鳥取の成り立ちを知る拠点。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DfoDmLuGVdw/"
+  author: "@tottorimuseum"
+maps_url: "https://www.google.com/maps/search/?api=1&query=鳥取県立博物館+鳥取県鳥取市東町二丁目124番地"
+maps_cid: "10957883543004417475"
+maps_place_id: "ChIJgSbqB5uPVTURw43gZgY5Epg"
+featured: false
+status: active
+added_at: 2026-12-20
+
+official:
+  instagram: "@tottorimuseum"
+  instagram_url: "https://www.instagram.com/tottorimuseum/"
+  website: "https://www.pref.tottori.lg.jp/museum/"
+  website_label: 公式サイト
+
+highlights: [鳥取の自然・歴史・民俗・美術工芸の通常展示, 郷土資料を掘り下げる企画展, 学芸員によるギャラリートーク, 鳥取城跡・久松公園と合わせた散策, 企画展に連動した関連イベント]
+
+notices:
+  - { date: "2026-12-20", text: "通常展示室の一部（二ノ蔵「とっとりの歴史と民俗」、三ノ蔵「とっとりの藩と城」）は、LED照明改修工事等にともない2026年12月7日から2027年3月5日まで休室しています（公式サイトのお知らせで確認）。" }
+  - { date: "2026-12-20", text: "年末年始は2026年12月28日から2027年1月4日まで休館します（公式サイトの開館スケジュールで確認）。" }
+
+related_posts:
+  captured_at: 2026-12-20
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/p/DfoDmLuGVdw/", author: "@tottorimuseum", posted_at: 2026-11-12, likes: 51, note: "企画展会場を見学する中学生と学芸員の解説（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DfHIAWwGeAe/", author: "@tottorimuseum", posted_at: 2026-10-30, likes: 38, note: "名和長年とその一族を扱う企画展の開幕案内" }
+    - { post_url: "https://www.instagram.com/p/DfgZnSOEzuW/", author: "@tomoehamai", posted_at: 2026-11-09, likes: 35, note: "企画展の関連イベントとして久松公園で開かれたミニ後醍醐レースの実況記録" }
+    - { post_url: "https://www.instagram.com/p/DfJK3jtmcEi/", author: "@tottorimuseum", posted_at: 2026-10-31, likes: 26, note: "企画展の展示資料とギャラリートークの案内" }
+    - { post_url: "https://www.instagram.com/p/DfPVeJRgTx0/", author: "@tottorido", posted_at: 2026-11-02, likes: 18, note: "名和長年展を見学した来館記録" }
+    - { post_url: "https://www.instagram.com/p/DeoayPtCbH9/", author: "@tottorimuseum", posted_at: 2026-10-18, likes: 17, note: "企画展の開幕と文化の日のギャラリートーク案内" }
+    - { post_url: "https://www.instagram.com/p/DgJziSvyvqr/", author: "@tottorimuseum", posted_at: 2026-11-25, likes: 15, note: "12月・1月の講演会や講座などイベント情報" }
+    - { post_url: "https://www.instagram.com/p/Df57loauHae/", author: "@tottorimuseum", posted_at: 2026-11-19, likes: 13, note: "企画展のミニ講演会付きギャラリートーク案内" }
+    - { post_url: "https://www.instagram.com/p/DgL2t-LkyaZ/", author: "@weekend_museum_jp", posted_at: 2026-11-26, likes: 9, note: "博物館外観と企画展の会期・最終日の案内" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-20
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（鳥取市東町2丁目124）・公式サイト一致、place_idとcidは同一結果から取得。公式Instagram @tottorimuseum のプロフィール住所も鳥取市東町二丁目124番地で一致し、倉吉市の鳥取県立美術館とは切り分け。公式サイトは2026-12-18付お知らせまで更新され閉館情報なし。通常展示室一部休室（2026-12-07〜2027-03-05）と年末年始休館（2026-12-28〜2027-01-04）をnoticesに記録。採用投稿9件はいずれも当館が単独主役で、著者・いいね数は投稿URL直接照会値。まとめ投稿と県立美術館の投稿は除外"
