@@ -21,24 +21,25 @@ official:
   website: "https://r.goope.jp/dogcafe-rikumugi/"
   website_label: 公式サイト
 
-highlights: [室内ドッグラン, ハンバーグのランチセット, チーズケーキとパフェ, 愛犬と一緒に食事できるテラス]
+highlights: [室内ドッグラン, ハンバーグのランチセット, チーズケーキとパフェ, 愛犬と一緒に食事できるテラス, ノーズワーク教室やリサイクルマルシェなどのイベント]
 
 related_posts:
-  captured_at: 2026-12-15
-  found_count: 15
+  captured_at: 2026-12-21
+  found_count: 17
   items:
     - { post_url: "https://www.instagram.com/p/DZhP8-qGYSx/", author: "@uta.0102", posted_at: 2026-06-13, likes: 579, note: "チーズケーキとパフェ、ランチ、店内と屋外ドッグランを巡る紹介カルーセル（出典投稿）" }
     - { post_url: "https://www.instagram.com/reel/DQ8_vxKkmkJ/", author: "@rikutomugi", posted_at: 2025-11-12, likes: 167, note: "室内ドッグランのオープンを知らせる施設紹介動画" }
     - { post_url: "https://www.instagram.com/p/DewEgMHlO_U/", author: "@rikutomugi", posted_at: 2026-10-21, likes: 151, note: "室内ドッグランの継続を知らせる運営からのお知らせ" }
+    - { post_url: "https://www.instagram.com/reel/DIQ94YnzdyB/", author: "@rikutomugi", posted_at: 2025-04-10, likes: 147, note: "店内を巡るウォーキングツアーの公式リール" }
     - { post_url: "https://www.instagram.com/p/DGpWZVCSRtJ/", author: "@rikutomugi", posted_at: 2025-03-01, likes: 136, note: "1周年を記念する手作りの看板と店内の様子" }
+    - { post_url: "https://www.instagram.com/p/DKExgMKyY8Q/", author: "@rikutomugi", posted_at: 2025-05-25, likes: 88, note: "雨の日の室内ドッグミートアップの様子" }
     - { post_url: "https://www.instagram.com/p/Ddr4WQZkmCj/", author: "@teru.teru_bk", posted_at: 2026-09-24, likes: 87, note: "バイクと店の看板、店内での食事を紹介する訪問記録" }
     - { post_url: "https://www.instagram.com/p/DHbFfnQyBWq/", author: "@rikutomugi", posted_at: 2025-03-20, likes: 76, note: "コラボイベントの案内とカフェの様子" }
+    - { post_url: "https://www.instagram.com/p/DgKcQ2_kqT0/", author: "@rikutomugi", posted_at: 2026-11-25, likes: 75, note: "犬のおやつワークショップの振り返り" }
     - { post_url: "https://www.instagram.com/p/DT1Y9RskqNC/", author: "@rikutomugi", posted_at: 2026-01-23, likes: 60, note: "雪の日の木造の外観と営業のお知らせ" }
-    - { post_url: "https://www.instagram.com/p/DfW-uXqFBM7/", author: "@rikutomugi", posted_at: 2026-11-05, likes: 57, note: "看板犬の写真を集めたお店からの投稿" }
-    - { post_url: "https://www.instagram.com/p/DNNSA1wPOXP/", author: "@hairs_slash", posted_at: 2025-08-11, likes: 49, note: "愛犬のドッグカフェデビューとして店内を紹介" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-23
+  checked_at: 2026-12-21
   note: "Googleマップの店舗情報（三朝町大柿590、営業中）と公式プロフィールの住所が一致。2026-11-23再確認では公式サイトが営業中表示（木〜日 11:00〜16:00、月〜水定休）。ただし2026年11月の公式IG投稿有無は今回確認できず"

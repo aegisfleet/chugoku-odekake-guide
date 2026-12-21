@@ -3,7 +3,7 @@ name: Holland Village Cafe Onomichi（ホーランドビレッジカフェ尾道
 kind: shop
 tags: [カフェ, オーガニック, 無添加]
 area: { prefecture: 広島県, label: 尾道市・西久保町 }
-summary: 築120年の古民家を改装した、尾道の丘の上のオーガニックカフェ。尾道近郊のオーガニック野菜を中心に、世界各地の料理を無添加で再構築したランチやスイーツが楽しめる。木の温もりを残したモダンな店内と、庭を望む席が落ち着いた時間を演出する。2026年3月にオープンした。
+summary: 築120年の古民家を改装した、尾道の丘の上のオーガニックカフェ。尾道近郊のオーガニック野菜を中心に、世界各地の料理を無添加で再構築したランチやスイーツが楽しめる。木の温もりを残したモダンな店内と、庭を望む席が落ち着いた時間を演出する。2026年3月にオープンし、ディナーは予約制。
 source:
   platform: instagram
   post_url: "https://www.instagram.com/reel/Dfqmmz-vMfo/"
@@ -25,14 +25,16 @@ highlights: [築120年の古民家を改装した店内, 尾道近郊のオー�
 
 related_posts:
   captured_at: 2026-11-25
-  found_count: 3
+  found_count: 19
   items:
-    - { post_url: "https://www.instagram.com/p/DYnY09GkzxE/", author: "@harajin.onojin", posted_at: 2026-05-21, likes: 430, note: "ハンバーグやビリヤニ、キャロットケーキなど料理と店内を11枚で紹介" }
-    - { post_url: "https://www.instagram.com/reel/Dfqmmz-vMfo/", author: "@hollandvillage_namina", posted_at: 2026-11-13, likes: 32, note: "丘の上の隠れ家カフェとしてサラダとパスタ、アイスを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DZjuGESRQui/", author: "@makikokawamura_", posted_at: 2026-06-14, likes: 2450, note: "ケールサラダやラムのビリヤニなど必食メニューの紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DVI9LrJkgkL/", author: "@hollandvillagecafe_onomichi", posted_at: 2026-02-24, likes: 1287, note: "公式投稿の2026年3月5日オープン告知" }
+    - { post_url: "https://www.instagram.com/p/DYnY09GkzxE/", author: "@harajin.onojin", posted_at: 2026-05-21, likes: 425, note: "ハンバーグやビリヤニ、キャロットケーキなど料理と店内を11枚で紹介" }
+    - { post_url: "https://www.instagram.com/reel/Dfqmmz-vMfo/", author: "@hollandvillage_namina", posted_at: 2026-11-13, likes: 33, note: "丘の上の隠れ家カフェとしてサラダとパスタ、アイスを紹介するリール（出典投稿）" }
     - { post_url: "https://www.instagram.com/p/DfeYqdpnVkc/", author: "@hollandvillagecafe_onomichi", posted_at: 2026-11-08, likes: 21, note: "11月の営業カレンダーを知らせる公式投稿" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-25
+  checked_at: 2026-12-21
   note: "Googleマップのピン（place_id 990751937267276、営業中）と住所（尾道市西久保町27-2）をplaces CLIで確認。2026年3月5日オープン（地元メディア・foods-chの記事で確認）。公式Instagram @hollandvillagecafe_onomichi が2026-11-08に11月の営業カレンダーを投稿しており営業中。既存のLOG（log-onomichi）とは名称・住所が異なる別施設であることを確認"

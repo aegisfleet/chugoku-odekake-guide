@@ -19,10 +19,12 @@ highlights: [宍道湖を望む窓辺の席, ツタの絡まる洋館風の外�
 
 related_posts:
   captured_at: 2026-11-25
-  found_count: 10
+  found_count: 24
   items:
-    - { post_url: "https://www.instagram.com/reel/DYZMvtiy1QO/", author: "@nana.media0330", posted_at: 2026-05-16, likes: 5200, note: "湖畔の席での食事を紹介するリール（出典投稿）" }
-    - { post_url: "https://www.instagram.com/p/DDQXqemTxmp/", author: "@maiko.mama", posted_at: 2024-12-06, likes: 650, note: "湖を眺めながらの食事を紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DYZMvtiy1QO/", author: "@nana.media0330", posted_at: 2026-05-16, likes: 5236, note: "湖畔の席での食事を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DQjJsOpEXjU/", author: "@ryoukun_sato", posted_at: 2025-11-02, likes: 1087, note: "宍道湖北岸の赤レンガ喫茶店ツアー" }
+    - { post_url: "https://www.instagram.com/reel/DFr2X6uhNOq/", author: "@shimane_gourmet98", posted_at: 2025-02-05, likes: 684, note: "島根グルメ紹介の湖北店リール" }
+    - { post_url: "https://www.instagram.com/p/DDQXqemTxmp/", author: "@maiko.mama", posted_at: 2024-12-06, likes: 648, note: "湖を眺めながらの食事を紹介するカルーセル" }
     - { post_url: "https://www.instagram.com/p/DTW1-wqkaDN/", author: "@yoshiecoffee", posted_at: 2026-01-11, likes: 63, note: "レンガ造りの外観と店内を紹介するカルーセル" }
     - { post_url: "https://www.instagram.com/reel/Ddn6ib1v9WQ/", author: "@luv.shimane", posted_at: 2026-09-23, likes: 52, note: "湖畔の席での食事を紹介するリール" }
     - { post_url: "https://www.instagram.com/reel/DXRnfZGp_hI/", author: "@yucac.co", posted_at: 2026-04-18, likes: 43, note: "赤レンガのレトロな喫茶店として紹介するリール" }
@@ -33,5 +35,5 @@ related_posts:
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-25
+  checked_at: 2026-12-21
   note: "Googleマップのピン（place_id 1000575443972451、名称「珈琲館」、松江市、閉店でないこと）をplaces CLIで確認。座標（北緯35.4701、東経133.0289）は宍道湖北岸の浜佐田町付近と一致。住所（松江市浜佐田町1044-1）はまっぷるウェブで確認。全国チェーンの珈琲館とは別会社（地元の有限会社珈琲館）の店舗で、千葉県我孫子市との混同にも注意。2025-12-21の訪問投稿でも営業継続を確認"

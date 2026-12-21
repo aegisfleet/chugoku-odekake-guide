@@ -24,24 +24,25 @@ official:
 highlights: [白バラ牛乳のソフトクリーム, 牛乳パック型のフォトスポット, 白バラブランドの公式ショップ, テイクアウト専門店「DAISEN MILK」, 牧場の向こうに望む大山]
 
 notices:
-  - { date: "2026-11-25", text: "12月から3月上旬は冬季休業の予定。訪問前に公式サイトで営業カレンダーを確認すること" }
+  - { date: "2026-12-21", text: "2026年12月6日で今シーズンの営業を終了し、冬季休業中です。来シーズンは2027年3月中旬ごろオープン予定で、休業中は改修工事のため敷地内への立ち入りもできません（公式Instagramの案内）。" }
 
 related_posts:
   captured_at: 2026-11-25
   found_count: 31
   items:
-    - { post_url: "https://www.instagram.com/reel/DZjyNIgBeJg/", author: "@tottori_trip_", posted_at: 2026-06-14, likes: 2100, note: "リニューアル後の施設を紹介するリール（出典投稿）" }
-    - { post_url: "https://www.instagram.com/p/DXZNNy_iS79/", author: "@bike.ojisan", posted_at: 2026-04-21, likes: 1700, note: "リニューアルオープン直後の訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DZjyNIgBeJg/", author: "@tottori_trip_", posted_at: 2026-06-14, likes: 2127, note: "リニューアル後の施設を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DXZNNy_iS79/", author: "@bike.ojisan", posted_at: 2026-04-21, likes: 1677, note: "リニューアルオープン直後の訪問カルーセル" }
     - { post_url: "https://www.instagram.com/p/DY4O_OFgdLX/", author: "@yamane_chika", posted_at: 2026-05-28, likes: 1500, note: "牛乳パック型フォトスポットでの訪問カルーセル" }
-    - { post_url: "https://www.instagram.com/reel/DbMRfXBhlkS/", author: "@iemoto7", posted_at: 2026-07-24, likes: 1400, note: "ソフトクリームとオムライスを紹介するリール" }
-    - { post_url: "https://www.instagram.com/p/DYT97E1iRD7/", author: "@daisen.milknosato", posted_at: 2026-05-14, likes: 1100, note: "大山まきば祭の公式告知フライヤー" }
-    - { post_url: "https://www.instagram.com/reel/DYb4-hjx5WF/", author: "@yukaritanaka220", posted_at: 2026-05-17, likes: 880, note: "館内を巡るリニューアル紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DbMRfXBhlkS/", author: "@iemoto7", posted_at: 2026-07-24, likes: 1368, note: "ソフトクリームとオムライスを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DeaRmu-FGIn/", author: "@douminfufu", posted_at: 2026-10-13, likes: 1262, note: "大山と白バラソフトクリームの訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DYT97E1iRD7/", author: "@daisen.milknosato", posted_at: 2026-05-14, likes: 1059, note: "大山まきば祭の公式告知フライヤー" }
+    - { post_url: "https://www.instagram.com/p/DgoadaUoMNq/", author: "@daisen.milknosato", posted_at: 2026-12-07, likes: 935, note: "公式投稿の今シーズン営業終了・冬季休業のお知らせ" }
+    - { post_url: "https://www.instagram.com/reel/DYb4-hjx5WF/", author: "@yukaritanaka220", posted_at: 2026-05-17, likes: 881, note: "館内を巡るリニューアル紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DXl4xTxjwbF/", author: "@otona.tottori.japan", posted_at: 2026-04-26, likes: 652, note: "リニューアル後の訪問リール" }
     - { post_url: "https://www.instagram.com/p/DNjfOXiTVhy/", author: "@mimikiki427", posted_at: 2025-08-19, likes: 540, note: "大山を背景にした訪問カルーセル" }
-    - { post_url: "https://www.instagram.com/p/DYV_R2gjB_V/", author: "@tj_lazuda", posted_at: 2026-05-15, likes: 470, note: "大山ライスを紹介する訪問カルーセル" }
-    - { post_url: "https://www.instagram.com/p/Dc2oa1hEZhK/", author: "@okamekamekameokamenatto", posted_at: 2026-09-04, likes: 430, note: "鳥取・島根旅の写真まとめカルーセル" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-25
+  checked_at: 2026-12-21
   note: "Googleマップのピン（place_id 614355260124885、閉店でないこと）と住所（伯耆町小林水無原2-11、郵便番号689-4101）をplaces CLIで確認。2026年4月18日のリニューアルオープンはBSS山陰放送・日本海テレビ・公式Instagramで確認。2026年10月12日の訪問記事でも営業中。冬季休業（12月〜3月上旬）はTORiTABEと訪問記事で確認しnoticesに記載"

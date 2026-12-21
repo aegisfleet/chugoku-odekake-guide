@@ -3,7 +3,7 @@ name: 花と光のページェント（広島市植物公園・夜間開園）
 kind: event
 tags: [イルミネーション, 夜間開園, 植物園, クリスマス, コンサート]
 area: { prefecture: 広島県, label: 広島市佐伯区・倉重 }
-summary: 広島市植物公園が開園50周年を迎えた2026年に開く、土曜だけの夜間開園イベント。開催は11月21日・28日、12月5日・12日・19日の全5日間で、20時まで開園する（入園は19時30分まで）。色が変わるハートのトンネルを囲む光の花畑や、7年ぶりに復活した直径約3メートルの巨大リース、夜の展示温室、冬のコンサートが楽しめる。
+summary: 広島市植物公園が開園50周年を迎えた2026年に開いた、土曜だけの夜間開園イベント。開催は11月21日・28日、12月5日・12日・19日の全5日間で、20時まで開園した（入園は19時30分まで）。色が変わるハートのトンネルを囲む光の花畑や、7年ぶりに復活した直径約3メートルの巨大リース、夜の展示温室、冬のコンサートが楽しめた。
 source:
   platform: instagram
   post_url: "https://www.instagram.com/reel/DgCZA-LRGVY/"
@@ -30,24 +30,25 @@ highlights:
   - 冬のコンサート
 
 notices:
-  - { date: "2026-12-11", text: "開催は期間中の土曜のみ全5日間（2026年11月21日・28日、12月5日・12日・19日）で、毎日開催ではない。広島市広報紙（令和8年11月15日号）で確認。入園は19時30分まで。" }
+  - { date: "2026-12-21", text: "2026年の開催は12月19日で終了しました。翌年度の開催情報は未発表です。" }
 
 related_posts:
-  captured_at: 2026-12-11
-  found_count: 19
+  captured_at: 2026-12-21
+  found_count: 23
   items:
-    - { post_url: "https://www.instagram.com/reel/DgCZA-LRGVY/", author: "@ittabi_plus_chushikoku", posted_at: 2026-11-22, likes: 3292, note: "住所と全5日の開催日を明記し、園内を巡る紹介リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DgCZA-LRGVY/", author: "@ittabi_plus_chushikoku", posted_at: 2026-11-22, likes: 3374, note: "住所と全5日の開催日を明記し、園内を巡る紹介リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DhJ9fZvg5-u/", author: "@m.kyo2595", posted_at: 2026-12-20, likes: 237, note: "最終日の光り輝く花畑を歩く記録リール" }
+    - { post_url: "https://www.instagram.com/p/DhFfQ-6hCrM/", author: "@hiroshimabotanicalgarden", posted_at: 2026-12-18, likes: 127, note: "公式投稿の最終日案内" }
+    - { post_url: "https://www.instagram.com/reel/DgFe2dnySOB/", author: "@tokorinrin25", posted_at: 2026-11-23, likes: 71, note: "初日のハートのトンネルと夜の温室" }
     - { post_url: "https://www.instagram.com/reel/DgakHXOTPvK/", author: "@nontonene0212", posted_at: 2026-12-01, likes: 31, note: "11月28日に訪れた夜の園内と温室の記録リール" }
     - { post_url: "https://www.instagram.com/p/DgCQkDyEcT5/", author: "@vivasaekiku", posted_at: 2026-11-22, likes: 31, note: "佐伯区の情報アカウントによる夜間開園開始の案内" }
-    - { post_url: "https://www.instagram.com/p/DgXNzbwIJN8/", author: "@rakuand_day", posted_at: 2026-11-30, likes: 18, note: "ハートのトンネルとツリーを撮った夜景写真" }
+    - { post_url: "https://www.instagram.com/p/DgXNzbwIJN8/", author: "@rakuand_day", posted_at: 2026-11-30, likes: 19, note: "ハートのトンネルとツリーを撮った夜景写真" }
     - { post_url: "https://www.instagram.com/p/DgOk-CXDxiR/", author: "@family_travelife", posted_at: 2026-11-27, likes: 13, note: "11月28日の夜間開園とコンサート、入園料の案内" }
     - { post_url: "https://www.instagram.com/p/DgV2o6yk4bI/", author: "@hiroshima.style", posted_at: 2026-11-29, likes: 12, note: "ハートのトンネルなど園内のライトアップ写真" }
     - { post_url: "https://www.instagram.com/p/DgmFGzKABVP/", author: "@daisushi839", posted_at: 2026-12-06, likes: 11, note: "12月5日の土曜夜間開園を訪れた記録" }
-    - { post_url: "https://www.instagram.com/p/Df-BmZYkyuu/", author: "@yukkuriizu", posted_at: 2026-11-20, likes: 6, note: "12月5日のコンサート出演告知と公式チラシ" }
-    - { post_url: "https://www.instagram.com/p/DfyDYKSI8fD/", author: "@puericantantes", posted_at: 2026-11-16, likes: 5, note: "11月21日のクリスマスコンサート出演告知" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-12-11
+  checked_at: 2026-12-21
   note: "開催期間・土曜のみ全5日は広島市広報紙令和8年11月15日号（市公式サイト）と出典投稿で一致。Mapsはresolve_names HIGH、search_placesで同一プレイスID・佐伯区倉重3丁目一致。いいね数は全件投稿URL直接照会値、posted_atはJST換算日。found_countはInstagram検索で確認できた本イベント関連投稿の下限。"
