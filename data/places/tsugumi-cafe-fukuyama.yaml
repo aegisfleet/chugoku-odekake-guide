@@ -1,0 +1,44 @@
+slug: tsugumi-cafe-fukuyama
+name: つぐみカフェ
+kind: shop
+tags: [カフェ, ランチ, せいろ蒸し, サイフォンコーヒー, 子連れ歓迎, お座敷]
+area: { prefecture: 広島県, label: 福山市・曙町 }
+summary: 福山市曙町の住宅街にある、野菜たっぷりのせいろ蒸しランチとサイフォンで淹れる珈琲が看板のカフェ。祖父母の営んだ喫茶店の思いを孫夫婦が受け継いで2025年5月に開店し、お座敷やキッズスペースもあって親子連れでも過ごしやすい。モーニングから夜まで使える落ち着いた一軒。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DRUHL2Ckzjv/"
+  author: "@chie_cafetime"
+maps_url: "https://www.google.com/maps/search/?api=1&query=つぐみカフェ+福山市曙町1-5-21"
+maps_cid: "11291855988648190264"
+maps_place_id: "ChIJJWK83WcRUTUROCE-4jG7tJw"
+featured: false
+status: active
+added_at: 2026-12-21
+
+official:
+  instagram: "@tugumi__cafe"
+  instagram_url: "https://www.instagram.com/tugumi__cafe/"
+  website: "https://tugumi293-cafe.com/"
+  website_label: 公式サイト
+
+highlights: [野菜たっぷりのせいろ蒸しランチ, しゅうまいせいろ, サイフォン珈琲（つぐみブレンド）, お座敷・キッズスペース, ミックスジュース, モーニング営業]
+
+related_posts:
+  captured_at: 2026-12-21
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/DRUHL2Ckzjv/", author: "@chie_cafetime", posted_at: 2025-11-21, likes: 653, note: "子連れ歓迎の隠れ家カフェとして、せいろランチ・サイフォン珈琲・受け継いだ店の経緯を紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DZ4pp4PhhD-/", author: "@yu__toshi.s", posted_at: 2026-06-22, likes: 422, note: "限定の梅おろし豚しゃぶせいろ等の来店リール、住所明記" }
+    - { post_url: "https://www.instagram.com/reel/DhC-9zoJNZz/", author: "@misa.cafe_fukuyama", posted_at: 2026-12-17, likes: 154, note: "直近の来店リール。しゅうまいせいろ蒸しランチとサイフォン珈琲、住所明記" }
+    - { post_url: "https://www.instagram.com/reel/DZWxS5kSwy9/", author: "@tugumi__cafe", posted_at: 2026-06-09, likes: 119, note: "公式。店を継いだ思いを語る紹介リール、住所明記" }
+    - { post_url: "https://www.instagram.com/p/DWkOmTCE7QU/", author: "@keiripo", posted_at: 2026-04-01, likes: 106, note: "地元経済誌がオーナー夫妻インタビュー掲載を告知" }
+    - { post_url: "https://www.instagram.com/p/DOFYLUMCWK7/", author: "@winkhiroshima", posted_at: 2025-09-02, likes: 83, note: "タウン誌の新店紹介。せいろ蒸しランチの内容と住所を掲載" }
+    - { post_url: "https://www.instagram.com/p/DfJZhxZnXZH/", author: "@tugumi__cafe", posted_at: 2026-10-31, likes: 77, note: "公式。11月からのしゅうまいせいろ新メニューを告知" }
+    - { post_url: "https://www.instagram.com/reel/DgPHIgxSX1r/", author: "@tugumi__cafe", posted_at: 2026-11-27, likes: 70, note: "公式。お座敷・親子連れ歓迎とせいろ・サイフォン珈琲の案内リール" }
+    - { post_url: "https://www.instagram.com/p/DN5Kc20gP6J/", author: "@yu___.na__", posted_at: 2025-08-28, note: "2025年5月オープンの新店紹介。せいろランチとキッズスペース、住所・公式アカウント明記（いいね非公開）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-21
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（福山市曙町1-5-21 興南マンション101）一致。公式プロフィール・複数投稿とも住所一致し同名別店と区別。2026-12-17第三者来店投稿と2026-11-27公式投稿で営業継続確認。採用投稿は単独主役、いいね数は投稿URL直接照会値（非公開1件は数値省略・末尾）"

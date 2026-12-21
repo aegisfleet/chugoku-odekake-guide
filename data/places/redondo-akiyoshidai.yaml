@@ -1,0 +1,47 @@
+slug: redondo-akiyoshidai
+name: レドンド秋吉台
+kind: stay
+tags: [グランピング, ドームテント, 光のアート, 子連れ]
+area: { prefecture: 山口県, label: 美祢市・秋芳町 }
+summary: 秋芳洞に近い丘の上に建つ、6棟限定のドームテント型グランピング施設。夜は約100mの森全体を彩るライトアップ「光と森の宴」と蓄光石の演出が楽しめ、夕食は山口県産食材を使った手ぶらBBQ。無料レンタル品が充実し、薪割りや焼きマシュマロなどの体験もできる。2022年8月オープン。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DZUVs3XpVVS/"
+  author: "@riri_mama27"
+maps_url: "https://www.google.com/maps/search/?api=1&query=レドンド秋吉台+美祢市秋芳町秋吉3186"
+maps_cid: "18268638149465253252"
+maps_place_id: "ChIJeyyFROqfRDURhKUGBZs9h_0"
+featured: false
+status: active
+added_at: 2026-12-21
+
+official:
+  instagram: "@redondo_akiyoshi"
+  instagram_url: "https://www.instagram.com/redondo_akiyoshi/"
+  website: "https://www.redondo.jp/"
+  website_label: 公式サイト
+
+highlights: [光と森の宴ライトアップ, 山口県産食材のBBQ, ドームテント6棟, 無料レンタル充実, 薪割り体験, 満天の星空]
+
+notices:
+  - { date: "2026-12-21", text: "冬はスタッドレスタイヤの装着が公式Instagramで推奨されています。行かれる前に公式サイトで最新情報をご確認ください。" }
+
+related_posts:
+  captured_at: 2026-12-21
+  found_count: 24
+  items:
+    - { post_url: "https://www.instagram.com/reel/DZUVs3XpVVS/", author: "@riri_mama27", posted_at: 2026-06-08, likes: 999, note: "子連れ家族の宿泊リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DZHatDuSrOW/", author: "@okubo07_14", posted_at: 2026-06-03, likes: 588, note: "初グランピングの宿泊リール、住所明記" }
+    - { post_url: "https://www.instagram.com/reel/DIlUU7OzW_f/", author: "@miya0151", posted_at: 2025-04-18, likes: 323, note: "ドームテントと県産食材BBQ、ライトアップの宿泊リール" }
+    - { post_url: "https://www.instagram.com/reel/DYPBFQYPB4a/", author: "@h.i.hiroko", posted_at: 2026-05-12, likes: 264, note: "光のアートと星空、手ぶらBBQを紹介" }
+    - { post_url: "https://www.instagram.com/reel/Ddd2qvghbkt/", author: "@i8.nishinihon", posted_at: 2026-09-19, likes: 205, note: "夜のライトアップを主役にした紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DXVurd5gVfy/", author: "@gesshi_ruisan", posted_at: 2026-04-20, likes: 175, note: "イルミネーションと県産BBQ、薪割り体験の宿泊リール" }
+    - { post_url: "https://www.instagram.com/reel/DIztGfDz3EF/", author: "@hirosakimisa_jewelrytrunk", posted_at: 2025-04-24, likes: 134, note: "森ビューのドームとライトアップ" }
+    - { post_url: "https://www.instagram.com/reel/DN0TPJIUg9J/", author: "@rl__sq", posted_at: 2025-08-26, likes: 121, note: "夏の宿泊リール、薪割り・星空・朝食を紹介" }
+    - { post_url: "https://www.instagram.com/reel/Dfm2K2JTk6b/", author: "@__snown", posted_at: 2026-11-12, likes: 95, note: "家族の静かな滞在リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-21
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（美祢市秋芳町秋吉3186）・公式URL一致。既掲載の秋吉台・秋芳洞とは別施設。公式Instagram最新投稿2026-12-13等で営業継続確認。住所表記が誤った投稿は関連から除外。いいね数は直接照会値"

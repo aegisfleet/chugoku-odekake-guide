@@ -1,0 +1,46 @@
+slug: yamabikokan-tottori
+name: 鳥取市歴史博物館（やまびこ館）
+kind: activity
+tags: [博物館, 歴史, 企画展, ワークショップ, 樗谿公園, 雨の日]
+area: { prefecture: 鳥取県, label: 鳥取市・上町（樗谿公園そば） }
+summary: 樗谿公園のそばにある鳥取市の歴史博物館。古代から現代までの鳥取の歴史や文化を紹介する常設展示に加え、郷土資料や文化財を掘り下げる特別・企画展、講座やワークショップ、親子向けの鉄道イベントなどが開かれる。隣接する鳥取東照宮や樗谿公園の散策と合わせて立ち寄れる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DMhRo2GTKfx/"
+  author: "@yamamoto_takaco"
+maps_url: "https://www.google.com/maps/search/?api=1&query=鳥取市歴史博物館+やまびこ館+鳥取市上町88"
+maps_cid: "8080083362859690269"
+maps_place_id: "ChIJd_HfO4mPVTURHanLJgI5InA"
+featured: false
+status: active
+added_at: 2026-12-21
+
+official:
+  website: "https://www.tbz.or.jp/yamabikokan/"
+  website_label: 公式サイト
+
+highlights: [古代から現代までの鳥取の歴史・文化の常設展示, 郷土資料・文化財を扱う特別・企画展, おうちだにアカデミーやワークショップ, 新春の鉄道イベント, 樗谿公園・鳥取東照宮と合わせた散策]
+
+notices:
+  - { date: "2026-12-21", text: "年末年始は2026年12月28日から2027年1月4日まで休館し、1月5日から通常通り開館します（公式サイト2026-12-20発表）。" }
+  - { date: "2026-12-21", text: "2027年1月9日から17日まで、新春イベント「やまびこ館へGO！！ 鉄道の世界にいらっしゃい2027」が開催されます（公式サイトで確認）。" }
+
+related_posts:
+  captured_at: 2026-12-21
+  found_count: 32
+  items:
+    - { post_url: "https://www.instagram.com/p/DMhRo2GTKfx/", author: "@yamamoto_takaco", posted_at: 2025-07-25, likes: 552, note: "開館25周年記念写真展の訪問紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DTME7c8igMi/", author: "@tottorizumu", posted_at: 2026-01-07, likes: 174, note: "新春鉄道イベントと巨大鉄道模型ジオラマの紹介" }
+    - { post_url: "https://www.instagram.com/p/DLc0VD_z_3q/", author: "@gontakun0513", posted_at: 2025-06-29, likes: 102, note: "鳥取市展受賞作品と尾崎放哉関連展示の訪問記録" }
+    - { post_url: "https://www.instagram.com/p/DdrDiBXFL73/", author: "@chikuwabu_oden", posted_at: 2026-09-24, likes: 69, note: "陶棺・因幡型円筒埴輪など考古資料の常設展示紹介" }
+    - { post_url: "https://www.instagram.com/p/DGFSTRGJnXw/", author: "@inaba_ubejinja", posted_at: 2025-02-15, likes: 60, note: "国府展の開催と宇倍神社の宝物展示の案内" }
+    - { post_url: "https://www.instagram.com/p/DeBC1YomKPA/", author: "@usamimi_gram", posted_at: 2026-10-03, likes: 54, note: "秋の特別展・共催展の紹介" }
+    - { post_url: "https://www.instagram.com/p/DQQW4TREvps/", author: "@signal_craft", posted_at: 2025-10-26, likes: 53, note: "常設展示で鳥取の成り立ちや麒麟獅子映像を見た訪問記録" }
+    - { post_url: "https://www.instagram.com/reel/DYLZnOvvTlL/", author: "@mayor_tottori", posted_at: 2026-05-11, likes: 47, note: "入館者80万人達成セレモニーのリール" }
+    - { post_url: "https://www.instagram.com/reel/DMpeZ-LzX8c/", author: "@naoko_0120", posted_at: 2025-07-28, note: "写真展を観覧し夏のおでかけ先として紹介するリール（いいね取得不可）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-21
+  note: "Google Maps MCP resolve_namesはMEDIUMだがsearch_placesで名称・住所（鳥取市上町88）・公式サイト一致しplace_idも同一。鳥取市公式ページの正式名・愛称・所在地とも一致。公式サイト2026-12-20付お知らせで年末年始休館と2027年1月新春イベントを案内し閉館ではない。採用投稿は単独主役、いいね数は直接照会値（取得不可1件は省略・末尾）。公式Instagramはリンク未確認のため記録しない"

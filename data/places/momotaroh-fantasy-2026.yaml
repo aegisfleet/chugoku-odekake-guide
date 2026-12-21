@@ -1,0 +1,46 @@
+slug: momotaroh-fantasy-2026
+name: おかやま桃太郎まつり MOMOTAROH FANTASY 2026
+kind: event
+tags: [イルミネーション, クリスマス]
+area: { prefecture: 岡山県, label: 岡山市北区・JR岡山駅周辺 }
+summary: 1986年から続く、岡山の冬を代表するイルミネーション。第41回の2026年は「光あふれる、岡山の冬」をテーマに、JR岡山駅東口・西口広場から市役所筋、ハレまち通りまで約13万球のLEDが街を彩る。東口広場の高さ約10mのツリーとシャンパングラスを模した光のオブジェが目玉で、観覧は無料。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DgNBVsrkulZ/"
+  author: "@sugimoto_7198"
+maps_url: "https://www.google.com/maps/search/?api=1&query=岡山駅東口広場"
+maps_cid: "15858440090036877679"
+maps_place_id: "ChIJpbb8U0UHVDURbzl2gj1_FNw"
+featured: false
+status: active
+added_at: 2026-12-21
+period: { start: 2026-11-26, end: 2027-01-11 }
+
+official:
+  website: "https://okayama-momotaro-fes.jp/winter.html"
+  website_label: おかやま桃太郎まつり公式サイト
+
+highlights: ["約13万球のLEDが駅周辺から市役所筋・ハレまち通りまでを彩る", 東口広場の高さ約10mのシンボルツリー, シャンパングラスをイメージしたイルミネーション, "第41回・テーマは「光あふれる、岡山の冬」", 観覧無料で点灯は17時から22時]
+
+notices:
+  - { date: "2026-12-21", text: "公式サイトで期間中の混雑が予想されるため公共交通機関での来場が案内されています。" }
+
+related_posts:
+  captured_at: 2026-12-21
+  found_count: 12
+  items:
+    - { post_url: "https://www.instagram.com/p/Dgm760SoNbo/", author: "@wonderland_of_satoshi", posted_at: 2026-12-06, likes: 303, note: "駅前広場のツリーとシャンパングラスを巡るカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DgNBVsrkulZ/", author: "@sugimoto_7198", posted_at: 2026-11-26, likes: 212, note: "点灯初日に東口・西口から市役所筋、ハレまち通りまで巡ったカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DgPqfxrGmef/", author: "@love.with.wine", posted_at: 2026-11-27, likes: 69, note: "岡山駅前のツリーを中心にした夜景カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DhJ1bqqiu5U/", author: "@futabamobility", posted_at: 2026-12-20, likes: 21, note: "協賛看板と駅前イルミネーションを紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DhDHZFukmAf/", author: "@charlie_guadrifoglio", posted_at: 2026-12-17, likes: 21, note: "駅前広場のツリーを巡る夜景カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DgTfSL6k_1k/", author: "@oota.masataka", posted_at: 2026-11-29, likes: 21, note: "岡山駅東口広場の点灯式の様子" }
+    - { post_url: "https://www.instagram.com/p/DghUx2BEybl/", author: "@kurashiki_kko", posted_at: 2026-12-04, likes: 18, note: "駅前のツリーを複数角度から撮ったカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DgM-3G7JlpY/", author: "@okayama_kenminkyosai", posted_at: 2026-11-26, likes: 14, note: "駅前ツリーの夜景リール" }
+    - { post_url: "https://www.instagram.com/reel/DgNRTDSRVx3/", author: "@yamamotoyuji03", posted_at: 2026-11-26, likes: 3, note: "点灯初日の東口広場リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-21
+  note: "公式サイトと岡山市広報資料で期間2026-11-26〜2027-01-11・会場（岡山駅東口西口広場、市役所筋、ハレまち通り）一致。Google Maps MCP resolve_names HIGH、search_placesでJR岡山駅東口広場（駅元町1-1）一致。西川イルミ2026とは別会場別イベント。いいね数は直接照会値"

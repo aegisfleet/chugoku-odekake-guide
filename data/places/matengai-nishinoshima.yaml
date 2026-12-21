@@ -1,0 +1,47 @@
+slug: matengai-nishinoshima
+name: 摩天崖
+kind: spot
+tags: [絶景, 断崖, 国賀海岸, 放牧, 遊歩道, 夕陽]
+area: { prefecture: 島根県, label: 隠岐郡西ノ島町・国賀海岸 }
+summary: 西ノ島・国賀海岸の中心にそびえる海抜257mの海食崖で、日本有数の高さを誇る。崖上は牛馬が放牧される牧草地で、日本海と知夫里島を望む眺めと、通天橋へ下る国賀海岸遊歩道の起点として知られる。別府港から車で約25分、町営バスは通っていない。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DakInHAEjGH/"
+  author: "@shiho_zekkei"
+maps_url: "https://www.google.com/maps/search/?api=1&query=摩天崖+西ノ島町"
+maps_cid: "10064044169568726138"
+maps_place_id: "ChIJq84rW0faVzUReiz8wtmqqos"
+featured: false
+status: active
+added_at: 2026-12-21
+
+official:
+  instagram: "@oki_nishinoshima"
+  instagram_url: "https://www.instagram.com/oki_nishinoshima/"
+  website: "https://visit-okiislands.e-oki.net/spots/6059/"
+  website_label: 隠岐諸島公式観光ガイド
+
+highlights: [海抜257mの海食崖, 崖上の放牧地の牛馬, 国賀海岸遊歩道の起点, 知夫里島を望む眺望, 日本の夕陽百選]
+
+notices:
+  - { date: "2026-12-21", text: "町営バスは摩天崖まで行かず、最寄りバス停は国賀浜駐車場です。周辺に店・飲食店はなく、放牧の牛馬とは距離を取ってください（隠岐諸島公式観光ガイド）。" }
+
+related_posts:
+  captured_at: 2026-12-21
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/DakInHAEjGH/", author: "@shiho_zekkei", posted_at: 2026-07-09, likes: 2952, note: "257mの断崖と放牧馬を写したカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DaUPvZNlC9O/", author: "@tanakaofficial", posted_at: 2026-07-03, likes: 1663, note: "摩天崖で母馬と子馬を見守る様子を写したカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DYo8VuMk8uV/", author: "@agotabi_official", posted_at: 2026-05-22, likes: 1364, note: "断崖の縁に立つ旅写真カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DcsADw0q72i/", author: "@haru_natsu_huyu", posted_at: 2026-08-31, likes: 400, note: "西ノ島町・摩天崖の草原と海の1枚" }
+    - { post_url: "https://www.instagram.com/p/DcnBL9zkuDY/", author: "@hirotagu15101", posted_at: 2026-08-29, likes: 383, note: "標高257mからの眺望と遊歩道スタート地点" }
+    - { post_url: "https://www.instagram.com/reel/DOKqXoVibct/", author: "@tripjapan2024", posted_at: 2025-09-04, likes: 154, note: "崖と放牧の牛馬を紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DJUJoqVy5_t/", author: "@naoto.okugi", posted_at: 2025-05-06, likes: 113, note: "摩天崖と放牧牛のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DZrw4MFPwGl/", author: "@kappy_cycling", posted_at: 2026-06-17, likes: 40, note: "摩天崖の眺望1枚" }
+    - { post_url: "https://www.instagram.com/p/DIX-lrmzFaB/", author: "@michaeljpn", posted_at: 2025-04-13, likes: 38, note: "西ノ島町の摩天崖を写した1枚" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-21
+  note: "Google Maps MCP resolve_names HIGH、search_placesで摩天崖（西ノ島町）のplace_id一致、展望所・遊歩道の別ピンと区別。隠岐諸島公式観光ガイドで西ノ島町・国賀海岸・257mを確認し閉鎖記載なし。候補プールの隠岐の島町表記は誤りで西ノ島町が正。まとめ投稿は除外、いいね数は直接照会値"
