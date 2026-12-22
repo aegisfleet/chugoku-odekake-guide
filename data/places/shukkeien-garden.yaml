@@ -1,0 +1,47 @@
+slug: shukkeien-garden
+name: 縮景園
+kind: spot
+tags: [日本庭園, 名勝, 池泉回遊式庭園, 花, ライトアップ]
+area: { prefecture: 広島県, label: 広島市中区・上幟町 }
+summary: 広島市中心部にある池泉回遊式の大名庭園で、池や島、茶屋を巡りながら四季の花木を楽しめる。梅やアジサイ、紅葉など季節ごとに表情が変わり、隣接する広島県立美術館とあわせて訪れる人も多い。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/Dc3A9triAQs/"
+  author: "@hiroshima_city_official"
+maps_url: "https://www.google.com/maps/search/?api=1&query=縮景園+広島市中区上幟町2-11"
+maps_cid: "15529573244945129955"
+maps_place_id: "ChIJAfBmWKmYWjUR42FdSpYghNc"
+featured: false
+status: active
+added_at: 2026-12-22
+
+official:
+  instagram: "@hiroshima_pref_art_museum"
+  instagram_url: "https://www.instagram.com/hiroshima_pref_art_museum/"
+  website: "https://shukkeien.jp/"
+  website_label: 公式サイト
+
+highlights: [池を巡る回遊式の庭園, 季節の花木（梅・アジサイ・紅葉）, 和傘のライトアップ, 入口の冠木門]
+
+notices:
+  - { date: "2026-12-22", text: "2026年12月29日から31日は休園です（公式サイトの休園日表示で確認）。" }
+
+related_posts:
+  captured_at: 2026-12-22
+  found_count: 14
+  items:
+    - { post_url: "https://www.instagram.com/p/DK4dhVGhebk/", author: "@hiroshima_pref_art_museum", posted_at: 2025-06-14, likes: 1093, note: "公式アカウントによる園内のアジサイの見頃紹介" }
+    - { post_url: "https://www.instagram.com/p/Dc3A9triAQs/", author: "@hiroshima_city_official", posted_at: 2026-09-04, likes: 466, note: "和傘ライトアップの夜景（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DVIzo18ky98/", author: "@taku_sanpo", posted_at: 2026-02-24, likes: 168, note: "園内のしだれ梅のクローズアップ" }
+    - { post_url: "https://www.instagram.com/p/DVIzh6QEzDN/", author: "@taku_sanpo", posted_at: 2026-02-24, likes: 154, note: "園内の梅の花のクローズアップ" }
+    - { post_url: "https://www.instagram.com/p/DWTMJY-Eszp/", author: "@tenkijp", posted_at: 2026-03-25, likes: 66, note: "気象予報士撮影の春の園内風景" }
+    - { post_url: "https://www.instagram.com/reel/DaASLwpyEeQ/", author: "@tsubame_kanko_taxi", posted_at: 2026-06-25, likes: 57, note: "冠木門など入口まわりの紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DGpSv_cTgJJ/", author: "@ckcsurvey", posted_at: 2025-03-01, likes: 49, note: "梅の時期の園内カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/Dg658qKssOJ/", author: "@hfmylife73", posted_at: 2026-12-14, likes: 41, note: "冬の園内散策リール" }
+    - { post_url: "https://www.instagram.com/p/DdkmnibGuZw/", author: "@reichan919", posted_at: 2026-09-22, likes: 15, note: "池と鯉を中心とした園内カルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-22
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（広島市中区上幟町2-11）・公式サイト一致。既存のもみじまつりeventと同一ピンだが庭園単体は未掲載。公式サイトの2026-12-08付お知らせと2026-12-14来園リールで開園継続確認。採用投稿は単独主役、いいね数は投稿URL直接照会値"

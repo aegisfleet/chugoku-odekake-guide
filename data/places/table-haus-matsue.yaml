@@ -1,0 +1,47 @@
+slug: table-haus-matsue
+name: TABLE HAUS
+kind: shop
+tags: [カフェ, レストラン, モーニング, ランチ, ディナー, タルト, 複合施設]
+area: { prefecture: 島根県, label: 松江市・乃白町 }
+summary: 松江市乃白町、雑貨やアパレルが集まる複合施設HAUSの中にあるカフェ・レストラン。モーニングからランチ、カフェタイム、ディナーまで通しで使え、パスタやカレーなどの食事に加えて、自家製タルトやパフェといったスイーツも揃う。買い物の合間にも、食事を目的にゆっくり過ごすのにも向いた一軒。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DfvvyjdnT-D/"
+  author: "@mohuneko5"
+maps_url: "https://www.google.com/maps/search/?api=1&query=TABLE+HAUS+松江市乃白町2027"
+maps_cid: "5228868403282187984"
+maps_place_id: "ChIJTULY-tAaVzUR0Bbm6huskEg"
+featured: false
+status: active
+added_at: 2026-12-22
+
+official:
+  instagram: "@cafe_table_haus"
+  instagram_url: "https://www.instagram.com/cafe_table_haus/"
+  website: "https://haus.ne.jp/cafe-table-haus"
+  website_label: 公式サイト
+
+highlights: [季節のフルーツタルト, ティーカフェセット（タルト＋KUSMI TEA）, モーニングからディナーまで, 海老のトマトクリームパスタ, デミカツプレート, 自家製ローストビーフプレート, HAUS複合施設内]
+
+notices:
+  - { date: "2026-12-22", text: "定休日は年末年始です（公式Instagramプロフィールで確認）。" }
+
+related_posts:
+  captured_at: 2026-12-22
+  found_count: 28
+  items:
+    - { post_url: "https://www.instagram.com/p/DfvvyjdnT-D/", author: "@mohuneko5", posted_at: 2026-11-15, likes: 168, note: "マスカットとスイートポテトのタルト訪問記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Df9QkEiE_V9/", author: "@haus_matsue", posted_at: 2026-11-20, likes: 44, note: "施設公式。タルトとKUSMI TEAのティーカフェセット開始案内" }
+    - { post_url: "https://www.instagram.com/p/DXkvAQik88B/", author: "@haus_matsue", posted_at: 2026-04-26, likes: 43, note: "施設公式。ディナータイムのカレー紹介" }
+    - { post_url: "https://www.instagram.com/p/DYiiz9ypdf5/", author: "@cafe_table_haus", posted_at: 2026-05-20, likes: 42, note: "公式。デミカツプレートと海老のトマトクリームパスタ" }
+    - { post_url: "https://www.instagram.com/p/DFBxoEbhKPn/", author: "@cafe_table_haus", posted_at: 2025-01-20, likes: 42, note: "公式。HAUS 9周年記念ラテアート" }
+    - { post_url: "https://www.instagram.com/p/DU72l24EzLx/", author: "@cafe_table_haus", posted_at: 2026-02-19, likes: 40, note: "公式。夜営業とパフェ・ケーキの案内" }
+    - { post_url: "https://www.instagram.com/p/DgZdi6epyrx/", author: "@cafe_table_haus", posted_at: 2026-12-01, likes: 35, note: "公式。新しいOPEN看板の設置案内" }
+    - { post_url: "https://www.instagram.com/reel/DNmOVCgzyyg/", author: "@cafe_table_haus", posted_at: 2025-08-21, likes: 35, note: "公式。モーニング紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DY35QdWJEa4/", author: "@cafe_table_haus", posted_at: 2026-05-28, likes: 27, note: "公式。自家製ローストビーフプレート紹介" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-22
+  note: "Google Maps MCP resolve_names MEDIUMだがsearch_placesで名称HAUS cafe・住所（松江市乃白町2027）・電話・公式サイトが公式プロフィールと一致しピンを採用。公式Instagramの2026-12-21投稿で営業継続確認。採用投稿は単独主役、いいね数は投稿URL直接照会値"

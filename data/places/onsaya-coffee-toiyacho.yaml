@@ -1,0 +1,47 @@
+slug: onsaya-coffee-toiyacho
+name: ONSAYA COFFEE 問屋町店
+kind: shop
+tags: [カフェ, スペシャルティコーヒー, 自家焙煎, ワッフル, ケーキ, 豆販売]
+area: { prefecture: 岡山県, label: 岡山市北区・問屋町 }
+summary: 問屋町の入り口近くのタイルビル1階にある、自家焙煎スペシャルティコーヒーのカフェ。ブレンドとシングルオリジンを揃え、豆の試飲や購入もできる。ワッフルやベイクドケーキと一緒に、ソウルミュージックの流れる落ち着いた店内でゆっくり過ごせる一軒で、電源席やソファ席もあって一人利用にも向く。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DbUDYgyk-VM/"
+  author: "@ringo_cafegram"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ONSAYA+COFFEE+問屋町店+岡山市北区問屋町9-101"
+maps_cid: "9578641857613001739"
+maps_place_id: "ChIJvZJnSmEHVDURC_S1CQUs7oQ"
+featured: false
+status: active
+added_at: 2026-12-22
+
+official:
+  instagram: "@onsayacoffee"
+  instagram_url: "https://www.instagram.com/onsayacoffee/"
+  website: "https://onsaya.com/pages/toiyacho"
+  website_label: 公式サイト
+
+highlights: [自家焙煎スペシャルティコーヒー, 豆の試飲・販売, ワッフル, キャロットケーキ, ロールケーキ・チーズケーキ, ソウルミュージックの店内, 電源席・ソファ席]
+
+notices:
+  - { date: "2026-12-22", text: "2027年1月1日は休業です（公式Instagramの年末年始営業案内による。問屋町店は1月1日のみ休み）。" }
+
+related_posts:
+  captured_at: 2026-12-22
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/p/DbUDYgyk-VM/", author: "@ringo_cafegram", posted_at: 2026-07-28, likes: 589, note: "キャロットケーキとアイスコーヒー、電源・ソファ席を紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DY4mJOePo6j/", author: "@gonsu_okayama_gourmet", posted_at: 2026-05-28, likes: 166, note: "レトロな店内とケーキセットの紹介リール、住所明記" }
+    - { post_url: "https://www.instagram.com/reel/DD9GEnapJdP/", author: "@chikako_okayama", posted_at: 2024-12-24, likes: 68, note: "カウンター電源とケーキ・軽食を紹介、住所明記" }
+    - { post_url: "https://www.instagram.com/p/DLjMzSgTk-A/", author: "@713.snappin", posted_at: 2025-07-01, likes: 51, note: "タイルビルの外観写真" }
+    - { post_url: "https://www.instagram.com/p/DTNJC12Abb_/", author: "@okayama.ol", posted_at: 2026-01-07, likes: 50, note: "エスプレッソロールケーキセット、住所明記" }
+    - { post_url: "https://www.instagram.com/p/DUqBehLCefb/", author: "@mgmg_peco", posted_at: 2026-02-12, likes: 46, note: "チョコバスクチーズケーキとカフェオレ、ワッフルも推奨" }
+    - { post_url: "https://www.instagram.com/p/DOIqKYOkUHl/", author: "@causdex.coffee_okayama", posted_at: 2025-09-03, likes: 45, note: "浅煎りデカフェと豆のラインナップ、住所明記" }
+    - { post_url: "https://www.instagram.com/p/DLJVFmDhmAR/", author: "@causdex.coffee_okayama", posted_at: 2025-06-21, likes: 44, note: "自家焙煎と試飲、店内の雰囲気を紹介、住所明記" }
+    - { post_url: "https://www.instagram.com/p/DTXXKZMkU_g/", author: "@r_i_c_c_h_a_n_", posted_at: 2026-01-11, likes: 43, note: "テイクアウトのカフェラテ、ロケーションタグが問屋町店" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-22
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（岡山市北区問屋町9-101）・公式URL一致、別支店（奉還町・表町等）の投稿は除外。公式Instagramの2026-12-22年末年始案内で営業継続確認。採用投稿は単独主役、いいね数は投稿URL直接照会値"

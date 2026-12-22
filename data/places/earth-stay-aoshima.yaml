@@ -1,0 +1,44 @@
+slug: earth-stay-aoshima
+name: EARTH STAY AOSHIMA（アースステイ青島）
+kind: stay
+tags: [グランピング, 無人島, 湖山池, 星空, BBQ]
+area: { prefecture: 鳥取県, label: 鳥取市・湖山池青島（高住） }
+summary: 日本最大級の池・湖山池に浮かぶ無人島「青島」にあるグランピング施設。橋を渡って島に入り、湖畔のドームテントで鳥取の食材を使った手ぶらBBQや星空を楽しめる。入浴は車で約5分の吉岡温泉「一ノ湯」への送迎付きで、島内にはカフェ＆バー「Blue」もある。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DJydFDoTYRP/"
+  author: "@mixjuicesan"
+maps_url: "https://www.google.com/maps/search/?api=1&query=EARTH+STAY+AOSHIMA+鳥取市高住754-17"
+maps_cid: "12330523535705502804"
+maps_place_id: "ChIJt9PZt8qTVTURVPRRaNPRHqs"
+featured: false
+status: active
+added_at: 2026-12-22
+
+official:
+  instagram: "@earthstay_aoshima_glamping"
+  instagram_url: "https://www.instagram.com/earthstay_aoshima_glamping/"
+  website: "https://glampingstyle.jp/aoshima/"
+  website_label: 公式サイト
+
+highlights: [湖山池の無人島に泊まるグランピング, 湖を望むドームテント, 鳥取和牛や大山鶏など地元食材の手ぶらBBQ, 星空と湖畔の夕景, 吉岡温泉「一ノ湯」への送迎付き入浴]
+
+related_posts:
+  captured_at: 2026-12-22
+  found_count: 19
+  items:
+    - { post_url: "https://www.instagram.com/reel/DJydFDoTYRP/", author: "@mixjuicesan", posted_at: 2025-05-18, likes: 577, note: "無人島グランピングの家族宿泊リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DZi9zPnAZn0/", author: "@ta1010da", posted_at: 2026-06-14, likes: 239, note: "湖畔ドームでの朝食カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DRg-G1PETrY/", author: "@yukaritanaka220", posted_at: 2025-11-26, likes: 127, note: "鳥取の観光大使による無人島グランピング紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DKefYn2CT-r/", author: "@earthstay_aoshima_glamping", posted_at: 2025-06-04, likes: 83, note: "公式。ドーム内でのBBQ夕食の投稿" }
+    - { post_url: "https://www.instagram.com/p/DVLa4U9jeYx/", author: "@earthstay_aoshima_glamping", posted_at: 2026-02-25, likes: 54, note: "公式。島内レストランでの食事の投稿" }
+    - { post_url: "https://www.instagram.com/p/DfZcv3uFpUQ/", author: "@earthstay_aoshima_glamping", posted_at: 2026-11-06, likes: 52, note: "公式。冬のグランピングの過ごし方を紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DKzNRIZyNUD/", author: "@megmeg426", posted_at: 2025-06-12, note: "ドームテントの室内ツアーと宿泊紹介カルーセル（いいね非公開）" }
+    - { post_url: "https://www.instagram.com/p/Dd5w-IAEc3B/", author: "@natsuiyuka", posted_at: 2026-09-30, note: "宿泊体験を辿る旅行カルーセル（いいね非公開）" }
+    - { post_url: "https://www.instagram.com/reel/DZgPZlkBtbb/", author: "@ange_junko", posted_at: 2026-06-13, note: "湖畔ドームと島内滞在の紹介リール（いいね非公開）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-22
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称・住所（鳥取市高住754-17）・公式サイト一致。公式Instagramの2026-12-21投稿で営業継続確認、冬季休業告知なし。採用投稿は単独主役、いいね数は投稿URL直接照会値（非公開3件は数値省略・末尾）"
