@@ -1,0 +1,47 @@
+slug: karato-ichiba-shimonoseki
+name: 唐戸市場
+kind: shop
+tags: [市場, 海鮮, 寿司, 食べ歩き, 活きいき馬関街]
+area: { prefecture: 山口県, label: 下関市・唐戸 }
+summary: 関門海峡に面した下関の卸売市場。週末・祝日の「活きいき馬関街」では、場内の魚屋が握る寿司や海鮮丼を一貫ずつ選んで食べ歩くことができ、ふぐやマグロの握りを求めて朝から行列ができる。買った寿司を海沿いのデッキで食べるのも定番の楽しみ方。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DQ1GZkxkj8C/"
+  author: "@yamaguchigurume"
+maps_url: "https://www.google.com/maps/search/?api=1&query=唐戸市場+下関市唐戸町5-50"
+maps_cid: "7791985743706569026"
+maps_place_id: "ChIJNVeCCJ29QzURQrmJDMCxImw"
+featured: false
+status: active
+added_at: 2026-12-23
+
+official:
+  instagram: "@karatoichiba_shimonoseki"
+  instagram_url: "https://www.instagram.com/karatoichiba_shimonoseki/"
+  website: "https://www.karatoichiba.com/"
+  website_label: 公式サイト
+
+highlights: [活きいき馬関街の寿司バトル, 大トロの握り, ふぐの握りとふく汁, 海鮮丼, 関門海峡を眺めるデッキでの食事]
+
+notices:
+  - { date: "2026-12-23", text: "年末年始（12月28日〜1月9日）は各店舗の営業時間が変則となり、カレンダー通りに営業しない場合があると公式サイトで告知されています。訪問前に公式サイトの営業カレンダーを確認してください。" }
+
+related_posts:
+  captured_at: 2026-12-23
+  found_count: 59
+  items:
+    - { post_url: "https://www.instagram.com/reel/DQ1GZkxkj8C/", author: "@yamaguchigurume", posted_at: 2025-11-09, likes: 65444, note: "週末の寿司バトルと大トロ握りを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/Ddgkkewu79c/", author: "@yamaguchigurume", posted_at: 2026-09-20, likes: 22123, note: "同じく活きいき馬関街の寿司を紹介する続編リール" }
+    - { post_url: "https://www.instagram.com/reel/DcGR0BUPMHS/", author: "@futaritrip_travel", posted_at: 2026-08-16, likes: 5766, note: "門司港から船で渡って寿司バイキングを楽しむ夫婦の記録" }
+    - { post_url: "https://www.instagram.com/reel/DFIUVEKy5aR/", author: "@gosan_umasugi", posted_at: 2025-01-22, likes: 4713, note: "平日に訪れて2階の回転寿司を利用した一人旅の記録" }
+    - { post_url: "https://www.instagram.com/reel/DMWlWvfpM_W/", author: "@koki_tv1018", posted_at: 2025-07-21, likes: 4322, note: "閉店間際の値引き寿司を買う親子の様子" }
+    - { post_url: "https://www.instagram.com/p/DYDnYkuk6VV/", author: "@masanogurume", posted_at: 2026-05-08, likes: 443, note: "家族で訪れた際の寿司と市場の活気の記録" }
+    - { post_url: "https://www.instagram.com/p/DXtdpVEDgI5/", author: "@kana_momonogi", posted_at: 2026-04-29, note: "ゴールデンウィークの旅行で市場を訪れた記録（いいね数非公開）" }
+    - { post_url: "https://www.instagram.com/reel/DbclQpoTCxF/", author: "@chiro_gourmet.report", posted_at: 2026-07-31, note: "大トロや軍艦など選んだ握りを海を眺めながら食べる紹介（いいね数非公開）" }
+    - { post_url: "https://www.instagram.com/p/Dg9uVlGj7hB/", author: "@partir_762811", posted_at: 2026-12-15, note: "シルバーウィークの混雑と2階の寿司店利用の記録（いいね数非公開）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-23
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称・住所（山口県下関市唐戸町5-50）一致。出典投稿の住所表記とも一致。公式サイトに2026年12月の営業カレンダーと年末年始変則営業の告知があり営業継続を確認。採用投稿は単独主役、いいね数は投稿URL直接照会値"

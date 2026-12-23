@@ -1,0 +1,41 @@
+slug: cafe-dining-san-yazu
+name: "Cafe & Dining San"
+kind: shop
+tags: [カフェ, ランチ, 廃校リノベーション, 子連れ, こたつ席]
+area: { prefecture: 鳥取県, label: 八頭町・見槻中（隼Lab.） }
+summary: 八頭町の旧隼小学校を改装した複合施設「隼Lab.」の1階にあるカフェ＆ダイニング。広い店内にはお座敷や冬場のこたつ席もあり、季節で変わるランチや自家製ジンジャーシロップを使ったドリンクが楽しめる。子連れの家族にも使いやすい一軒。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DFDIMbLTWcv/"
+  author: "@cafe.hop__"
+maps_url: "https://www.google.com/maps/search/?api=1&query=Cafe+%26+Dining+San+鳥取県八頭郡八頭町見槻中154-2"
+maps_cid: "11799234980360963920"
+maps_place_id: "ChIJMWj19YyZVTURUEfHGbNNv6M"
+featured: false
+status: active
+added_at: 2026-12-23
+
+official:
+  instagram: "@cafediningsan"
+  instagram_url: "https://www.instagram.com/cafediningsan/"
+
+highlights: [旧隼小学校「隼Lab.」1階, 季節で変わるランチ, 自家製ジンジャーシロップのドリンク, お座敷・こたつ席, 自動わたあめ機]
+
+related_posts:
+  captured_at: 2026-12-23
+  found_count: 8
+  items:
+    - { post_url: "https://www.instagram.com/p/DFDIMbLTWcv/", author: "@cafe.hop__", posted_at: 2025-01-20, likes: 276, note: "こたつ席でオムライスやドリアを楽しむ来店カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DLFFUfuSC8T/", author: "@tottori_tottolink", posted_at: 2025-06-19, likes: 112, note: "店内に登場した自動わたあめ機を紹介するリール（PR投稿）" }
+    - { post_url: "https://www.instagram.com/p/Dg0L7RmIyzF/", author: "@0102rim.0712chie", posted_at: 2026-12-12, likes: 67, note: "チーズガパオライスとホットのジンジャードリンクの来店記録" }
+    - { post_url: "https://www.instagram.com/p/Dg7bY06HO3M/", author: "@cafediningsan", posted_at: 2026-12-14, likes: 51, note: "年末年始の営業とオードブル予約を案内する公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DE8wtNDI_7y/", author: "@shokuparatottori2023", posted_at: 2025-01-18, likes: 35, note: "県の食情報アカウントによる同店の食レポ紹介" }
+    - { post_url: "https://www.instagram.com/reel/DgZ1lmgTjwI/", author: "@lily.emo_chiaki39", posted_at: 2026-12-01, likes: 25, note: "開放的な店内でガパオライスを食べる様子のリール" }
+    - { post_url: "https://www.instagram.com/reel/Dgwgs1QgHYl/", author: "@tottori_enjoy", posted_at: 2026-12-10, likes: 18, note: "お座敷やこたつ席の様子と和風パスタのランチを紹介" }
+    - { post_url: "https://www.instagram.com/reel/DK-kt5GzXUZ/", author: "@estudiotaku", posted_at: 2025-06-17, note: "自動わたあめ機の導入を伝えるリール（PR投稿、いいね数取得不可）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-23
+  note: "Maps MCP resolve_namesはMEDIUMだがsearch_placesで名称・住所（八頭町見槻中154-2）・電話・公式Instagramが公式プロフィールおよび複数投稿の住所表記と一致しピンを採用。営業継続は公式の2026-12-14投稿（年末年始営業の案内）と2026-12-10・12-12の第三者来店投稿で確認。採用投稿は単独主役、いいね数は投稿URL直接照会値"

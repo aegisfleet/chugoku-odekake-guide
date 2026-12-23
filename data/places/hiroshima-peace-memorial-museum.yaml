@@ -1,0 +1,45 @@
+slug: hiroshima-peace-memorial-museum
+name: 広島平和記念資料館
+kind: activity
+tags: [博物館, 平和学習, 歴史, 丹下健三建築]
+area: { prefecture: 広島県, label: 広島市中区・中島町 }
+summary: 平和記念公園の中にある、1945年8月6日の原子爆弾投下の被害を伝える博物館。被爆した人々の遺品や写真、証言をもとにした展示を本館と東館で見学でき、丹下健三設計の本館建築自体も見どころの一つ。修学旅行や海外からの来訪者も多く、日中は混雑しやすいため、公式サイトで混雑状況やWEBチケットの案内を確認してから訪れたい場所。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DPqjEVSEq9q/"
+  author: "@jasjasmitann"
+maps_url: "https://www.google.com/maps/search/?api=1&query=広島平和記念資料館+広島市中区中島町1-2"
+maps_cid: "17379504698839695744"
+maps_place_id: "ChIJtyvayxKiWjURgIGSanFnMPE"
+featured: false
+status: active
+added_at: 2026-12-23
+
+official:
+  website: "https://hpmmuseum.jp/"
+  website_label: 公式サイト
+
+highlights: [被爆資料と遺品の展示, 丹下健三設計の本館, 被害の広がりを示す模型とパノラマ展示, 禎子さんの折り鶴]
+
+notices:
+  - { date: "2026-12-23", text: "2027年2月15日（月）〜20日（土）は展示資料入替等のため臨時休館します（公式サイトのお知らせで確認）。" }
+
+related_posts:
+  captured_at: 2026-12-23
+  found_count: 10
+  items:
+    - { post_url: "https://www.instagram.com/reel/DPqjEVSEq9q/", author: "@jasjasmitann", posted_at: 2025-10-11, likes: 6558, note: "リニューアル後の資料館を初めて訪れた感想を語るリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DM_1_hRRDa-/", author: "@ishibashigeru", posted_at: 2025-08-06, likes: 1691, note: "平和記念式典の後に資料館を訪問し、館内の模型を前に説明を受ける様子のカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DbsjtdFz8H4/", author: "@jasjasmitann", posted_at: 2026-08-06, likes: 1012, note: "原爆の日に夫婦で資料館を訪れた感想を語るリール。位置情報タグも資料館" }
+    - { post_url: "https://www.instagram.com/reel/DEn2QUKTYfs/", author: "@mazterz", posted_at: 2025-01-10, likes: 892, note: "丹下健三設計の本館の柱や浮いた構造を建築の視点で捉えたリール。位置情報タグも資料館" }
+    - { post_url: "https://www.instagram.com/reel/DganngbxuCr/", author: "@aivincible", posted_at: 2026-12-02, likes: 100, note: "館内のパノラマ展示や遺品を見学する様子を静かに映したリール" }
+    - { post_url: "https://www.instagram.com/reel/DfinAkUhzfH/", author: "@simplexity33", posted_at: 2026-11-10, likes: 71, note: "資料館の外観から館内展示へ進む見学リール" }
+    - { post_url: "https://www.instagram.com/p/DFSh1kNTVQ3/", author: "@h_yoo_r", posted_at: 2025-01-26, likes: 50, note: "広い前庭越しにガラス面の本館を正面から捉えた建築写真1枚" }
+    - { post_url: "https://www.instagram.com/p/DbilET4iSgH/", author: "@ablueball", posted_at: 2026-08-02, likes: 44, note: "館内の立体模型に投影される被害のシミュレーション展示を映したカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DfYriGiJ9Fc/", author: "@abe.yu_ki54", posted_at: 2026-11-06, note: "資料館を視察した際の外観と学童の見学風景のリール。位置情報タグも資料館。いいね数は直接照会で取得不可のため省略" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-23
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称・住所（広島市中区中島町1-2）・公式サイト一致。公式サイトで当日の開館表示と企画展・定時講話の開催中表示を確認。出典・関連投稿は資料館単独主役のものに切り分け（公園全体を巡る投稿は除外）。found_count 10は単独主役と確認できた件数の下限。いいね数は全件投稿URL直接照会値"

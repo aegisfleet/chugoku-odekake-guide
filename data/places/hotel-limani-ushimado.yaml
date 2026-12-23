@@ -1,0 +1,44 @@
+slug: hotel-limani-ushimado
+name: ホテルリマーニ
+kind: stay
+tags: [リゾートホテル, オーシャンビュー, 地中海風, プール, ギリシャ料理]
+area: { prefecture: 岡山県, label: 瀬戸内市・牛窓 }
+summary: 日本のエーゲ海と呼ばれる牛窓の海辺に立つ、白と青を基調とした地中海風リゾートホテル。全室オーシャンビューの客室から瀬戸内の多島美を眺められ、夏季の屋外プールや展望温浴、ギリシャ料理と和食のレストランを備える。夕景の美しさでも知られ、海を眺めながらゆっくり過ごす滞在に向く。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DQ0d0XPCbzH/"
+  author: "@kumiko3233"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ホテルリマーニ+瀬戸内市牛窓町牛窓3900"
+maps_cid: "2386313959272371822"
+maps_place_id: "ChIJ40epJdBzVDURblb8GOfjHSE"
+featured: false
+status: active
+added_at: 2026-12-23
+
+official:
+  instagram: "@hotel_limani"
+  instagram_url: "https://www.instagram.com/hotel_limani/"
+  website: "http://www.limani.jp/"
+  website_label: 公式サイト
+
+highlights: [全室オーシャンビューの客室, 夏季の屋外プール, 展望温浴, "ギリシャ料理レストラン「ザ・テラス」", "和食レストラン「沙羅紗」", 瀬戸内海に沈む夕日]
+
+related_posts:
+  captured_at: 2026-12-23
+  found_count: 22
+  items:
+    - { post_url: "https://www.instagram.com/p/DQ0d0XPCbzH/", author: "@kumiko3233", posted_at: 2025-11-09, likes: 385, note: "白亜の建物とインフィニティプール、オーシャンビューのレストランを紹介する訪問記（出典投稿。宿泊ではなく食事・見学中心）" }
+    - { post_url: "https://www.instagram.com/p/DQqNAb_kycP/", author: "@andoyusuke819", posted_at: 2025-11-05, likes: 213, note: "住所明記の宿泊記。和食の夕食や朝食、海辺の立地を紹介" }
+    - { post_url: "https://www.instagram.com/p/DXRJduvE-_3/", author: "@toshikatsu_sakai", posted_at: 2026-04-18, likes: 195, note: "白い列柱とプールのある中庭を写した外観写真" }
+    - { post_url: "https://www.instagram.com/reel/DWDMuN6iZ0g/", author: "@yuko02230223", posted_at: 2026-03-19, likes: 181, note: "夕景のプールサイドで撮影したポートレートリール。瀬戸内市牛窓町と明記" }
+    - { post_url: "https://www.instagram.com/p/DFub5mPyMpg/", author: "@hotel_limani", posted_at: 2025-02-06, likes: 140, note: "1990年開業から35周年を迎えた節目の案内（公式）" }
+    - { post_url: "https://www.instagram.com/p/DGxbyOZynK7/", author: "@hotel_limani", posted_at: 2025-03-04, likes: 126, note: "プール越しに海を望む館内の景色（公式）" }
+    - { post_url: "https://www.instagram.com/p/DOS3cUZk5Tr/", author: "@hotel_limani", posted_at: 2025-09-07, likes: 111, note: "旅行メディアの紹介記事を再投稿したもの。住所明記（公式）" }
+    - { post_url: "https://www.instagram.com/p/DJiuw6DSq3A/", author: "@hotel_limani", posted_at: 2025-05-12, likes: 106, note: "大きな窓のあるロビーから海を望む写真（公式）" }
+    - { post_url: "https://www.instagram.com/p/DQWoWsvEhiv/", author: "@fantasy4385", posted_at: 2025-10-28, likes: 58, note: "送迎バスでのアクセスから客室・展望浴場・食事までを記した宿泊記" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-23
+  note: "住所は瀬戸内市牛窓町牛窓3900。Maps MCP resolve_names HIGH、search_placesで名称・住所・公式URL一致。出典投稿は位置タグ付きで牛窓と明記、関連投稿にも住所明記の宿泊記があり同名別施設ではない。公式サイトの予約・送迎バス案内と公式Instagramの直近投稿で営業継続を確認。まとめ投稿は除外。いいね数は全件投稿URL直接照会値"

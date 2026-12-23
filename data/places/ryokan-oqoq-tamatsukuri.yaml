@@ -1,0 +1,47 @@
+slug: ryokan-oqoq-tamatsukuri
+name: 玉造温泉 RYOKAN OQOQ
+kind: stay
+tags: [旅館, 温泉, 子連れ, ウェルカムベビーのお宿, オールインクルーシブ]
+area: { prefecture: 島根県, label: 松江市・玉造温泉 }
+summary: 玉造温泉の旧・玉井別館が2025年9月に名称を改め、館内の一部をリニューアルして生まれ変わった温泉旅館。島根の木を使った県内最大級のキッズスペース「オクノモリ」と、山陰初の「ウェルカムベビーのお宿」認定で、小さな子ども連れでも過ごしやすいのが大きな特徴。滞在中のドリンクや夜食などを含むオールインクルーシブ形式で、大人は地酒などを楽しめるバー「BAR〜enn〜」や健やか広間でくつろげる。美肌の湯として知られる玉造温泉の湯とあわせて、家族みんなで楽しめる宿。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DOBGL-PEQPX/"
+  author: "@shimatori.2kidsmama"
+maps_url: "https://www.google.com/maps/search/?api=1&query=玉造温泉+RYOKAN+OQOQ+松江市玉湯町玉造1247"
+maps_cid: "14539631715228160496"
+maps_place_id: "ChIJ875MaY8QVzUR8JEtvwImx8k"
+featured: false
+status: active
+added_at: 2026-12-23
+
+official:
+  instagram: "@ryokan_oqoq_tamatsukuri"
+  instagram_url: "https://www.instagram.com/ryokan_oqoq_tamatsukuri/"
+  website: "https://oqoq.jp/"
+  website_label: 公式サイト
+
+highlights: ["キッズスペース「オクノモリ」（島根の木を使った県内最大級の遊び場）", "山陰初の「ウェルカムベビーのお宿」認定（ベビー用品の貸出・離乳食対応など）", オールインクルーシブ（滞在中のドリンク・夜食など）, "バー「BAR〜enn〜」（地酒やビールなどを楽しめる）", "健やか広間（ヨガ・ストレッチ・読書などのくつろぎ空間）", 玉造温泉の美肌の湯]
+
+notices:
+  - { date: "2026-12-23", text: "2025年9月に旧・玉井別館から「玉造温泉 RYOKAN OQOQ」へ名称変更し、館内の一部をリニューアルしています（公式アカウントのプロフィールおよび運営会社の発表で確認）。" }
+
+related_posts:
+  captured_at: 2026-12-23
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/reel/DOBGL-PEQPX/", author: "@shimatori.2kidsmama", posted_at: 2025-08-31, likes: 1022, note: "リニューアル直前の紹介リール。オクノモリと館内設備を巡る（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DVnebzlEjPi/", author: "@kids_spot_matsue_ichimama", posted_at: 2026-03-08, likes: 853, note: "ウェルカムベビー認定宿としての子連れ設備と食事対応の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DODYwi_krzJ/", author: "@luv.shimane", posted_at: 2025-09-01, likes: 337, note: "リニューアルオープン当日の館内紹介" }
+    - { post_url: "https://www.instagram.com/p/DVDbX1fEkis/", author: "@kids_spot_matsue_ichimama", posted_at: 2026-02-22, likes: 261, note: "子連れ向け設備・食事・グッズをまとめたカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DSCimZbCUpK/", author: "@momogram1177", posted_at: 2025-12-09, likes: 256, note: "オールインクルーシブの内容を中心にした宿泊紹介" }
+    - { post_url: "https://www.instagram.com/reel/DXjd0f8ka9F/", author: "@mogumoe_log", posted_at: 2026-04-25, likes: 181, note: "子連れ旅行目線での宿泊体験とアクセス案内" }
+    - { post_url: "https://www.instagram.com/reel/DZjw6uNpqgv/", author: "@nano_mama_shimane", posted_at: 2026-06-14, likes: 134, note: "キッズスペースとオールインクルーシブを子連れ目線で紹介" }
+    - { post_url: "https://www.instagram.com/p/DVkztY5jaEa/", author: "@tottori_mitsuki_mama", posted_at: 2026-03-07, likes: 132, note: "ベビー・キッズ向けサービスを詳しく解説したカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DhCuqjuuhpq/", author: "@hasikko44", posted_at: 2026-12-17, likes: 123, note: "家族の忘年会での宿泊。大人の目線で飲食と温泉を評価" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-23
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称「玉造温泉 RYOKAN OQOQ (旧：玉井別館)」・住所（松江市玉湯町玉造1247）・公式サイト一致。出典・関連投稿はいずれも単独主役で投稿本文の住所と地図ピンが一致。同名別施設なし（旧称・玉井別館は同一施設）。営業継続は公式アカウントと2026-12-17の宿泊投稿で確認。いいね数は全件投稿URL直接照会値"
