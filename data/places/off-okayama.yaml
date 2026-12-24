@@ -1,0 +1,39 @@
+slug: off-okayama
+name: "off."
+kind: shop
+tags: [カフェ, 夜カフェ, スイーツ, バスクチーズケーキ]
+area: { prefecture: 岡山県, label: 岡山市北区・田町 }
+summary: 岡山駅から歩ける田町にある、深夜1時まで開く大人の夜カフェ。ヨーロッパのアンティーク家具に囲まれた落ち着いた空間で、手作りのバスクチーズケーキやティラミスなどのスイーツとコーヒーを、夜の二次会やデートの締めにゆっくり楽しめる。予約はできず、人気のため並ぶこともある。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DGAvjPmTuYk/"
+  author: "@__i6cafegram__"
+maps_url: "https://www.google.com/maps/search/?api=1&query=off.+岡山県岡山市北区田町1-7-24+ニュー田町ビル2F"
+maps_cid: "10940158281596366595"
+maps_place_id: "ChIJF_nWAwAHVDURA28ZYf4_05c"
+featured: false
+status: active
+added_at: 2026-12-24
+
+official:
+  instagram: "@off.okayama"
+  instagram_url: "https://www.instagram.com/off.okayama/"
+
+highlights: [バスクチーズケーキ, ほうじ茶のバスクチーズケーキ, ティラミス, 手作りスイーツ, コーヒー・カフェラテ・抹茶ラテ, ヨーロッパのアンティーク家具の店内, 2人掛けカップルシート]
+
+related_posts:
+  captured_at: 2026-12-24
+  found_count: 6
+  items:
+    - { post_url: "https://www.instagram.com/p/DGAvjPmTuYk/", author: "@__i6cafegram__", posted_at: 2025-02-13, likes: 1517, note: "開店直後の夜カフェ紹介、バスクチーズケーキとティラミス（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DVYFIa8gdZK/", author: "@food_okayama", posted_at: 2026-03-02, likes: 1072, note: "行列のできる夜カフェとして店内と手作りスイーツを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DX6wc_7jzCb/", author: "@haruulala913", posted_at: 2026-05-04, likes: 149, note: "ほうじ茶のバスクチーズケーキとカフェラテ、落ち着いた店内" }
+    - { post_url: "https://www.instagram.com/reel/DZNIV1KB3yo/", author: "@umaai_gohan", posted_at: 2026-06-05, likes: 65, note: "バスクチーズケーキ・ティラミス・抹茶ラテと住所情報のリール" }
+    - { post_url: "https://www.instagram.com/p/DeRYjCwiSsS/", author: "@okym_gohan_", posted_at: 2026-10-09, likes: 16, note: "田町の夜カフェ訪問記録、バスクチーズケーキ" }
+    - { post_url: "https://www.instagram.com/p/Dbw--E5vMBw/", author: "@w.otocafe", posted_at: 2026-08-08, likes: 4, note: "ケーキ2種と店内の壁のロゴ" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-24
+  note: "Maps MCP resolve_names MEDIUM、search_placesで名称off.・住所（岡山市北区田町1-7-24 2階）・公式Instagram・営業時間帯が公式プロフィールと一致。公式プロフィール（2026-12-24取得）に現行営業時間と12月の定休日明記で営業継続を確認。姉妹店muku.とは別店・別住所。いいね数は投稿URL直接照会値"

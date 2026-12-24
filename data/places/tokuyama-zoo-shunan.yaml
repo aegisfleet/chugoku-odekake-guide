@@ -1,0 +1,47 @@
+slug: tokuyama-zoo-shunan
+name: 周南市徳山動物園
+kind: activity
+tags: [動物園, レッサーパンダ, マルミミゾウ, ふれあい体験, 子連れ]
+area: { prefecture: 山口県, label: 周南市・徳山 }
+summary: 周南市にある市立動物園で、リニューアルが進む園内ではレッサーパンダやマルミミゾウなどに出会える。2026年9月には生息環境を取り入れた「オオワシ〜トラエリア」がオープンし、ペンギンの餌やりやふれあい体験など、動物との距離が近い催しも多い。自然学習館には飲食できる休憩スペースや絵本コーナーがあり、小さな子ども連れでもゆっくり回れる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/Dg-DwdEgC8E/"
+  author: "@yamaguchi_mikke"
+maps_url: "https://www.google.com/maps/search/?api=1&query=周南市徳山動物園+山口県周南市大字徳山5846"
+maps_cid: "16321466914622574698"
+maps_place_id: "ChIJNe4ZVxHnRDURapBeG69_geI"
+featured: false
+status: active
+added_at: 2026-12-24
+
+official:
+  instagram: "@tokuyama.zoo"
+  instagram_url: "https://www.instagram.com/tokuyama.zoo/"
+  website: "https://tokuyama-zoo.jp/"
+  website_label: 公式サイト
+
+highlights: [レッサーパンダ, マルミミゾウ, 2026年9月オープンのオオワシ〜トラエリア, ペンギンの餌やり体験, ふれあいゾーン, 自然学習館の休憩・絵本コーナー]
+
+notices:
+  - { date: "2026-12-24", text: "年末は2026年12月29日〜31日が休園で、2027年1月1日は開園します（公式・周南市の休園日案内で確認）。" }
+
+related_posts:
+  captured_at: 2026-12-24
+  found_count: 14
+  items:
+    - { post_url: "https://www.instagram.com/p/DdfoV28Ej3X/", author: "@shunankeizai", posted_at: 2026-09-20, likes: 342, note: "新エリア「オオワシ〜トラエリア」オープンの報道投稿" }
+    - { post_url: "https://www.instagram.com/p/DX5Hde5EpjD/", author: "@yamaguchiwaxtusyoi", posted_at: 2026-05-04, likes: 320, note: "住所付きの園内紹介カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/Dg-DwdEgC8E/", author: "@yamaguchi_mikke", posted_at: 2026-12-15, likes: 251, note: "子連れ目線の紹介リール（出典投稿、住所明記）" }
+    - { post_url: "https://www.instagram.com/reel/Desc_0dvFIu/", author: "@fuguti.red.panda", posted_at: 2026-10-20, likes: 223, note: "レッサーパンダのルールーのリール" }
+    - { post_url: "https://www.instagram.com/p/DYdliYegUPe/", author: "@ta1010da", posted_at: 2026-05-18, likes: 207, note: "家族での来園記録、マルミミゾウ等を紹介" }
+    - { post_url: "https://www.instagram.com/p/DNAiZMet1ZI/", author: "@shunankeizai", posted_at: 2025-08-06, likes: 117, note: "夏の水遊びイベントの報道投稿" }
+    - { post_url: "https://www.instagram.com/p/DY26_luk0k9/", author: "@hopshimo", posted_at: 2026-05-28, likes: 59, note: "ママアンバサダーによる子連れ来園レポート" }
+    - { post_url: "https://www.instagram.com/p/DYKYolQmUD4/", author: "@amiami_594", posted_at: 2026-05-10, likes: 55, note: "レッサーパンダの風花の様子" }
+    - { post_url: "https://www.instagram.com/p/DV-_2vkFKS5/", author: "@take_sora_li_aru_kinoko", posted_at: 2026-03-17, likes: 53, note: "レッサーパンダのスミレの様子" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-24
+  note: "Maps MCP resolve_names HIGH、search_placesで名称・住所（周南市徳山5846）・公式サイト一致。公式サイトで2026-12-24の営業と2026-12-23付更新を確認。公式投稿は関連から除外。いいね数は投稿URL直接照会値"

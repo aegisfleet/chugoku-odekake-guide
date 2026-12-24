@@ -1,0 +1,44 @@
+slug: garb-cliff-terrace-izumo
+name: GARB CLIFF TERRACE IZUMO
+kind: shop
+tags: [レストラン, カフェ, イタリアン, 炭火料理, オーシャンビュー, テラス席, アフタヌーンティー, 夕日]
+area: { prefecture: 島根県, label: 出雲市・多伎町久村 }
+summary: 出雲市多伎町、日本海を見下ろす崖の上に立つレストラン＆カフェ。島根の食材を炭火で仕上げるジャンルにとらわれない料理が軸で、ランチ・ディナーコースのほか、季節ごとに内容が変わるアフタヌーンティーも人気。開放的なテラスから水平線と夕日を眺めながら食事できるのが最大の魅力で、出雲大社方面のドライブと合わせて立ち寄りたい一軒。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/Dg1vU04Ee9-/"
+  author: "@iru_masu"
+maps_url: "https://www.google.com/maps/search/?api=1&query=GARB+CLIFF+TERRACE+IZUMO+出雲市多伎町久村1870"
+maps_cid: "15971202076886458041"
+maps_place_id: "ChIJ7Tz2VHRRVzURuV7MfKsbpd0"
+featured: false
+status: active
+added_at: 2026-12-24
+
+official:
+  instagram: "@garb_izumo"
+  instagram_url: "https://www.instagram.com/garb_izumo/"
+  website: "https://garb-cliffterrace.jp/"
+  website_label: 公式サイト
+
+highlights: [日本海を望むオーシャンビューテラス, 夕日の眺望, 島根の食材の炭火料理, 季節のアフタヌーンティー, ディナーコース, スイーツビュッフェ, チェリーパイ, パスタ]
+
+related_posts:
+  captured_at: 2026-12-24
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/DfUYUAAm6xg/", author: "@hhidekii", posted_at: 2026-11-04, likes: 4125, note: "位置タグ付きの訪問記録" }
+    - { post_url: "https://www.instagram.com/reel/DguNDjIPT-q/", author: "@garb_izumo", posted_at: 2026-12-09, likes: 1021, note: "公式。スイーツビュッフェ開催の意向調査リール" }
+    - { post_url: "https://www.instagram.com/reel/DgGp_dCMv0A/", author: "@garb_izumo", posted_at: 2026-11-24, likes: 278, note: "公式。神在月の出雲の空と海の景色" }
+    - { post_url: "https://www.instagram.com/p/Dg1vU04Ee9-/", author: "@iru_masu", posted_at: 2026-12-12, likes: 262, note: "夜と昼に訪問した記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DeErQOfiR49/", author: "@garb_izumo", posted_at: 2026-10-04, likes: 239, note: "公式。新ディナーコース開始と夕焼けの案内" }
+    - { post_url: "https://www.instagram.com/reel/Df9tMiLu1Yl/", author: "@garb_izumo", posted_at: 2026-11-20, likes: 222, note: "公式。記念日利用とコース・アフタヌーンティー紹介" }
+    - { post_url: "https://www.instagram.com/reel/DdJtme2pjD2/", author: "@garb_izumo", posted_at: 2026-09-12, likes: 197, note: "公式。サンセットタイムの夕日リール" }
+    - { post_url: "https://www.instagram.com/p/DgRs-bCmAId/", author: "@garb_izumo", posted_at: 2026-11-28, likes: 182, note: "公式。12月限定クリスマスアフタヌーンティー案内" }
+    - { post_url: "https://www.instagram.com/reel/DhHXgKhRGT1/", author: "@garb_izumo", posted_at: 2026-12-19, likes: 174, note: "公式。2027年1月スイーツビュッフェ開催決定" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-24
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称・住所（出雲市多伎町久村1870 1F）・公式サイト一致。公式Instagramの2026-12-24告知と公式サイト2026-12-17 NEWSで営業継続を確認。同一敷地のIZUMO HOTEL THE CLIFF主役投稿は関連から除外。いいね数は投稿URL直接照会値"

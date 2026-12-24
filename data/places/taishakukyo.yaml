@@ -1,0 +1,48 @@
+slug: taishakukyo
+name: 帝釈峡
+kind: spot
+tags: [渓谷, 絶景, 紅葉, 遊覧船, 国の名勝]
+area: { prefecture: 広島県, label: 神石高原町・庄原市東城町 }
+summary: 庄原市東城町と神石高原町にまたがる、国の名勝に指定された約18kmの石灰岩峡谷。神龍湖では畳敷きの遊覧船で約40分かけて断崖と赤い橋を巡れ、上帝釈側では鍾乳洞・白雲洞や天然橋・雄橋へ続く渓流沿いの散策が楽しめる。新緑と紅葉の季節に特に人気が高い。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DaupKxHxyYq/"
+  author: "@sakoda_jp"
+maps_url: "https://www.google.com/maps/search/?api=1&query=帝釈峡+広島県庄原市東城町帝釈未渡"
+maps_cid: "17762861536636225310"
+maps_place_id: "ChIJ6TOonyIpUTURHsemtXRcgvY"
+featured: false
+status: active
+added_at: 2026-12-24
+
+official:
+  instagram: "@taishakukyo_official"
+  instagram_url: "https://www.instagram.com/taishakukyo_official/"
+  website: "http://taishakukyo.com/"
+  website_label: 公式サイト（帝釈峡観光協会）
+
+highlights: [神龍湖の遊覧船（約40分・畳敷き船内）, 天然橋・雄橋（現在は手前から遠望）, 鍾乳洞・白雲洞, 朱色の橋と渓谷美, 国の名勝・日本百景]
+
+notices:
+  - { date: "2026-12-24", text: "落石のため雄橋北側から朱塗橋の間は通行止めです（広島県公式ページで2026-12-24確認）。雄橋は手前から離れて見る形になります。最新状況は公式サイトで確認してください。" }
+  - { date: "2026-12-24", text: "遊覧船は季節運航で、冬季はこたつ船の案内が出るなど運航日が限られます。出発前に運航状況を確認してください。" }
+
+related_posts:
+  captured_at: 2026-12-24
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/reel/DaupKxHxyYq/", author: "@sakoda_jp", posted_at: 2026-07-13, likes: 728, note: "畳敷き遊覧船で神龍湖を巡る紹介リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Dbvc9bVkoaN/", author: "@h1royuk1kashima", posted_at: 2026-08-07, likes: 256, note: "夏の神龍湖遊覧の写真記録" }
+    - { post_url: "https://www.instagram.com/reel/DP-5851kpQp/", author: "@sanori3723", posted_at: 2025-10-19, likes: 222, note: "船上から眺める神龍湖の景色" }
+    - { post_url: "https://www.instagram.com/reel/DNmNG0ySskP/", author: "@jinseki.biyori", posted_at: 2025-08-21, likes: 219, note: "オープンボート体験の様子" }
+    - { post_url: "https://www.instagram.com/reel/DZ7C_LZzeRG/", author: "@explore.hiroshima", posted_at: 2026-06-23, likes: 218, note: "広島市観光政策部公式による神龍湖紹介" }
+    - { post_url: "https://www.instagram.com/p/DNKpXCqJgCi/", author: "@jinsekigram", posted_at: 2025-08-10, likes: 165, note: "帝釈峡櫻橋のフォトコンテスト最優秀作品紹介" }
+    - { post_url: "https://www.instagram.com/p/Dfjk5a_GgeQ/", author: "@setouchifinder", posted_at: 2026-11-10, likes: 127, note: "秋の帝釈峡・雄橋と神龍湖の紅葉" }
+    - { post_url: "https://www.instagram.com/p/DXitrRHkYrb/", author: "@jinsekigram", posted_at: 2026-04-25, likes: 119, note: "帝釈峡湖水開きの案内" }
+    - { post_url: "https://www.instagram.com/p/DQ_y1x7E2mt/", author: "@hiroshima_kids", posted_at: 2025-11-13, likes: 77, note: "子連れで紅葉の遊覧船を楽しむ様子" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-24
+  note: "Maps MCP resolve_namesは両住所ともMEDIUMでsearch_placesとID不一致のため、名称・住所（庄原市東城町帝釈未渡）・公式サイトが一致したsearch_places第1位のピンを採用。雄橋付近の一部通行止めを広島県公式と観光協会で確認しnoticesに記載。神龍湖側は2026-12-22のこたつ船案内等で稼働中。出典・関連のいいね数は投稿URL直接照会値、まとめ投稿は除外"
