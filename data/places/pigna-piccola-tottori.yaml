@@ -1,0 +1,42 @@
+slug: pigna-piccola-tottori
+name: ピーニャピッコラ
+kind: shop
+tags: [イタリアン, パスタランチ, ピアディーナ, ディナー, カウンター席]
+area: { prefecture: 鳥取県, label: 鳥取市・湖山町北 }
+summary: 鳥取大学や鳥取商業高校に近い湖山町のイタリア料理店。ランチは前菜盛り合わせ付きのパスタセットが中心で、エビのローズソースパスタなど季節のパスタがよく紹介される。イタリアのラップサンド「ピアディーナ」も選べ、夜は遅くまで営業するので一人飲みから食事会まで使いやすい一軒。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DMDIzBEzgAs/"
+  author: "@tottori.gc_k3588"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ピーニャピッコラ+鳥取県鳥取市湖山町北3丁目240"
+maps_cid: "5355065206820958153"
+maps_place_id: "ChIJg2wu_guOVTURye-d6W4DUUo"
+featured: false
+status: active
+added_at: 2026-12-25
+
+official:
+  instagram: "@pigna_piccola"
+  instagram_url: "https://www.instagram.com/pigna_piccola/"
+
+highlights: [前菜盛り合わせ付きパスタランチ, エビのローズソースパスタ, しらすとレモンの季節のパスタ, サルシッチャのピアディーナ, 夜遅くまでのディナー営業]
+
+related_posts:
+  captured_at: 2026-12-25
+  found_count: 12
+  items:
+    - { post_url: "https://www.instagram.com/p/DMDIzBEzgAs/", author: "@tottori.gc_k3588", posted_at: 2025-07-13, likes: 236, note: "しらすとルッコラのレモンパスタ等のパスタランチ（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DPHLecukyhq/", author: "@cafe.hop__", posted_at: 2025-09-28, likes: 220, note: "スモークサーモンのクリームパスタと豚ロース" }
+    - { post_url: "https://www.instagram.com/p/DW_Va1tEd91/", author: "@tottori_tabesyo", posted_at: 2026-04-11, likes: 193, note: "エビのローズソースパスタのセット大盛り" }
+    - { post_url: "https://www.instagram.com/p/Dg9o4YRCHmJ/", author: "@tottori_tottolink", posted_at: 2026-12-15, likes: 149, note: "エビのローズソースとカボチャのクリームパスタ、住所明記" }
+    - { post_url: "https://www.instagram.com/p/DJoQZ-GBWDO/", author: "@kikopoppo", posted_at: 2025-05-14, likes: 122, note: "サルシッチャのピアディーナのランチ" }
+    - { post_url: "https://www.instagram.com/p/DNSpHgyhXqB/", author: "@food_tottori", posted_at: 2025-08-13, likes: 99, note: "トウモロコシのアラビアータのセット" }
+    - { post_url: "https://www.instagram.com/p/De1Q4x-kvVC/", author: "@tottomeshi__.1", posted_at: 2026-10-23, likes: 81, note: "しらすと大葉のレモンパスタ等、住所明記" }
+    - { post_url: "https://www.instagram.com/reel/DauizhDhxhe/", author: "@tottori.penguin", posted_at: 2026-07-13, likes: 42, note: "エビのローズソースパスタを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DJRVS8oyv2a/", author: "@kana_202504", posted_at: 2025-05-05, likes: 41, note: "生ハムとオクラのパスタ等、住所明記" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-25
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称・住所（鳥取市湖山町北3丁目240）・電話・公式Instagram一致。第三者投稿2026-12-15・12-16で営業継続を確認。いいね数は投稿URL直接照会値"

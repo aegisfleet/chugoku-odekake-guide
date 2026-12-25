@@ -1,0 +1,47 @@
+slug: hotel-gyokusen-tamatsukuri
+name: 曲水の庭 ホテル玉泉
+kind: stay
+tags: [温泉旅館, 温泉, 日本庭園, 大浴場, サウナ]
+area: { prefecture: 島根県, label: 松江市・玉造温泉 }
+summary: 玉造温泉の中心部に広い敷地を持つ老舗の温泉ホテル。ロビーの先に広がる回遊式日本庭園「曲水の庭」が宿の顔で、夕暮れにはかがり火が灯り、庭園の奥には出世稲荷神社の分祀もある。大浴場「神戸湯殿」は玉造温泉最大級の広さで、檜の香りが立つ「檜の湯」と自然岩を配した「巌の湯」を男女入れ替えで楽しめる。2025年7月に客室と大浴場がリニューアルされ、夕食はしまね和牛やのどぐろなど山陰の食材を使う会席、朝食は海鮮丼やしじみ汁などご当地メニューを含むブッフェが人気。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DLJXYm9zioZ/"
+  author: "@fujigaya_ryosuke"
+maps_url: "https://www.google.com/maps/search/?api=1&query=曲水の庭+ホテル玉泉+松江市玉湯町玉造53-2"
+maps_cid: "2860276179458920095"
+maps_place_id: "ChIJ_Z1ysBEFVzURnw4p5Ae-sSc"
+featured: false
+status: active
+added_at: 2026-12-25
+
+official:
+  instagram: "@tamatsukuri_hotelgyokusen"
+  instagram_url: "https://www.instagram.com/tamatsukuri_hotelgyokusen/"
+  website: "https://www.hotel-gyokusen.co.jp/"
+  website_label: 公式サイト
+
+highlights: [回遊式日本庭園「曲水の庭」, 玉造温泉最大級の大浴場「神戸湯殿」, 2025年7月リニューアルの和モダン客室, しまね和牛とのどぐろの夕会席, 海鮮丼のある朝食ブッフェ, 庭園を望むラウンジの飲み放題]
+
+notices:
+  - { date: "2026-12-25", text: "2025年7月に客室76室と大浴場をリニューアルし、同年11月に創業60周年を迎えています（公式アカウント・公式サイトで確認）。" }
+
+related_posts:
+  captured_at: 2026-12-25
+  found_count: 22
+  items:
+    - { post_url: "https://www.instagram.com/reel/DLJXYm9zioZ/", author: "@fujigaya_ryosuke", posted_at: 2025-06-21, likes: 1036, note: "家族旅行で訪れたお気に入りの宿としての紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DLzlAXppw6u/", author: "@tamatsukuri_hotelgyokusen", posted_at: 2025-07-07, likes: 205, note: "公式。日本庭園「曲水の庭」とかがり火の紹介" }
+    - { post_url: "https://www.instagram.com/p/DMPAYWiJfty/", author: "@tamatsukuri_hotelgyokusen", posted_at: 2025-07-18, likes: 163, note: "公式。大浴場サウナルームと整いスペース紹介" }
+    - { post_url: "https://www.instagram.com/reel/DcijQDAJhck/", author: "@tamatsukuri_hotelgyokusen", posted_at: 2026-08-27, likes: 114, note: "公式。リニューアル客室の紹介" }
+    - { post_url: "https://www.instagram.com/p/DXjH-ugCf1O/", author: "@tamatsukuri_hotelgyokusen", posted_at: 2026-04-25, likes: 110, note: "公式。夕会席と朝食ブッフェの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DLKkl2Cvzsw/", author: "@umika0903", posted_at: 2025-06-21, likes: 105, note: "宿泊体験記。所在地明記" }
+    - { post_url: "https://www.instagram.com/reel/DRRTHrFE7G9/", author: "@tamatsukuri_onsen", posted_at: 2025-11-20, likes: 59, note: "玉造温泉公式。60周年記念の日帰り入浴イベント告知" }
+    - { post_url: "https://www.instagram.com/reel/DSn7G4Dk1Sm/", author: "@charisumalife", posted_at: 2025-12-24, likes: 28, note: "リニューアル後の客室と館内紹介" }
+    - { post_url: "https://www.instagram.com/p/DcGKOnDCSZ-/", author: "@5star_ryokan", posted_at: 2026-08-16, likes: 25, note: "宿としての紹介。所在地明記" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-25
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称・住所（松江市玉湯町玉造53-2）・公式サイト一致。公式サイトの2026年12月休館日カレンダーと第三者投稿2026-12-19で営業継続を確認。まとめ投稿は関連から除外。いいね数は投稿URL直接照会値"

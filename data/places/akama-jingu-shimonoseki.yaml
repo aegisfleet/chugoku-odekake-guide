@@ -1,0 +1,42 @@
+slug: akama-jingu-shimonoseki
+name: 赤間神宮
+kind: spot
+tags: [神社, 歴史, 関門海峡, 水天門, 先帝祭]
+area: { prefecture: 山口県, label: 下関市・阿弥陀寺町 }
+summary: 関門海峡に面して建つ、壇ノ浦の戦いで入水した安徳天皇を祀る神宮。竜宮城を模した朱色の水天門が海峡沿いの景色の中でひときわ目を引き、境内には平家一門の塚や「耳なし芳一」ゆかりの芳一堂もある。毎年5月の先帝祭では上臈道中が行われ、唐戸市場からも歩いて行ける下関観光の定番スポット。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DJc4FxBTBFJ/"
+  author: "@nagisassss"
+maps_url: "https://www.google.com/maps/search/?api=1&query=赤間神宮+山口県下関市阿弥陀寺町4-1"
+maps_cid: "1051657783476446194"
+maps_place_id: "ChIJAQAQh3e9QzUR8mNjoS49mA4"
+featured: false
+status: active
+added_at: 2026-12-25
+
+official:
+  website: "https://akama-jingu.com/"
+  website_label: 公式サイト
+
+highlights: [竜宮城を模した朱色の水天門, 安徳天皇を祀る神宮, 平家一門の塚, 耳なし芳一ゆかりの芳一堂, 5月の先帝祭と上臈道中]
+
+related_posts:
+  captured_at: 2026-12-25
+  found_count: 23
+  items:
+    - { post_url: "https://www.instagram.com/p/DJc4FxBTBFJ/", author: "@nagisassss", posted_at: 2025-05-10, likes: 1883, note: "水天門と境内の春の参拝カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DTcy0ptD2Ot/", author: "@hiromi2.22", posted_at: 2026-01-13, likes: 1825, note: "夕方から夜にかけての境内を巡るリール" }
+    - { post_url: "https://www.instagram.com/p/DVieP8akrTQ/", author: "@mayu.kina_golf", posted_at: 2026-03-06, likes: 1706, note: "朱塗りの水天門を背景にした訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DgOPBIpkhyj/", author: "@m.kamiya1979", posted_at: 2026-11-27, likes: 1314, note: "唐戸市場とセットで訪れた神宮巡りの記録" }
+    - { post_url: "https://www.instagram.com/p/DhU6X4TgTLB/", author: "@yamaneminami", posted_at: 2026-12-24, likes: 564, note: "直近の参拝カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DIf5lkzJW_t/", author: "@city_shimonoseki_official", posted_at: 2025-04-16, likes: 469, note: "下関市公式による先帝祭準備の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DW5_NMwgaK4/", author: "@shiraishi_arisa", posted_at: 2026-04-09, likes: 289, note: "夜のライトアップされた水天門のリール" }
+    - { post_url: "https://www.instagram.com/p/DT4bOBOkRYC/", author: "@matsuda.yamamoto", posted_at: 2026-01-24, likes: 209, note: "青空の下の朱色の社殿を撮ったカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DfvhoO-ALqW/", author: "@danranstudio", posted_at: 2026-11-15, likes: 176, note: "七五三の出張撮影で訪れた境内の写真" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-25
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称・住所（下関市阿弥陀寺町4-1）・公式サイト一致。第三者投稿2026-12-24で参拝継続を確認。別神社の混入投稿は関連から除外。いいね数は投稿URL直接照会値"

@@ -1,0 +1,42 @@
+slug: wakanata-coffee-hiroshima
+name: WAKANATA COFFEE
+kind: shop
+tags: [カフェ, コーヒー, フラットホワイト, 焼き菓子, 新店]
+area: { prefecture: 広島県, label: 広島市中区・河原町 }
+summary: 2026年11月22日に河原町にオープンした、カナダでの生活を発信してきたクリエイターKanaさんが手がけるコーヒーショップ。カナダのカフェ文化を取り入れた店づくりで、フラットホワイトやオレンジエスプレッソ、バナナブレッドやスコーンなどの焼き菓子が人気。オープン初日から行列ができ、県外から訪れるファンもいる話題の新店で、平和記念公園やアステールプラザからも歩ける立地にある。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DgCcdnDTi1K/"
+  author: "@kosei.nishimoto"
+maps_url: "https://www.google.com/maps/search/?api=1&query=WAKANATA+COFFEE+広島県広島市中区河原町5-16"
+maps_cid: "153912658372613405"
+maps_place_id: "ChIJKzPrNACjWjURHVW8UL_OIgI"
+featured: false
+status: active
+added_at: 2026-12-25
+
+official:
+  instagram: "@wakanatacoffee"
+  instagram_url: "https://www.instagram.com/wakanatacoffee/"
+
+highlights: [フラットホワイト, オレンジエスプレッソ, バナナブレッド, チョコレートスコーン, キッシュ, クロワッサン, オリジナルグッズ]
+
+related_posts:
+  captured_at: 2026-12-25
+  found_count: 23
+  items:
+    - { post_url: "https://www.instagram.com/reel/DgCcdnDTi1K/", author: "@kosei.nishimoto", posted_at: 2026-11-22, likes: 5255, note: "オープン速報リール、住所明記（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DgBkSTCv06o/", author: "@katoya.master", posted_at: 2026-11-22, likes: 4369, note: "オープン初日の行列とカフェラテ・バナナブレッドのリール" }
+    - { post_url: "https://www.instagram.com/reel/DgCO0pZBb2_/", author: "@yuta_hiroshima_gourmet", posted_at: 2026-11-22, likes: 1885, note: "フラットホワイトとバナナブレッド、住所付きリール" }
+    - { post_url: "https://www.instagram.com/reel/DgD75dfTNHa/", author: "@mori.629", posted_at: 2026-11-23, likes: 1362, note: "オープン初日の来店リール" }
+    - { post_url: "https://www.instagram.com/p/DgCYcaXEfEA/", author: "@mori.629", posted_at: 2026-11-22, likes: 1244, note: "オープン初日の来店カルーセル、メニュー付き" }
+    - { post_url: "https://www.instagram.com/reel/Dglne89SSIT/", author: "@hiroshimagurume_", posted_at: 2026-12-06, likes: 778, note: "オレンジエスプレッソとスコーン、店内グッズのリール" }
+    - { post_url: "https://www.instagram.com/reel/DgEavsCTDns/", author: "@maki_hiroshima_gourmet", posted_at: 2026-11-23, likes: 418, note: "河原町バス停からのアクセス付き来店リール" }
+    - { post_url: "https://www.instagram.com/reel/Dgj5925B2fi/", author: "@moriyasu.design", posted_at: 2026-12-05, likes: 286, note: "店舗デザイン・施工事業者による完成紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DgT6NNqh1Nu/", author: "@_158cm1998", posted_at: 2026-11-29, likes: 210, note: "来店vlog、ラテとクロワッサン、住所明記" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-25
+  note: "Maps MCP resolve_names MEDIUMだがsearch_places第1位が同一place_idで名称・住所（広島市中区河原町5-16 中本ビル1階）・公式Instagram完全一致。2026年11月22日オープン、第三者投稿2026-12-18〜12-22で営業継続を確認。まとめ投稿は関連から除外。いいね数は投稿URL直接照会値"

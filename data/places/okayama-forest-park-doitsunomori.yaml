@@ -1,0 +1,47 @@
+slug: okayama-forest-park-doitsunomori
+name: おかやまフォレストパーク ドイツの森
+kind: activity
+tags: [テーマパーク, 動物ふれあい, 花畑, 大きな森のブランコ, 子連れ, ドッグラン, イルミネーション]
+area: { prefecture: 岡山県, label: 赤磐市・仁堀 }
+summary: 赤磐市の丘陵地に広がる、ドイツの農村風景をテーマにした体験型テーマパーク。ヨーロッパ調の街並みと四季の花畑の中で、カンガルーやカピバラとのふれあい、花畑を見下ろす大きな森のブランコ、ソーセージ作りなどの体験教室が楽しめる。冬は園内がイルミネーションで彩られ、昼から夜まで一日過ごせる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/Dge2tsFRVeI/"
+  author: "@wakaparu_okayama_319"
+maps_url: "https://www.google.com/maps/search/?api=1&query=おかやまフォレストパーク+ドイツの森+赤磐市仁堀中2006"
+maps_cid: "9691922483893862445"
+maps_place_id: "ChIJ--pBYQEWVDURLYAdKyaggIY"
+featured: false
+status: active
+added_at: 2026-12-25
+
+official:
+  instagram: "@doitsunomori"
+  instagram_url: "https://www.instagram.com/doitsunomori/"
+  website: "http://www.farmpark.co.jp/doitsunomori/"
+  website_label: 公式サイト
+
+highlights: [花畑と空を一望する大きな森のブランコ, 中に入れるカンガルーとカピバラの広場, チューリップやコスモスなど四季の花畑, ソーセージ作りやパン作りの体験教室, 冬のウィンターイルミネーション]
+
+notices:
+  - { date: "2026-12-25", text: "ウィンターイルミネーション「冬に咲く、光のローズガーデン」は2026年11月21日から2027年2月14日まで、金・土・日・祝に開催（2026年12月24日から2027年1月5日は毎日開催）。点灯17:00〜21:00、最終入園20:00（岡山県公式観光ガイドと複数投稿で確認）。" }
+
+related_posts:
+  captured_at: 2026-12-25
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/reel/Dge2tsFRVeI/", author: "@wakaparu_okayama_319", posted_at: 2026-12-03, likes: 1828, note: "ウィンターイルミネーションと光のブランコを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DgZ2kkNzr50/", author: "@yuya.okayama", posted_at: 2026-12-01, likes: 1206, note: "イルミネーションとバラ園ライトアップを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DNNboT2p9n-/", author: "@yuya.okayama", posted_at: 2025-08-11, likes: 881, note: "夏の園内と花火・季節イベントを紹介するカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DcQoGcMvfMn/", author: "@doitsunomori", posted_at: 2026-08-20, likes: 719, note: "公式。副園長の1日に密着し園内の見どころを紹介" }
+    - { post_url: "https://www.instagram.com/p/DL8t8eJyGrU/", author: "@doitsunomori", posted_at: 2025-07-11, likes: 268, note: "公式。ヨーロッパ調の建物と園内風景" }
+    - { post_url: "https://www.instagram.com/p/DXP72dokkGY/", author: "@kotyousalon", posted_at: 2026-04-18, likes: 247, note: "春の花畑とドイツ風の街並みを訪れた記録" }
+    - { post_url: "https://www.instagram.com/p/DE8p3p5Sd7t/", author: "@doitsunomori", posted_at: 2025-01-18, likes: 200, note: "公式。冬の園内と生演奏イベントの案内" }
+    - { post_url: "https://www.instagram.com/p/DfDn4TsE2yH/", author: "@morixhande0131", posted_at: 2026-10-29, likes: 185, note: "大ブランコや花火の日の園内を巡った訪問記録" }
+    - { post_url: "https://www.instagram.com/reel/DhKoNO2P8o3/", author: "@doitsunomori", posted_at: 2026-12-20, likes: 165, note: "公式。年末年始の営業と夜のイルミネーション案内" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-25
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称・住所（赤磐市仁堀中2006）・公式サイト一致。公式サイト2026-12-21付お知らせと公式Instagram2026-12-20投稿で営業継続を確認。いいね数は投稿URL直接照会値"
