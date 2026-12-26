@@ -1,0 +1,44 @@
+slug: shiraishiya-tamatsukuri
+name: 出雲・玉造温泉 白石家
+kind: stay
+tags: [温泉旅館, 温泉, 美肌の湯, 会席料理, プロジェクションマッピング, エステ]
+area: { prefecture: 島根県, label: 松江市・玉造温泉 }
+summary: 玉造温泉の温泉街に佇む、創業300年を超える老舗旅館。総檜造りの大浴場「織姫」と黒御影石の大浴場「彦星」を男女入れ替えで楽しめるほか、露天風呂やサウナも備え、美肌の湯として知られる玉造の湯を存分に味わえる。夕食は山陰の旬の食材を使う会席料理で、朝食はしじみ粥やイカ墨カレーなどが並ぶブッフェが好評。夜には石見神楽などを題材にしたプロジェクションマッピングの上映もあり、館内エステや女性向け花浴衣サービスなど、滞在そのものを楽しませる仕掛けが多い宿。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DgRONtiGLww/"
+  author: "@apori33"
+maps_url: "https://www.google.com/maps/search/?api=1&query=出雲・玉造温泉+白石家+松江市玉湯町玉造44-2"
+maps_cid: "11333761670818451185"
+maps_place_id: "ChIJ7avBgY8QVzUR8U4S1jCcSZ0"
+featured: false
+status: active
+added_at: 2026-12-26
+
+official:
+  instagram: "@izumo_tamatsukuri_siraisiya"
+  instagram_url: "https://www.instagram.com/izumo_tamatsukuri_siraisiya/"
+  website: "http://www.siraisiya.com/"
+  website_label: 公式サイト
+
+highlights: [創業300年超の老舗旅館, 総檜の大浴場「織姫」と黒御影石の大浴場「彦星」, 露天風呂とサウナ, 山陰の旬を使う夕会席, しじみ粥やイカ墨カレーの朝食ブッフェ, 夜のプロジェクションマッピング上映, 館内エステ「青と白のエステ」, 女性向け花浴衣サービス]
+
+related_posts:
+  captured_at: 2026-12-26
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/p/DgRONtiGLww/", author: "@apori33", posted_at: 2026-11-28, likes: 11448, note: "2泊滞在の絵日記（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DFuUepwB_va/", author: "@tamatsukuri_onsen", posted_at: 2025-02-06, likes: 172, note: "玉造温泉公式による宿紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DNdIpHITIvc/", author: "@potanta_po", posted_at: 2025-08-17, likes: 77, note: "宿泊体験記。会席とおもてなし" }
+    - { post_url: "https://www.instagram.com/reel/DgHm0nitgpo/", author: "@izumo_tamatsukuri_siraisiya", posted_at: 2026-11-24, likes: 71, note: "公式。展望半露天檜風呂付きプレミアム客室紹介" }
+    - { post_url: "https://www.instagram.com/reel/DguHrdbhvVq/", author: "@izumo_tamatsukuri_siraisiya", posted_at: 2026-12-09, likes: 49, note: "公式。館内エステ「青と白のエステ」紹介" }
+    - { post_url: "https://www.instagram.com/p/DS4HjLGDxhb/", author: "@rie.tknhs", posted_at: 2025-12-30, likes: 37, note: "宿泊体験記。しじみ粥の朝食、地酒" }
+    - { post_url: "https://www.instagram.com/p/DTZF_KPk98n/", author: "@mushcat.trip", posted_at: 2026-01-12, likes: 32, note: "宿泊体験記。会席・朝食ブッフェ・花浴衣" }
+    - { post_url: "https://www.instagram.com/p/DVGetq6EeNg/", author: "@kacchanyama", posted_at: 2026-02-23, likes: 24, note: "宿泊体験記。料理とおもてなし" }
+    - { post_url: "https://www.instagram.com/p/DPBRueZkYZd/", author: "@kuriri___n", posted_at: 2025-09-25, note: "2泊の会席と館内紹介、住所明記（いいね数非公開）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-26
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称・住所（松江市玉湯町玉造44-2）・公式サイト一致。公式Instagram2026-12-09投稿と第三者2026-11-28宿泊投稿で営業継続を確認。まとめ投稿は関連から除外。いいね数は投稿URL直接照会値、非公開1件は省略し末尾配置"

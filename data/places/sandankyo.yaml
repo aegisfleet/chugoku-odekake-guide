@@ -1,0 +1,48 @@
+slug: sandankyo
+name: 三段峡
+kind: spot
+tags: [渓谷, 絶景, 紅葉, 渡船, 特別名勝]
+area: { prefecture: 広島県, label: 安芸太田町 }
+summary: 安芸太田町を流れる太田川支流が刻んだ、全長約16kmの峡谷で、国の特別名勝・天然記念物に指定されています。正面口から遊歩道を進むと、深い淵「黒淵」や三段滝など、切り立つ岩壁と澄んだ水が織りなす景観が次々に現れ、黒淵では渡船に乗って崖を間近に眺めることもできます。新緑の春、涼を求める夏、紅葉の秋と季節ごとに表情が変わりますが、冬季は入峡を控えるよう案内されているため、訪れる時期の確認が欠かせません。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DT_WkUbk8Fs/"
+  author: "@tabivit_japan"
+maps_url: "https://www.google.com/maps/search/?api=1&query=三段峡+広島県山県郡安芸太田町柴木"
+maps_cid: "3674087650875823203"
+maps_place_id: "ChIJBchEme3sWjURY1QamED7_DI"
+featured: false
+status: active
+added_at: 2026-12-26
+
+official:
+  instagram: "@sandankyo_visitorcenter"
+  instagram_url: "https://www.instagram.com/sandankyo_visitorcenter/"
+  website: "https://www.akiota.jp/soshiki/8/12257.html"
+  website_label: 安芸太田町公式
+
+highlights: [黒淵と渡船（季節運航）, 三段滝・二段滝, 特別名勝・天然記念物の峡谷美, 紅葉の名所, 黒淵荘の流し素麺]
+
+notices:
+  - { date: "2026-12-26", text: "冬季期間（2026年12月7日〜2027年4月下旬）は、積雪による落石・倒木のおそれがあるため入峡を控えるよう案内されています。黒淵渡舟・猿飛渡舟も今シーズンの営業を終了しています（あきおおたから公式お知らせで2026-12-26確認）。" }
+  - { date: "2026-12-26", text: "横川口〜葭ヶ原・三段滝分岐は猿飛渡船営業日のみ通行可（雨天運休）、三段滝〜下餅ノ木口は復旧時期未定で通行止めです（広島県公式ページで2026-12-26確認）。最新状況は公式サイトで確認してください。" }
+
+related_posts:
+  captured_at: 2026-12-26
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/DT_WkUbk8Fs/", author: "@tabivit_japan", posted_at: 2026-01-27, likes: 369, note: "5月撮影の峡谷写真をまとめた紹介カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DV-Imk9AFK6/", author: "@000sarachan000", posted_at: 2026-03-17, likes: 268, note: "黒淵・猿飛など見どころを紹介する紅葉期の写真記録" }
+    - { post_url: "https://www.instagram.com/p/Dfg6QE_FEjz/", author: "@shima_tabi", posted_at: 2026-11-09, likes: 257, note: "2026年11月8日撮影、三段滝の紅葉が見頃の様子" }
+    - { post_url: "https://www.instagram.com/reel/Dgzgmdlzt9Q/", author: "@k.kota_films", posted_at: 2026-12-11, likes: 199, note: "秋の三段峡を映した映像作品（直近の訪問記録）" }
+    - { post_url: "https://www.instagram.com/p/DfhBTqplA9H/", author: "@12koji13", posted_at: 2026-11-09, likes: 50, note: "小雨の中を三段滝まで歩いた紅葉散策の記録" }
+    - { post_url: "https://www.instagram.com/p/Dbbv4_skj8z/", author: "@sumikoji_1987", posted_at: 2026-07-31, likes: 35, note: "夏の三段峡の写真記録" }
+    - { post_url: "https://www.instagram.com/p/DbZedHzk5Wz/", author: "@alfa_147", posted_at: 2026-07-30, likes: 33, note: "黒淵渡船で黒淵荘へ渡り流し素麺を楽しんだ記録" }
+    - { post_url: "https://www.instagram.com/reel/DKt6MuCvDyk/", author: "@hiroshima_tuko", posted_at: 2025-06-10, note: "訪問前に知っておきたい注意点をまとめた紹介リール（いいね数非公開）" }
+    - { post_url: "https://www.instagram.com/reel/Dbk1UYihTQL/", author: "@maison.noyer", posted_at: 2026-08-03, note: "夏の避暑地として訪れた休日Vlog（いいね数非公開）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-26
+  note: "Maps MCP resolve_names HIGH、search_places第1位も同一place_idで名称・住所（安芸太田町柴木）一致。季節運営で冬季は入峡を控える案内あり（notices記載）、第三者投稿2026-11-09・12-11で今シーズンの訪問を確認。公式Instagramはプロフィール直接照会で実在確認。いいね数は投稿URL直接照会値、非公開2件は省略し末尾配置"

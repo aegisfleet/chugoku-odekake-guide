@@ -1,0 +1,44 @@
+slug: yunogo-katsuragi
+name: 湯郷温泉 和モダンな宿 かつらぎ
+kind: stay
+tags: [温泉旅館, 温泉, サウナ, 露天風呂, 日帰り温泉]
+area: { prefecture: 岡山県, label: 美作市・湯郷温泉 }
+summary: 湯郷温泉の温泉街に佇む、和の趣と現代的なしつらえを合わせた温泉宿。大浴場と露天風呂に加え、フィンランド式サウナや貸切露天風呂があり、湯めぐりと「ととのう」体験を一度に楽しめる。ラウンジでビリヤードに興じたり、庭を眺めながらゆっくり過ごしたりと、館内での滞在そのものを味わえる一軒で、日帰り入浴の受け付けもある。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DJCO0DlTJFZ/"
+  author: "@__ma_n_ma__"
+maps_url: "https://www.google.com/maps/search/?api=1&query=湯郷温泉+和モダンな宿+かつらぎ+美作市湯郷800-837"
+maps_cid: "10134990041764081257"
+maps_place_id: "ChIJdyB8YVVIVDURaS542b63pow"
+featured: false
+status: active
+added_at: 2026-12-26
+
+official:
+  instagram: "@katsuragi_yunogo"
+  instagram_url: "https://www.instagram.com/katsuragi_yunogo/"
+  website: "http://www.team-samourai.com/"
+  website_label: 公式サイト
+
+highlights: [フィンランド式サウナ, 貸切露天風呂, 大浴場と露天風呂, 日帰り温泉, ラウンジのビリヤード, 和モダンな館内]
+
+related_posts:
+  captured_at: 2026-12-26
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/p/DV27xH_kYKk/", author: "@black_tough_pirate", posted_at: 2026-03-14, likes: 66, note: "湯郷温泉での宿泊体験記。位置タグは当宿" }
+    - { post_url: "https://www.instagram.com/reel/DJCO0DlTJFZ/", author: "@__ma_n_ma__", posted_at: 2025-04-30, likes: 41, note: "貸切露天風呂の紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DSwi_Eaky3q/", author: "@katsuragi_yunogo", posted_at: 2025-12-27, likes: 18, note: "公式。日帰り温泉の年末年始案内" }
+    - { post_url: "https://www.instagram.com/p/DfJwG1BkyPC/", author: "@otonaruhuado", posted_at: 2026-10-31, likes: 14, note: "友人同士の温泉旅行で宿泊。夜は旅館で鍋" }
+    - { post_url: "https://www.instagram.com/p/DEtS5gtT8bZ/", author: "@longtailtruth01", posted_at: 2025-01-12, likes: 13, note: "旅館の朝ごはんの紹介" }
+    - { post_url: "https://www.instagram.com/p/DEtR_MMzUqN/", author: "@longtailtruth01", posted_at: 2025-01-12, likes: 5, note: "再訪記録。ラウンジなど館内の様子" }
+    - { post_url: "https://www.instagram.com/p/DEtSbxoT-AM/", author: "@longtailtruth01", posted_at: 2025-01-12, likes: 5, note: "夜の大浴場・露天風呂まわりの様子" }
+    - { post_url: "https://www.instagram.com/reel/DTsRPmHD0rB/", author: "@hotel__117", posted_at: 2026-01-19, likes: 1, note: "宿紹介アカウントによる館内ツアー、住所明記" }
+    - { post_url: "https://www.instagram.com/p/DTr2RIZk_Q_/", author: "@katsuragi_yunogo", posted_at: 2026-01-19, note: "公式。フィンランド式サウナの紹介（いいね数非公開）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-26
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称・住所（美作市湯郷800-837）一致。公式Instagram2026-11-21投稿と第三者2026-10-31宿泊投稿で営業継続を確認。別施設（湯郷鷺温泉館等）の投稿は関連から除外。いいね数は投稿URL直接照会値、非公開1件は省略し末尾配置"

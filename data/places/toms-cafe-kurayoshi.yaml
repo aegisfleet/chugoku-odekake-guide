@@ -1,0 +1,42 @@
+slug: toms-cafe-kurayoshi
+name: トムズカフェ
+kind: shop
+tags: [カフェ, ランチ, オムライス, ドリア, パスタ, 洋食]
+area: { prefecture: 鳥取県, label: 倉吉市・丸山町 }
+summary: 倉吉市丸山町の住宅地に長く根づく、アンティークな雰囲気のカフェ。看板メニューはデミグラスとトマトの2種ソースから選べるトム風オムライスで、赤エビや魚介をのせたドリア、パスタも人気が高い。座敷席もあり、子連れのランチやママ会にも使われている。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DEt8vNhpKbQ/"
+  author: "@kawai5403"
+maps_url: "https://www.google.com/maps/search/?api=1&query=トムズカフェ+鳥取県倉吉市丸山町555"
+maps_cid: "10146151527830837994"
+maps_place_id: "ChIJx7oChorYVTUR6tqk1Q5fzow"
+featured: false
+status: active
+added_at: 2026-12-26
+
+official:
+  instagram: "@tomscafe_ttr"
+  instagram_url: "https://www.instagram.com/tomscafe_ttr/"
+
+highlights: [トム風オムライス（デミグラス／トマト）, 赤エビとアメリケーヌソースのドリア, 魚介のパエリア風ドリア, パスタ, アンティークな店内と座敷席]
+
+related_posts:
+  captured_at: 2026-12-26
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/DEt8vNhpKbQ/", author: "@kawai5403", posted_at: 2025-01-12, likes: 799, note: "赤エビドリアの紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DFSHKQ-t7-M/", author: "@nana.media0330", posted_at: 2025-01-26, likes: 401, note: "パエリア風ドリアとオムライス、座敷席・子連れの言及" }
+    - { post_url: "https://www.instagram.com/p/DWISJwjiSTF/", author: "@tomscafe_ttr", posted_at: 2026-03-21, likes: 334, note: "公式の営業案内" }
+    - { post_url: "https://www.instagram.com/reel/DhHZumIIPAW/", author: "@yuki718p", posted_at: 2026-12-19, likes: 80, note: "直近の第三者訪問、住所明記" }
+    - { post_url: "https://www.instagram.com/p/DHkKXn4BUGv/", author: "@tomscafe_ttr", posted_at: 2025-03-24, likes: 44, note: "公式の営業案内" }
+    - { post_url: "https://www.instagram.com/p/DGzPmtnhYaI/", author: "@tomscafe_ttr", posted_at: 2025-03-05, likes: 40, note: "公式の営業案内" }
+    - { post_url: "https://www.instagram.com/p/DFjbfkqh-zz/", author: "@tomscafe_ttr", posted_at: 2025-02-02, likes: 38, note: "公式の営業案内（ステーキ丼の写真）" }
+    - { post_url: "https://www.instagram.com/p/DhNk1c5Iw7W/", author: "@tomonori_yamamasu", posted_at: 2026-12-21, likes: 37, note: "直近の第三者訪問、店の歴史への言及" }
+    - { post_url: "https://www.instagram.com/reel/DbP8dn9PrIQ/", author: "@sanin_food.official", posted_at: 2026-07-26, note: "オムライス紹介、住所明記（いいね数非公開）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-26
+  note: "Maps MCP resolve_names HIGH、search_places第1位も同一place_idで名称・住所（倉吉市丸山町555）・公式Instagram一致。第三者投稿2026-12-19・12-21で営業継続を確認。いいね数は投稿URL直接照会値、非公開1件は省略し末尾配置"
