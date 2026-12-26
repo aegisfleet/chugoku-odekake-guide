@@ -1,0 +1,50 @@
+slug: boulangerie-lichette-shiraki
+name: ブーランジェリー リシェット
+kind: shop
+tags: [パン屋, ベーカリー, 子連れ]
+area: { prefecture: 広島県, label: 広島市安佐北区・白木町三田 }
+summary: 広島市中心部から車で40分ほど、白木街道沿いにある人気のパン屋。100種類以上のパンが並び、名物は塩パンのカリカリ食感をパン全体に広げた「つぶし塩あんぱん」。取材のたびに新しいパンが増えるというアイデア豊富な店主が手がけ、隣のフリースペースで焼きたてをその場で食べられる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DhUyfqXPgKG/"
+  author: "@boulangerie_lichette"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ブーランジェリー+リシェット+広島市安佐北区白木町"
+maps_cid: "6182807305748234550"
+maps_place_id: "ChIJaVEz7sl5UDURNkHQlXy-zVU"
+featured: false
+status: active
+added_at: 2026-12-26
+
+official:
+  instagram: "@boulangerie_lichette"
+  instagram_url: "https://www.instagram.com/boulangerie_lichette/"
+
+highlights:
+  - 100種類以上のパンが並ぶ
+  - 名物は「つぶし塩あんぱん」
+  - 隣のフリースペースで焼きたてをその場で
+  - 広島市内から車で40分ほど
+
+notices:
+  - { date: 2026-12-26, text: "年末年始は2026年12月28日から2027年1月1日まで休業し、1月2日は9時から15時30分までの営業です（公式アカウントの告知による）。" }
+
+related_posts:
+  captured_at: 2026-12-26
+  found_count: 12
+  items:
+    - { post_url: "https://www.instagram.com/reel/DfHGoTFxGwt/", author: "@hiroshima_tuko", posted_at: 2026-10-30, likes: 1856, note: "店内と名物パンを紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DbKhrlCycib/", author: "@morika_hiroshima", posted_at: 2026-07-23, likes: 1024, note: "白木町の人気パン屋を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DOHQUPaE74c/", author: "@gourmet_robin", posted_at: 2025-09-02, likes: 772, note: "ショーケースに並ぶパンを紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DhUyfqXPgKG/", author: "@boulangerie_lichette", posted_at: 2026-12-24, likes: 422, note: "公式アカウントによる「つぶし塩あんぱん」と店主を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DbKwrU8JmV2/", author: "@yy.piero0704", posted_at: 2026-07-24, likes: 145, note: "子連れで訪れた様子を紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DbW-gR5GgF3/", author: "@kayo750ppy", posted_at: 2026-07-28, likes: 90, note: "店内とパンの写真を紹介するカルーセル投稿" }
+    - { post_url: "https://www.instagram.com/reel/DdBmo6To8Sm/", author: "@redyoshi_island", posted_at: 2026-09-08, likes: 48, note: "人気No.1のつぶし塩あんぱんを紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DdGZkdbBGab/", author: "@hiromi_nari", posted_at: 2026-09-10, note: "白木街道沿いの人気パン屋を紹介するリール（いいね数非公開）" }
+    - { post_url: "https://www.instagram.com/p/Dd4I4Ulj9K2/", author: "@mori.629", posted_at: 2026-09-29, note: "平日でもにぎわう店内とパンを紹介するカルーセル投稿（いいね数非公開）" }
+    - { post_url: "https://www.instagram.com/reel/DbVMgaDBaT3/", author: "@hiroshima_pato", posted_at: 2026-07-28, note: "100種類以上のパンが並ぶ店を紹介するリール（いいね数非公開）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-26
+  note: "Mapsはresolve_names MEDIUM、search_placesで白木町三田の住所・電話番号が一致しピン採用。出典投稿の住所表記（三田3632-3）とMaps登録（三田3623-3）に差異あり。いいね数は投稿URL直接照会値、非公開3件は省略し末尾配置。found_countはInstagram検索で確認できた関連投稿の下限。"
