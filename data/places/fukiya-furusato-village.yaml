@@ -1,0 +1,47 @@
+slug: fukiya-furusato-village
+name: 吹屋ふるさと村
+kind: spot
+tags: [町並み, 日本遺産, 重要伝統的建造物群保存地区, ベンガラ, 歴史]
+area: { prefecture: 岡山県, label: 高梁市成羽町・吹屋 }
+summary: 銅と赤色顔料ベンガラで栄えた山あいの集落で、赤銅色の石州瓦とベンガラ色の格子で統一された町並みが今も残る。「ジャパンレッド」発祥の地として日本遺産に認定され、国の重要伝統的建造物群保存地区でもある。旧吹屋小学校や豪商の邸宅・広兼邸、銅山跡の笹畝坑道など、繁栄の歴史を伝える施設が点在し、赤い町を歩きながら巡れる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DK9aIsnv1Wp/"
+  author: "@sachi.0408"
+maps_url: "https://www.google.com/maps/search/?api=1&query=吹屋ふるさと村+高梁市成羽町吹屋838-2"
+maps_cid: "14723701327867605015"
+maps_place_id: "ChIJ45FJFGLKVjURF_B-IlkYVcw"
+featured: false
+status: active
+added_at: 2026-12-27
+
+official:
+  instagram: "@fukiya_furusato_village"
+  instagram_url: "https://www.instagram.com/fukiya_furusato_village/"
+  website: "http://takahasikanko.or.jp/modules/spot/index.php?content_id=21"
+  website_label: 高梁市観光協会
+
+highlights: [ベンガラ色の町並み, 赤銅色の石州瓦, 旧吹屋小学校, 広兼邸, 笹畝坑道, ベンガラ館]
+
+notices:
+  - { date: "2026-12-27", text: "冬季（12/1〜3/31）は観光施設の開館が10:00〜16:00となり、郷土館・ベンガラ館・笹畝坑道は土・日・月・祝日のみ開館（笹畝坑道は3日前までの事前予約制）。12/29〜1/3は全施設休館（公式Instagram 2026-11-29投稿）。町並み自体の散策は可能" }
+
+related_posts:
+  captured_at: 2026-12-27
+  found_count: 50
+  items:
+    - { post_url: "https://www.instagram.com/p/DK9aIsnv1Wp/", author: "@sachi.0408", posted_at: 2025-06-16, likes: 2610, note: "早朝の赤い町並み散策（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Df4WTWsp_J1/", author: "@otonatabi_japan", posted_at: 2026-11-18, likes: 1265, note: "ベンガラの歴史と町並みの紹介" }
+    - { post_url: "https://www.instagram.com/p/DfRwlaSmsUq/", author: "@setouchifinder", posted_at: 2026-11-03, likes: 560, note: "山あいに広がる赤褐色の町並み" }
+    - { post_url: "https://www.instagram.com/p/DMc349AP6IX/", author: "@fukamurasaki530", posted_at: 2025-07-23, likes: 323, note: "伝建地区の町並みと増えたお店" }
+    - { post_url: "https://www.instagram.com/p/DQIniJCiViP/", author: "@yamabun1202", posted_at: 2025-10-23, likes: 310, note: "ベンガラの赤が際立つ町並み写真" }
+    - { post_url: "https://www.instagram.com/reel/DHZWUVHyfGL/", author: "@oshimu_ji_ko", posted_at: 2025-03-19, likes: 240, note: "石州瓦とベンガラ色の外観が続く通り" }
+    - { post_url: "https://www.instagram.com/p/DhZlTHMmCWD/", author: "@fukiya_furusato_village", posted_at: 2026-12-26, likes: 235, note: "公式。年末の来訪案内" }
+    - { post_url: "https://www.instagram.com/p/DLCvlreS4QO/", author: "@kenzo6117", posted_at: 2025-06-18, likes: 204, note: "べんがらの街並み" }
+    - { post_url: "https://www.instagram.com/p/DOKZx3wk4ug/", author: "@mmkenmm", posted_at: 2025-09-04, likes: 99, note: "ベンガラ漆喰壁と下町の様子" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-27
+  note: "Maps MCP resolve_names HIGH、search_placesでも名称・住所（高梁市成羽町吹屋838-2）一致。公式Instagram直近投稿2026-12-26と第三者2026-11-18投稿で継続を確認。いいね数は投稿URL直接照会値。まとめ投稿は関連から除外。犬島精錬所美術館は12/1〜2月末全日休館のため冬季見送り（春先再検証）"

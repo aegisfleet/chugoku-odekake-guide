@@ -1,0 +1,45 @@
+slug: mouri-shi-teien-hofu
+name: 毛利氏庭園
+kind: spot
+tags: [日本庭園, 史跡・名勝, 旧毛利家本邸, 毛利博物館, 紅葉]
+area: { prefecture: 山口県, label: 防府市・多々良 }
+summary: 防府市多々良にある、旧長州藩主・毛利家の本邸に付属する庭園で、国の名勝に指定されています。池と人工の島・橋を配した池泉回遊式の庭が広大な敷地に広がり、明治・大正期の職人技を集めた近代日本庭園として知られます。隣接する本邸は毛利博物館として公開され、国宝を含む毛利家ゆかりの文化財を展示しており、庭園とあわせて見学できます。藤やツツジ、紅葉など季節の花木も見どころです。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DT3e8KOE5Pc/"
+  author: "@mizuki16727"
+maps_url: "https://www.google.com/maps/search/?api=1&query=毛利氏庭園+防府市多々良1-15-1"
+maps_cid: "17654656114748805671"
+maps_place_id: "ChIJcefJYNmSRDURJ9JHrzLwAfU"
+featured: false
+status: active
+added_at: 2026-12-27
+
+official:
+  website: "https://mohri-museum.com/"
+  website_label: 公式サイト（毛利博物館）
+
+highlights: [国指定名勝の池泉回遊式庭園, "約25,000坪の広大な敷地", 旧毛利家本邸（国の重要文化財）, 毛利博物館の国宝・文化財展示, "季節の花木（藤・ツツジ・紅葉）"]
+
+notices:
+  - { date: "2026-12-27", text: "毛利博物館は12月22日〜12月31日まで年末休館中です（公式サイト2026年12月22日付お知らせ）。毛利氏庭園自体は同期間も営業しています。" }
+
+related_posts:
+  captured_at: 2026-12-27
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/DT3e8KOE5Pc/", author: "@mizuki16727", posted_at: 2026-01-24, likes: 662, note: "冬の庭園と池を巡る訪問カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DaXmh24qvio/", author: "@kinnniku_zinnzya", posted_at: 2026-07-04, likes: 493, note: "毛利氏庭園・毛利博物館を紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DUojVnpk6hV/", author: "@tabivit_japan", posted_at: 2026-02-12, likes: 320, note: "5月撮影の庭園写真カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DG5LCFavpKf/", author: "@oidemase_yamaguchi", posted_at: 2026-03-07, likes: 266, note: "山口県観光連盟公式による早春の庭園・博物館紹介" }
+    - { post_url: "https://www.instagram.com/p/DQv21IPEutH/", author: "@tabitabi_hofu", posted_at: 2025-11-07, likes: 178, note: "芝生広場で開催された紅茶の会イベントの様子" }
+    - { post_url: "https://www.instagram.com/p/DRbwp0ikkaq/", author: "@shoji_miyazaki", posted_at: 2025-11-24, likes: 82, note: "紅葉狩りの時期の庭園写真" }
+    - { post_url: "https://www.instagram.com/reel/DJ6bLakv_Bu/", author: "@fujiwara2000", posted_at: 2025-05-21, likes: 72, note: "本邸・庭園を巡るツーリング訪問リール" }
+    - { post_url: "https://www.instagram.com/reel/Dam-rDQplbh/", author: "@yamaguchi_trip_guide", posted_at: 2026-07-10, likes: 71, note: "山口県公式（繁体字）による庭園紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DKJ8a9Yzk1M/", author: "@amabie_mikan", posted_at: 2025-05-27, note: "藤の花と池、本邸の部屋を写した写真カルーセル（いいね非公開のため末尾）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-27
+  note: "Maps MCP resolve_namesはMEDIUMだがsearch_placesで同一place_id、名称『毛利氏庭園』・住所（防府市多々良1-15-1）・公式サイト（mohri-museum.com）が一致。公式サイトで博物館の年末休館（12/22〜31）と庭園営業継続を確認。出典・関連投稿は全件投稿URL直接照会で著者確認、いいね数は直接照会値（@amabie_mikanは非公開）"

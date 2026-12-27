@@ -1,0 +1,47 @@
+slug: hiroshima-prefectural-art-museum
+name: 広島県立美術館
+kind: activity
+tags: [美術館, 所蔵作品展, 日本画, 縮景園隣接]
+area: { prefecture: 広島県, label: 広島市中区・上幟町 }
+summary: 縮景園に隣接する県立の美術館で、広島県ゆかりの作家・作品を積極的に集めて見せる所蔵作品展が柱。日本画の名品から新収蔵品までを展示室ごとに切り替えて紹介し、学芸員によるギャラリートークやライブ配信も行われている。特別展とあわせ、庭園散策と組み合わせて半日過ごせる場所。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DTXOfJxj4D4/"
+  author: "@hiroshima_jpn"
+maps_url: "https://www.google.com/maps/search/?api=1&query=広島県立美術館+広島市中区上幟町2-22"
+maps_cid: "17144598452215734125"
+maps_place_id: "ChIJI-WaP6mYWjURbd8H0XTZ7e0"
+featured: false
+status: active
+added_at: 2026-12-27
+
+official:
+  instagram: "@hiroshima_pref_art_museum"
+  instagram_url: "https://www.instagram.com/hiroshima_pref_art_museum/"
+  website: "https://www.hpam.jp/"
+  website_label: 公式サイト
+
+highlights: [広島ゆかりの作品を集めた所蔵作品展, 日本画の名品と収集の歩み, 学芸員のギャラリートーク・ライブ配信, 季節ごとの特別展, 縮景園と合わせて巡れる立地]
+
+notices:
+  - { date: "2026-12-27", text: "年末年始は2026年12月25日から2027年1月1日まで休館です。月曜も原則休館（祝日・振替休日や一部の特別展期間は開館）のため、来館前に公式サイトの開館情報を確認してください。" }
+
+related_posts:
+  captured_at: 2026-12-27
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/p/DX4Di9tgXof/", author: "@hiroshima_pref_art_museum", posted_at: 2026-05-03, likes: 298, note: "公式の無料観覧日案内" }
+    - { post_url: "https://www.instagram.com/p/DZzrCFfBqft/", author: "@hiroshima_pref_art_museum", posted_at: 2026-06-20, likes: 171, note: "所蔵作品展で日本画の名品と修復作品を紹介する公式投稿" }
+    - { post_url: "https://www.instagram.com/reel/DTXOfJxj4D4/", author: "@hiroshima_jpn", posted_at: 2026-01-11, likes: 165, note: "県公式が所蔵作品展と広島ゆかり作品の収集方針を紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DNSgq_ThCRo/", author: "@hiroshima_pref_art_museum", posted_at: 2025-08-13, likes: 119, note: "所蔵作品展のテーマ展示を他館学芸員と語る公式ライブ" }
+    - { post_url: "https://www.instagram.com/reel/DaNANBDgb2b/", author: "@hiroshima_pref_art_museum", posted_at: 2026-06-30, likes: 96, note: "新収蔵作品展を学芸員が案内する公式ライブ配信" }
+    - { post_url: "https://www.instagram.com/p/DPL6HFHAQaB/", author: "@hiroshima_pref_art_museum", posted_at: 2025-09-29, likes: 69, note: "所蔵作品展の展示室からギャラリートーク配信を告知する公式投稿" }
+    - { post_url: "https://www.instagram.com/p/Dc_JirhmAW_/", author: "@fumiko.whitepastelart", posted_at: 2026-09-07, likes: 66, note: "当館で開かれた公募展の終了報告と出品作の紹介" }
+    - { post_url: "https://www.instagram.com/p/DMOyty3hM9L/", author: "@home05_event", posted_at: 2025-07-17, likes: 42, note: "当館での特別展初日の開幕式の様子" }
+    - { post_url: "https://www.instagram.com/reel/DedF-kXzj8K/", author: "@kayookauchi", posted_at: 2026-10-13, likes: 35, note: "美術館と隣の縮景園をのんびり巡った来館リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-27
+  note: "Maps MCP resolve_names HIGH、search_placesで名称・住所（広島市中区上幟町2-22）・公式サイト hpam.jp が一致。ひろしま美術館・広島市現代美術館とは別施設で混入投稿は除外。年末年始休館（2026-12-25〜2027-01-01）は公式と整合。出典・関連9件は全件投稿URL直接照会で著者・いいね数・投稿日を確認。展覧会主役の投稿は出典・関連とも除外"

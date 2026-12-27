@@ -1,0 +1,47 @@
+slug: gurutto-matsue-horikawa-meguri
+name: ぐるっと松江堀川めぐり（堀川遊覧船）
+kind: activity
+tags: [遊覧船, 松江城, 城下町, こたつ船, 風鈴船]
+area: { prefecture: 島根県, label: 松江市・黒田町 }
+summary: 国宝・松江城を囲むお堀を、屋根付きの小さな遊覧船で一周する松江観光の定番アクティビティ。約3.7km・約50分のコースでは、石垣や塩見縄手の武家屋敷を水面近くから眺められ、低い橋の下では屋根が下がって乗客も身をかがめる名物シーンがある。船頭さんの案内や歌も楽しみの一つで、冬はこたつ船、夏は風鈴船と季節の装いが変わる。乗船場は3か所あり、一日券で途中下船して城下町散策と組み合わせられる。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DEJY3vQBB3h/"
+  author: "@shimanekko_kankou"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ぐるっと松江堀川めぐり+ふれあい広場乗船場+松江市黒田町507-1"
+maps_cid: "678883385579530422"
+maps_place_id: "ChIJfzTUIQkFVzURtuhhodfgawk"
+featured: false
+status: active
+added_at: 2026-12-27
+
+official:
+  instagram: "@horikawameguri_matsue"
+  instagram_url: "https://www.instagram.com/horikawameguri_matsue/"
+  website: "https://www.matsue-horikawameguri.jp/"
+  website_label: 公式サイト
+
+highlights: ["約3.7km・約50分のお堀一周コース", "低い橋で屋根が下がる名物シーン", "船頭さんの案内と歌", "冬のこたつ船・夏の風鈴船", "乗船場3か所と一日券での途中下船"]
+
+notices:
+  - { date: "2026-12-27", text: "公式サイトの2026年12月26日付運航情報で、激しい降雪のため12月26日・27日の両日運休と案内されています。荒天・降雪時は運休やコース変更があるため、訪問前に公式サイトの運航情報を確認してください。" }
+
+related_posts:
+  captured_at: 2026-12-27
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/p/DEJY3vQBB3h/", author: "@shimanekko_kankou", posted_at: 2024-12-29, likes: 2269, note: "しまねっこ公式。こたつ船で冬のお堀をめぐる様子（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DGFxV2xvz6i/", author: "@chen_golden", posted_at: 2025-02-15, likes: 211, note: "こたつ船と船頭さんの歌、約50分の乗船記録" }
+    - { post_url: "https://www.instagram.com/p/DNkHCb1TNi0/", author: "@kameyamayaki", posted_at: 2025-08-20, likes: 140, note: "夏の乗船記録。船上から城下町の水辺を眺める" }
+    - { post_url: "https://www.instagram.com/p/DNrE_NX5nJ3/", author: "@yoshiaki6365", posted_at: 2025-08-23, likes: 117, note: "船首から松江城方面を望む夏の景色" }
+    - { post_url: "https://www.instagram.com/p/DFK3qAEvci1/", author: "@tako3104", posted_at: 2025-01-23, likes: 89, note: "低い橋くぐりとこたつ船の冬の乗船記録" }
+    - { post_url: "https://www.instagram.com/p/DXmFLaxEe7H/", author: "@takashi.usami.1226", posted_at: 2026-04-26, likes: 81, note: "雨上がりにほぼ貸切状態で乗船できた記録" }
+    - { post_url: "https://www.instagram.com/p/DhG-janEx6j/", author: "@kayokoshimoda", posted_at: 2026-12-19, likes: 47, note: "直近の冬の乗船記録。年間パスポート利用の様子" }
+    - { post_url: "https://www.instagram.com/reel/DQyyZF2E2tz/", author: "@mi_____s_a", posted_at: 2025-11-08, likes: 37, note: "船頭さんの歌を聞きながらの乗船動画" }
+    - { post_url: "https://www.instagram.com/reel/DUrqGR3kUZY/", author: "@shirube", posted_at: 2026-02-13, likes: 32, note: "冬限定こたつ船の紹介リール。大手前広場乗船場から乗船" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-27
+  note: "Maps MCP resolve_names HIGH、search_placesでも同place_idが『ぐるっと松江堀川めぐり ふれあい広場乗船場(黒田町)』・住所松江市黒田町507-1・公式サイト一致でCID取得。同住所の管理事務所ピンは使わず乗船場ピンを採用。公式サイト2026-12-26付運航情報（降雪で12/26・27運休）と第三者直近投稿2026-12-19乗船で営業継続を確認。いいね数は全件投稿URL直接照会値。松江城主役の投稿は関連から除外"

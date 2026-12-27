@@ -1,0 +1,47 @@
+slug: tottori-prefectural-museum-of-art
+name: 鳥取県立美術館
+kind: activity
+tags: [美術館, 現代アート, 槇文彦建築, ミュージアムカフェ, 子連れ]
+area: { prefecture: 鳥取県, label: 倉吉市・駄経寺町 }
+summary: 2025年3月に倉吉市に開館した、鳥取県立博物館の美術部門コレクションを引き継ぐ県立美術館。槇文彦設計の開放的な建物と広い芝生の前庭が特徴で、アンディ・ウォーホルの《ブリロ・ボックス》など話題作を含むコレクション展と、時期ごとに替わる企画展の両方を楽しめる。1階には入館料なしで使えるミュージアムカフェもある。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DMCspexpqxX/"
+  author: "@tottori_trip_"
+maps_url: "https://www.google.com/maps/search/?api=1&query=鳥取県立美術館+倉吉市駄経寺町2-3-12"
+maps_cid: "14655198779223393775"
+maps_place_id: "ChIJgWRRr8rZVTUR70VZpKS5Ycs"
+featured: false
+status: active
+added_at: 2026-12-27
+
+official:
+  instagram: "@tottori_moa_2025"
+  instagram_url: "https://www.instagram.com/tottori_moa_2025/"
+  website: "https://tottori-moa.jp/"
+  website_label: 公式サイト
+
+highlights: [アンディ・ウォーホル《ブリロ・ボックス》, 槇文彦設計の開放的な建築と芝生の前庭, コレクション展と企画展の二本立て, 1階ミュージアムカフェGARDEN, 倉吉パークスクエア隣接の立地]
+
+notices:
+  - { date: "2026-12-27", text: "2026年12月28日〜2027年1月3日は年末年始休館、2027年は1月4日から開館（公式Instagram 2026-12-27投稿）" }
+
+related_posts:
+  captured_at: 2026-12-27
+  found_count: 27
+  items:
+    - { post_url: "https://www.instagram.com/p/DZznUJCkyrh/", author: "@nomura60kg", posted_at: 2026-06-20, likes: 735, note: "柔道家・野村忠宏さんが館長案内でコレクション展とポップアート展を巡った訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DMCspexpqxX/", author: "@tottori_trip_", posted_at: 2025-07-13, likes: 366, note: "開館と企画展、住所まで紹介する地域情報アカウントの訪問カルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DE4eEsto4J9/", author: "@tottori_moa_2025", posted_at: 2025-01-16, likes: 152, note: "開館に向け県立博物館から《ブリロ・ボックス》等を移転する作業を公開した公式投稿" }
+    - { post_url: "https://www.instagram.com/p/DIh_IOWzl3B/", author: "@lamodajp", posted_at: 2025-04-17, likes: 122, note: "ウォーホルやピカソなど収蔵作品を点名とともに記録した訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DHxgKj4hbTi/", author: "@toma_shiba", posted_at: 2025-03-29, likes: 103, note: "開館前日の祝賀イベントと前庭の様子を紹介する投稿" }
+    - { post_url: "https://www.instagram.com/p/DWBSUqBkWuN/", author: "@risako_hayashi", posted_at: 2026-03-18, likes: 97, note: "企画展「CONNEXIONS」の見どころを伝える訪問投稿" }
+    - { post_url: "https://www.instagram.com/p/DdSJ1VHT76U/", author: "@kazz0517s", posted_at: 2026-09-15, likes: 90, note: "吹き抜けと木の回廊が印象的な館内建築の写真投稿" }
+    - { post_url: "https://www.instagram.com/p/DRNygGPEjLX/", author: "@miwatana2", posted_at: 2025-11-19, likes: 41, note: "《ブリロ・ボックス》の展示風景を写した投稿" }
+    - { post_url: "https://www.instagram.com/p/DUXb2VCD1pZ/", author: "@yoshimurakeni", posted_at: 2026-02-05, likes: 38, note: "山下清の砂丘を描いた作品を目当てに再訪した記録" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-27
+  note: "Google Maps MCP resolve_names HIGH、search_placesで名称「鳥取県立美術館」・住所 倉吉市駄経寺町2丁目3-12・公式サイト tottori-moa.jp が一致。出典投稿の住所表記とも一致し、鳥取市の県立博物館（既掲載）とは別施設。公式Instagram直近投稿2026-12-27で年末年始休館と2027-01-04開館を告知しており開館継続。いいね数は全件投稿URL直接照会値。Days.（倉吉）は自店ピン依然未確認でピン待ち継続"
