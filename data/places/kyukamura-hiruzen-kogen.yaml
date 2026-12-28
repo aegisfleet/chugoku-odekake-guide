@@ -1,0 +1,44 @@
+slug: kyukamura-hiruzen-kogen
+name: 休暇村蒜山高原
+kind: stay
+tags: [温泉, ビュッフェ, 高原リゾート, キャンプ, 子連れ, 蒜山三座]
+area: { prefecture: 岡山県, label: 真庭市・蒜山高原 }
+summary: 蒜山三座を正面に望む高原のリゾートホテルで、客室やテラスから牧歌的な山並みを眺めながら過ごせます。天然ラドン温泉「高原の湯」と、地元の食材を活かした高原ビュッフェが評判で、朝食の手作りカスタードのフレンチトーストを目当てにする宿泊者も多いようです。春から秋は併設の蒜山高原キャンプ場、冬はキッズスノーパークもあり、季節ごとに違う高原の楽しみ方ができます。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DTyl5iyE7qw/"
+  author: "@seimun1210"
+maps_url: "https://www.google.com/maps/search/?api=1&query=休暇村蒜山高原+真庭市蒜山上福田1205-281"
+maps_cid: "4666153146715040185"
+maps_place_id: "ChIJf8SsAH2IVjURuWmFiZCBwUA"
+featured: false
+status: active
+added_at: 2026-12-28
+
+official:
+  instagram: "@kyukamurahiruzenkogen"
+  instagram_url: "https://www.instagram.com/kyukamurahiruzenkogen/"
+  website: "https://www.qkamura.or.jp/hiruzen/"
+  website_label: 公式サイト
+
+highlights: [蒜山三座を望む高原リゾートホテル, 天然ラドン温泉「高原の湯」, 手作りカスタードの高原フレンチトーストが人気の朝食ビュッフェ, 蒜山ジャージー牛乳など地元食材のビュッフェ, 春から秋は蒜山高原キャンプ場を併設, 冬はひるぜんキッズスノーパーク]
+
+related_posts:
+  captured_at: 2026-12-28
+  found_count: 11
+  items:
+    - { post_url: "https://www.instagram.com/p/DTyl5iyE7qw/", author: "@seimun1210", posted_at: 2026-01-22, likes: 529, note: "朝食ビュッフェ中心の宿泊記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DMupUPgysBh/", author: "@sesaraga", posted_at: 2025-07-30, likes: 313, note: "蒜山高原の景色と客室からの眺めの記録" }
+    - { post_url: "https://www.instagram.com/p/DXdB6T-j4tC/", author: "@kadotamotoshi", posted_at: 2026-04-23, likes: 65, note: "サイクリング滞在で温泉と桜に触れた投稿" }
+    - { post_url: "https://www.instagram.com/reel/DhRN0zzz-Jn/", author: "@call_me_tetsuji", posted_at: 2026-12-23, likes: 17, note: "朝食ビュッフェのリール" }
+    - { post_url: "https://www.instagram.com/p/DhZ90OgnYNp/", author: "@hrkargslo", posted_at: 2026-12-26, likes: 11, note: "雪の蒜山での家族宿泊記録" }
+    - { post_url: "https://www.instagram.com/reel/DhbXfqeTA0F/", author: "@grandseiko_journey", posted_at: 2026-12-27, likes: 5, note: "朝食ビュッフェのリール" }
+    - { post_url: "https://www.instagram.com/p/De4Xc1nGPRG/", author: "@yuko.smily", posted_at: 2026-10-24, likes: 4, note: "客室・テラス・温泉に触れた宿泊記録" }
+    - { post_url: "https://www.instagram.com/p/Df3BxP-zsWz/", author: "@hama.shiro", posted_at: 2026-11-18, likes: 3, note: "朝食メニューの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DhaNGJgNOGB/", author: "@kyukamura_seiha", posted_at: 2026-12-26, likes: 2, note: "朝食ビュッフェのリール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-28
+  note: "出典・関連投稿は単独主役の第三者投稿のみ採用し、いいね数と著者は投稿URL直接照会で確認。Maps MCP resolve_namesはMEDIUMだがsearch_placesで名称・住所が一致しPlace IDも同一のためピン確認済みとして記録。2026年12月下旬の第三者宿泊投稿複数で営業継続を確認。他県の休暇村とは別施設であることを投稿文・場所タグ・住所で切り分け済み"

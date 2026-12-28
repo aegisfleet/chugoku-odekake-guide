@@ -1,0 +1,25 @@
+username: charm_tottori
+name: "いろとっと"
+platform: instagram
+url: https://www.instagram.com/charm_tottori/
+verified: false
+areas:
+  - 鳥取県
+genres:
+  - グルメ
+  - おでかけ
+note: "鳥取県全域のグルメやおでかけスポットを継続して紹介するアカウント。投稿数が紹介スポット数にほぼ等しい形で、県内各地の店や場所を積み重ねて発信している。"
+followers: 646
+posts: 530
+captured_at: "2026-12-28"
+popular_posts:
+  captured_at: "2026-12-28"
+  items:
+    - post_url: https://www.instagram.com/p/DhNQe47IB2U/
+      likes: 50
+      posted_at: "2026-12-21"
+      note: "鳥取駅近くの味噌ラーメン店の営業再開レポ"
+    - post_url: https://www.instagram.com/p/DVL1GkiAe5G/
+      likes: 31
+      posted_at: "2026-02-25"
+      note: "古民家カフェ一凛のカフェタイム紹介"

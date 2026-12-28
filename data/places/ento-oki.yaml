@@ -1,0 +1,44 @@
+slug: ento-oki
+name: Entô
+kind: stay
+tags: [ホテル, 隠岐, 海士町, ジオパーク, オーシャンビュー, サウナ]
+area: { prefecture: 島根県, label: 隠岐郡海士町・福井 }
+summary: 隠岐ユネスコ世界ジオパークの中ノ島・海士町にある、島前カルデラの海を一面の窓から望む宿泊施設です。客室はテレビのない静かな造りで、行き交う定期船や夕景・星空を眺めながら過ごす滞在が投稿で繰り返し語られています。館内にはジオパークの展示や島の人も使える図書スペースがあり、宿泊だけでなく島の拠点としての性格も持ちます。地の食材を使ったコース料理や朝食、サウナ付き客室への言及も多い宿です。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DMhpHuKT1yX/"
+  author: "@miyare38"
+maps_url: "https://www.google.com/maps/search/?api=1&query=Entô+隠岐郡海士町福井1375-1"
+maps_cid: "13403825901796031221"
+maps_place_id: "ChIJP1WCd_PWVzUR9Xq7I6T0A7o"
+featured: false
+status: active
+added_at: 2026-12-28
+
+official:
+  instagram: "@ento_oki"
+  instagram_url: "https://www.instagram.com/ento_oki/"
+  website: "https://ento-oki.jp"
+  website_label: 公式サイト
+
+highlights: [島前カルデラを望む一面窓のオーシャンビュー客室, 隠岐ユネスコ世界ジオパークの泊まれる拠点, ジオパーク展示と図書スペースのある複合施設, 地の食材のコース料理と朝食, サウナ付きの客室, 菱浦港から徒歩圏内]
+
+related_posts:
+  captured_at: 2026-12-28
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/p/DMhpHuKT1yX/", author: "@miyare38", posted_at: 2025-07-25, likes: 3950, note: "窓からの船と海、サウナ、コース料理の宿泊記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DRKB1kgEjEX/", author: "@ri7tin1025", posted_at: 2025-11-17, likes: 3796, note: "絶景の部屋と図書館・ギャラリーの宿泊記録" }
+    - { post_url: "https://www.instagram.com/p/DaXrnFeGqGK/", author: "@junna", posted_at: 2026-07-04, likes: 1988, note: "カルデラと星空・日の出を眺める滞在記録" }
+    - { post_url: "https://www.instagram.com/p/DMy8QE4Buur/", author: "@shimanekko_kankou", posted_at: 2025-08-01, likes: 1920, note: "しまねっこ公式による泊まれる拠点施設の紹介" }
+    - { post_url: "https://www.instagram.com/p/DSrs2e8kcju/", author: "@shidamizuki", posted_at: 2025-12-25, likes: 1629, note: "空間と食事を楽しむ宿泊記録" }
+    - { post_url: "https://www.instagram.com/reel/DbIPXzSyHJ6/", author: "@shiho_zekkei", posted_at: 2026-07-23, likes: 1367, note: "額縁のような窓から定期船を眺めるリール" }
+    - { post_url: "https://www.instagram.com/p/DZ49wLGFKXt/", author: "@tanakaofficial", posted_at: 2026-06-22, likes: 1289, note: "展示室・図書スペースとコース料理の宿泊記録" }
+    - { post_url: "https://www.instagram.com/p/DXGyNukgZlb/", author: "@miku_instastory", posted_at: 2026-04-14, likes: 458, note: "広い窓の客室での滞在記録" }
+    - { post_url: "https://www.instagram.com/p/Dd0Qt7ak_DH/", author: "@monami176", posted_at: 2026-09-28, note: "展示部門と融合した複合型施設としての紹介（いいね非公開のため末尾）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-28
+  note: "出典・関連投稿はいずれもEntô単独主役で、海士町・隠岐のエリア表記が住所と一致。同名別施設なし。公式アカウントの2026-12-28投稿で営業継続確認。Maps MCP resolve_names HIGH、search_placesで名称・住所・公式サイト一致。全件投稿URL直接照会で著者・いいね数を確認（@monami176は非公開）"

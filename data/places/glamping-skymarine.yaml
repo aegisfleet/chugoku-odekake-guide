@@ -1,0 +1,40 @@
+slug: glamping-skymarine
+name: グランピングスカイマリン
+kind: stay
+tags: [グランピング, ドームテント, オーシャンビュー, サウナ, 釣り, ペット可]
+area: { prefecture: 広島県, label: 豊田郡大崎上島町・東野 }
+summary: 瀬戸内海に浮かぶ大崎上島の海沿いに立つグランピング施設で、オーシャンビューのドームテントに泊まれます。客室にはジャグジー露天風呂があり、部屋の前から釣りを楽しめるのも大きな特徴です。アウトドアサウナやマリンスポーツ、愛犬と泊まれるドッグラン付きサイトもあり、島ならではの海の時間を満喫できます。併設レストランでは釣り堀で釣った魚をその場で味わえます。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DEroZldPJLo/"
+  author: "@mippy34"
+maps_url: "https://www.google.com/maps/search/?api=1&query=グランピングスカイマリン+大崎上島町東野鮴崎5509-13"
+maps_cid: "15251602050384601977"
+maps_place_id: "ChIJU3HrDHJDUDUReSPLJEKTqNM"
+featured: false
+status: active
+added_at: 2026-12-28
+
+official:
+  instagram: "@aquaroom_skymarine"
+  instagram_url: "https://www.instagram.com/aquaroom_skymarine/"
+  website: "https://gp-skymarine.com/"
+  website_label: 公式サイト
+
+highlights: [オーシャンビューのドームテント, ジャグジー露天風呂付き客室, 部屋の前から釣りができる, アウトドアサウナとプライベートビーチ, ドッグラン付きサイトで愛犬と宿泊可, 釣り堀併設レストランで釣った魚をその場で調理]
+
+related_posts:
+  captured_at: 2026-12-28
+  found_count: 5
+  items:
+    - { post_url: "https://www.instagram.com/reel/DEroZldPJLo/", author: "@mippy34", posted_at: 2025-01-11, likes: 11150, note: "部屋から釣りができるグランピングとして紹介（出典投稿、PR表記あり）" }
+    - { post_url: "https://www.instagram.com/reel/DFC0zTvPtfe/", author: "@rintacomippy", posted_at: 2025-01-20, likes: 2980, note: "釣りができるグランピング滞在のリール" }
+    - { post_url: "https://www.instagram.com/reel/DaMVZoczOKt/", author: "@cafeiko.hh", posted_at: 2026-06-30, likes: 145, note: "女子旅での訪問とサウナへの言及" }
+    - { post_url: "https://www.instagram.com/p/DJzP4RDT9Nk/", author: "@a.tu_12.a", posted_at: 2025-05-19, likes: 105, note: "グランピング宿泊と釣り体験の記録" }
+    - { post_url: "https://www.instagram.com/reel/DNV7-vzJnIM/", author: "@riiiiiisa._.mauloa._.yamapi", posted_at: 2025-08-15, likes: 8, note: "住所明記の宿泊レビュー" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-28
+  note: "出典・関連投稿はいずれも大崎上島のグランピングスカイマリンを主役とし、投稿内の住所ヒントと施設情報が一致。同名別施設なし。Maps MCP search_placesで名称・住所・電話・公式サイトが一致するピンを確認（resolve_namesはMEDIUMで別IDを返したため不採用）。公式アカウントの2026-12-24投稿と公式サイトで営業継続を確認。全件投稿URL直接照会で著者・いいね数を確認"

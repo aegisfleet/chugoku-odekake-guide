@@ -1,0 +1,42 @@
+slug: kominka-cafe-ichirin
+name: 古民家カフェ一凛
+kind: shop
+tags: [カフェ, 古民家カフェ, ランチ, スンドゥブチゲ, 韓国料理, スイーツ]
+area: { prefecture: 鳥取県, label: 鳥取市・東町 }
+summary: 久松公園と仁風閣の向かいに立つ、築70年の古民家を改装した小さなカフェです。看板メニューは熱々のスンドゥブチゲの定食で、カルビ丼などのランチや、手作りケーキ・杏仁豆腐といった甘味も楽しめます。ポジャギ（韓国のパッチワーク）と器に囲まれた落ち着いた店内で、韓国茶とともにゆったり過ごせる一軒です。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DJVOLyYoAFX/"
+  author: "@tottorizumu"
+maps_url: "https://www.google.com/maps/search/?api=1&query=一凛+鳥取市東町2丁目301-2"
+maps_cid: "8250108206514375085"
+maps_place_id: "ChIJn6VmOACPVTURrQnT77NFfnI"
+featured: false
+status: active
+added_at: 2026-12-28
+
+official:
+  instagram: "@ichi.rin777"
+  instagram_url: "https://www.instagram.com/ichi.rin777/"
+
+highlights: [築70年の古民家をリノベーションした落ち着いた店内, 名物のスンドゥブチゲ定食, カルビ丼などのランチメニュー, 手作りケーキや自家製杏仁豆腐などのスイーツ, なつめ茶・柚子茶などの韓国茶, ポジャギとうつわのしつらえと久松公園を望む窓際席]
+
+related_posts:
+  captured_at: 2026-12-28
+  found_count: 11
+  items:
+    - { post_url: "https://www.instagram.com/p/DJVOLyYoAFX/", author: "@tottorizumu", posted_at: 2025-05-07, likes: 601, note: "新店舗として紹介する投稿（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DHeriwrzd14/", author: "@tottori.gc_k3588", posted_at: 2025-03-22, likes: 246, note: "オープン直後の来店記録" }
+    - { post_url: "https://www.instagram.com/reel/DVIcRXyEQAG/", author: "@rindaman1114", posted_at: 2026-02-24, likes: 154, note: "カルビ丼ランチのリール" }
+    - { post_url: "https://www.instagram.com/p/DTu5UOXE3zn/", author: "@plus_tottori_maki", posted_at: 2026-01-20, likes: 104, note: "窓際席でスンドゥブを味わう記録" }
+    - { post_url: "https://www.instagram.com/p/DMR0Cg3hVAr/", author: "@d_oka_3", posted_at: 2025-07-19, likes: 104, note: "豆腐チゲのランチ記録" }
+    - { post_url: "https://www.instagram.com/p/DgvyDsmyrnB/", author: "@ichi.rin777", posted_at: 2026-12-10, likes: 103, note: "公式アカウントによるスンドゥブチゲの投稿" }
+    - { post_url: "https://www.instagram.com/p/DKya5EeyOtX/", author: "@ichi.rin777", posted_at: 2025-06-12, likes: 59, note: "公式アカウントによる杏仁豆腐の投稿" }
+    - { post_url: "https://www.instagram.com/p/DVL1GkiAe5G/", author: "@charm_tottori", posted_at: 2026-02-25, likes: 31, note: "ケーキと韓国茶のカフェタイム紹介" }
+    - { post_url: "https://www.instagram.com/p/DUy-b-AkiPk/", author: "@omitsukomitsu", posted_at: 2026-02-16, likes: 24, note: "トマトチーズスンドゥブチゲの記録" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-28
+  note: "Maps MCP resolve_names（名称＋住所）HIGH、search_placesで名称・住所・電話・公式IGリンク一致。出典・関連投稿は全件投稿URL直接照会で著者・いいね数を確認。公式直近投稿2026-12-10で営業継続確認。同名別店なし。Days.（倉吉）は自店ピン未確認のため見送り"

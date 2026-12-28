@@ -1,0 +1,42 @@
+slug: yanai-shirakabe-machinami
+name: 柳井白壁の町並み
+kind: spot
+tags: [町並み, 歴史, 散策, 金魚ちょうちん]
+area: { prefecture: 山口県, label: 柳井市・古市金屋 }
+summary: 江戸時代に瀬戸内海交易で栄えた商家町で、白漆喰の町家が石畳の街路の両側に連なる保存地区です。軒先に揺れる赤い金魚ちょうちんが白壁に映え、短い通りをゆっくり歩くだけで往時の商都の面影を感じられます。商家博物館や資料館、体験施設も町並みに点在し、街歩きとあわせて立ち寄れます。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DLRgH-LPhAl/"
+  author: "@suzubell2022"
+maps_url: "https://www.google.com/maps/search/?api=1&query=柳井白壁の町並み+柳井市柳井津"
+maps_cid: "13894836294916927166"
+maps_place_id: "ChIJl3hQqHs9RTURvm66Av5f1MA"
+featured: false
+status: active
+added_at: 2026-12-28
+
+official:
+  website: "https://www.city-yanai.jp/site/kanko-shisetsu/shirakabenomachinami.html"
+  website_label: 柳井市公式観光案内
+
+highlights: [金魚ちょうちんが揺れる軒先, 石畳の街路に連なる白壁の商家町家, 重要伝統的建造物群保存地区, 商家博物館むろやの園, 国森家住宅, やない西蔵での体験]
+
+related_posts:
+  captured_at: 2026-12-28
+  found_count: 13
+  items:
+    - { post_url: "https://www.instagram.com/p/DLRgH-LPhAl/", author: "@suzubell2022", posted_at: 2025-06-24, likes: 3702, note: "金魚ちょうちんが揺れる白壁の街路（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DOZVY5yEwaf/", author: "@yamaguchiwaxtusyoi", posted_at: 2025-09-10, likes: 339, note: "白壁の町並み散策の紹介" }
+    - { post_url: "https://www.instagram.com/p/DFW463pJsBZ/", author: "@pickala7", posted_at: 2025-01-28, likes: 72, note: "バイクと白壁の街並み" }
+    - { post_url: "https://www.instagram.com/p/DhIVZAjkYKE/", author: "@arupiko1126", posted_at: 2026-12-19, likes: 46, note: "金魚ちょうちんの飾られた町並み" }
+    - { post_url: "https://www.instagram.com/p/DhHX9SxHcjq/", author: "@mandarin_org", posted_at: 2026-12-19, likes: 36, note: "古市金屋の街歩き記録" }
+    - { post_url: "https://www.instagram.com/reel/DW6SWeTkRCl/", author: "@dongurikyodai", posted_at: 2026-04-09, likes: 22, note: "白壁の町並みを巡るリール" }
+    - { post_url: "https://www.instagram.com/p/DIyTXXNBhcg/", author: "@sunnyworldkanoya", posted_at: 2025-04-23, likes: 19, note: "白壁の街並みの散策紹介" }
+    - { post_url: "https://www.instagram.com/p/DFEPe-aT-Q7/", author: "@mixed_nuts02", posted_at: 2025-01-21, note: "町並み内の店と金魚ちょうちん（いいね非公開のため末尾）" }
+    - { post_url: "https://www.instagram.com/reel/DbGNdCLhUTi/", author: "@caco3664", posted_at: 2026-07-22, note: "白壁の町並み散策のリール（いいね非公開のため末尾）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-28
+  note: "町並み自体のピンを確認。Maps MCP resolve_names HIGH、search_placesで名称・住所（柳井市柳井津）一致、CID取得済み。柳井市公式観光案内ページの現行掲載と2026年12月の現地投稿で公開継続を確認。出典・関連投稿は全件投稿URL直接照会で著者・いいね数を確認（非公開2件は末尾）"
