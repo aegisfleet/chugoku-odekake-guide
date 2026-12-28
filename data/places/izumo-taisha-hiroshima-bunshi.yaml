@@ -1,0 +1,48 @@
+slug: izumo-taisha-hiroshima-bunshi
+name: 出雲大社 広島分祠
+kind: spot
+tags: [神社, 縁結び, 初詣, 眺望, しめ縄]
+area: { prefecture: 広島県, label: 安芸郡府中町・山田 }
+summary: 府中町の高台に鎮座する、出雲大社の広島分祠。大きな鳥居と注連縄のある社殿からは広島の街並みや瀬戸内海を望め、縁結びの神として親しまれている。参拝作法は二礼・四拍手・一礼で、正月の初詣スポットとしても紹介される。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/Dhd28YVSl_0/"
+  author: "@gourmet_robin"
+maps_url: "https://www.google.com/maps/search/?api=1&query=出雲大社+広島分祠+安芸郡府中町山田5丁目4-1"
+maps_cid: "15049892724565967516"
+maps_place_id: "ChIJBWo127ufWjURnIJ9-7H129A"
+featured: false
+status: active
+added_at: 2026-12-28
+
+official:
+  instagram: "@izumo_hiroshima"
+  instagram_url: "https://www.instagram.com/izumo_hiroshima/"
+  website: "https://izumooyashiro-hiroshima.jp/"
+  website_label: 公式サイト
+
+highlights:
+  - 高台から広島の街と瀬戸内海を眺望
+  - 大きな鳥居と注連縄
+  - 縁結びの神として親しまれる
+  - 参拝作法は二礼・四拍手・一礼
+
+related_posts:
+  captured_at: 2026-12-28
+  found_count: 11
+  items:
+    - { post_url: "https://www.instagram.com/reel/Dhd28YVSl_0/", author: "@gourmet_robin", posted_at: 2026-12-28, likes: 881, note: "2027年の初詣スポットとして境内の眺めを紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DGpjsIiyc7v/", author: "@kz03ta", posted_at: 2025-03-01, likes: 347, note: "高台にそびえる大きな鳥居を紹介するカルーセル投稿" }
+    - { post_url: "https://www.instagram.com/p/DK9W2rlvQbJ/", author: "@yoshiaki_maeken", posted_at: 2025-06-16, likes: 105, note: "社殿の建築を巡る写真カルーセル投稿" }
+    - { post_url: "https://www.instagram.com/reel/DWtDWecTpFe/", author: "@izumo_hiroshima", posted_at: 2026-04-04, likes: 48, note: "公式アカウントによる雨の境内のリール" }
+    - { post_url: "https://www.instagram.com/reel/DOVd9C4kht5/", author: "@izumo_hiroshima", posted_at: 2025-09-08, likes: 43, note: "公式アカウントによる祖霊大祭のリール" }
+    - { post_url: "https://www.instagram.com/reel/DQJBI1kkmke/", author: "@izumo_hiroshima", posted_at: 2025-10-23, likes: 41, note: "公式アカウントによる祭事の様子のリール" }
+    - { post_url: "https://www.instagram.com/p/DS8siyPE6tj/", author: "@fuchu_town", posted_at: 2026-01-01, likes: 15, note: "初詣2026の境内の様子を紹介するカルーセル投稿" }
+    - { post_url: "https://www.instagram.com/p/DFWf9BLSnMi/", author: "@kannauchi_digi", posted_at: 2025-01-28, likes: 14, note: "社殿を巡る写真カルーセル投稿" }
+    - { post_url: "https://www.instagram.com/p/DFVFL0Lv294/", author: "@kannauchi_digi", posted_at: 2025-01-27, likes: 10, note: "大きな注連縄などを巡る写真カルーセル投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-28
+  note: "Mapsはresolve_names HIGH、search_placesでも名称・安芸郡府中町山田5丁目4-1の住所・電話番号・公式サイトが一致しピン採用。公式サイトで2026年12月の祭事案内を確認し、閉館でないことを確認。関連投稿9件は全件instagram-cli post --url直接照会で著者・いいね数を確認（投稿日は日本時間）。found_countはInstagram検索で確認できた関連投稿の下限。"
