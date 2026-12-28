@@ -3,7 +3,7 @@ name: 新山口イルミネーション2026
 kind: event
 tags: [イルミネーション, クリスマス]
 area: { prefecture: 山口県, label: 山口市・新山口駅周辺 }
-summary: 山口市の玄関口・新山口駅の南北両広場を光で彩る冬のイルミネーション。今年で10周年を迎える節目の年で、駅前広場にはチャペルや巨大モニュメントなどの光のオブジェが並び、風の並木通りまで光が続く。点灯は17時から22時までで観覧無料。12月12日には北口駅前広場で「小郡つながるクリスマスフェスタ」も開かれる。新幹線の乗り換えついでにも立ち寄りやすい冬の名所。
+summary: 山口市の玄関口・新山口駅の南北両広場を光で彩る冬のイルミネーション。今年で10周年を迎える節目の年で、駅前広場にはチャペルや巨大モニュメントなどの光のオブジェが並び、風の並木通りまで光が続く。点灯は17時から22時までで観覧無料。12月12日には北口駅前広場で「小郡つながるクリスマスフェスタ」も開かれた。新幹線の乗り換えついでにも立ち寄りやすい冬の名所。
 source:
   platform: instagram
   post_url: "https://www.instagram.com/p/DfrgRTiuYpZ/"
@@ -31,18 +31,21 @@ highlights:
   - 駅前の紅葉コラボイルミネーション（モミジと光の共演）
 
 related_posts:
-  captured_at: 2026-11-29
-  found_count: 6
+  captured_at: 2026-12-28
+  found_count: 7
   items:
-    - { post_url: "https://www.instagram.com/p/DfrgRTiuYpZ/", author: "@kichinan_jc", posted_at: 2026-11-13, likes: 51, note: "主催者による公式ポスターの告知（出典投稿）" }
-    - { post_url: "https://www.instagram.com/p/DgHXp-jMAqI/", author: "@yamaguchi_city_official", posted_at: 2026-11-24, likes: 34, note: "山口市公式による同じポスターの告知" }
-    - { post_url: "https://www.instagram.com/reel/DgSMeZnzNlZ/", author: "@yocchanel118", posted_at: 2026-11-28, likes: 29, note: "駅前の紅葉コラボイルミネーションを歩くリール" }
-    - { post_url: "https://www.instagram.com/p/DgR51gsGCrj/", author: "@hatabow6000", posted_at: 2026-11-28, likes: 24, note: "点灯後の駅前広場を撮った夜景写真2枚" }
-    - { post_url: "https://www.instagram.com/p/DgPV4u6TcYI/", author: "@yamaguchi_grand_hotel", posted_at: 2026-11-27, likes: 14, note: "駅前ホテルによる公式ポスターの紹介" }
-    - { post_url: "https://www.instagram.com/reel/DgPrfJAPu9K/", author: "@kiyoshi_kunimoto", posted_at: 2026-11-27, likes: 1, note: "点灯式のカウントダウンと合唱を撮ったリール" }
+    - { post_url: "https://www.instagram.com/reel/DhKlTHKRKOJ/", author: "@moto.i_31", posted_at: 2026-12-20, likes: 268, note: "10周年の夜景紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DgkS24JJbRG/", author: "@yukiko5_27", posted_at: 2026-12-05, likes: 68, note: "D51展示とイルミネーションのリール" }
+    - { post_url: "https://www.instagram.com/p/DfrgRTiuYpZ/", author: "@kichinan_jc", posted_at: 2026-11-13, likes: 53, note: "主催者による公式ポスターの告知（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DgHXp-jMAqI/", author: "@yamaguchi_city_official", posted_at: 2026-11-24, likes: 43, note: "山口市公式による同じポスターの告知" }
+    - { post_url: "https://www.instagram.com/reel/DgSMeZnzNlZ/", author: "@yocchanel118", posted_at: 2026-11-28, likes: 39, note: "駅前の紅葉コラボイルミネーションを歩くリール" }
+    - { post_url: "https://www.instagram.com/p/DgR51gsGCrj/", author: "@hatabow6000", posted_at: 2026-11-28, likes: 34, note: "点灯後の駅前広場を撮った夜景写真2枚" }
+    - { post_url: "https://www.instagram.com/reel/DhUedXAvUvg/", author: "@yunchi.style", posted_at: 2026-12-24, likes: 33, note: "新幹線口・在来線口を巡る夜景リール" }
+    - { post_url: "https://www.instagram.com/p/DgPV4u6TcYI/", author: "@yamaguchi_grand_hotel", posted_at: 2026-11-27, likes: 18, note: "駅前ホテルによる公式ポスターの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DgPrfJAPu9K/", author: "@kiyoshi_kunimoto", posted_at: 2026-11-27, likes: 4, note: "点灯式のカウントダウンと合唱を撮ったリール" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-29
+  checked_at: 2026-12-28
   note: "Googleマップのピン（place_id 1945994802582595、新山口駅、山口市小郡令和1丁目2-1）をplaces CLIで2026-11-29に確認。is_permanently_closed／is_temporarily_closedはfalse。期間2026-11-27〜2027-01-11は山口カレンダー／トライアングル／hread（実行委員会提供）／山口市公式ポスターPDFで一致確認。関連投稿3件目は駅前の紅葉コラボイルミネーション。"

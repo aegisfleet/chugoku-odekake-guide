@@ -23,20 +23,25 @@ official:
 
 highlights: [紙すき体験, 因州和紙の歴史, 展示ギャラリー, 和紙の小物]
 
+notices:
+  - { date: "2026-12-28", text: "定休日は月曜日と年末年始です（鳥取市公式ページによる）。年末年始の具体的な休館日は公式でご確認ください。" }
+
 related_posts:
-  captured_at: 2026-11-16
-  found_count: 10
+  captured_at: 2026-12-28
+  found_count: 16
   items:
-    - { post_url: "https://www.instagram.com/p/DdvXCCvk6B3/", author: "@aoya.washikobo", posted_at: 2026-09-26, likes: 44, note: "紙すき体験の様子を写した公式のカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DMRgPCQBhaM/", author: "@usamimi_gram", posted_at: 2025-07-19, likes: 106, note: "あかりの展示と工房紹介カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DVITzyuEzAw/", author: "@honjohayumi", posted_at: 2026-02-24, likes: 97, note: "楮切りから始める紙すき体験リール" }
     - { post_url: "https://www.instagram.com/p/DOxJgHFkvum/", author: "@usamimi_gram", posted_at: 2025-09-19, likes: 82, note: "因州和紙の魅力を紹介する鳥取観光ガイドの投稿" }
-    - { post_url: "https://www.instagram.com/p/DeOg4OiDzhf/", author: "@aoya.washikobo", posted_at: 2026-10-04, likes: 39, note: "ギャラリーでの団体見学の様子（公式）" }
-    - { post_url: "https://www.instagram.com/p/DQ8s0hVkzBD/", author: "@aoya.center", posted_at: 2025-11-12, likes: 22, note: "ギャラリーの展示を写したカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DdvXCCvk6B3/", author: "@aoya.washikobo", posted_at: 2026-09-26, likes: 45, note: "紙すき体験の様子を写した公式のカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DeOg4OiDzhf/", author: "@jinen.jp", posted_at: 2026-10-04, likes: 33, note: "ギャラリーでの団体見学の様子" }
+    - { post_url: "https://www.instagram.com/p/DQ8s0hVkzBD/", author: "@aoya.center", posted_at: 2025-11-12, likes: 21, note: "ギャラリーの展示を写したカルーセル" }
     - { post_url: "https://www.instagram.com/p/DThjIR9ATCr/", author: "@aoya.washikobo", posted_at: 2026-01-15, likes: 17, note: "子どもたちの和紙づくり体験の様子（公式）" }
-    - { post_url: "https://www.instagram.com/reel/DedZs2iuDqi/", author: "@aoya_highschool", posted_at: 2026-10-14, likes: 15, note: "高校の授業で和紙作りを体験する様子" }
+    - { post_url: "https://www.instagram.com/reel/DedZs2iuDqi/", author: "@aoya_highschool", posted_at: 2026-10-14, likes: 16, note: "高校の授業で和紙作りを体験する様子" }
     - { post_url: "https://www.instagram.com/p/DH5gTi0BlUB/", author: "@aoya.washikobo", posted_at: 2025-04-01, likes: 2, note: "紙すきの手元の接写（公式）" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-30
+  checked_at: 2026-12-28
   note: "Googleマップにピンあり（place_id 570975034691052、営業中、住所は鳥取市青谷町山根313）。公式Instagram @aoya.washikobo の活動と2026-10-14の学校訪問投稿で営業継続を確認。紙すき体験は事前予約制（公式サイト）。2026-11-30に公式サイトで第23回因州和紙あかり展の作品募集中（応募締切12月4日）と臨時開館（11月2日）を確認。2026-11-16以降の新規Instagram投稿は検索では確認できず"

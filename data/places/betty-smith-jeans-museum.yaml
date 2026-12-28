@@ -23,22 +23,26 @@ official:
 
 highlights: [オリジナルジーンズ作り体験, 日本最古のジーンズ工場, ヴィンテージジーンズの展示, 職人の縫製見学, 児島デニムの歴史]
 
+notices:
+  - { date: "2026-12-28", text: "年末年始は2026年12月30日〜2027年1月2日に休業し、1月3日から営業します（岡山県公式観光ガイドの年末年始案内による）。" }
+
 related_posts:
-  captured_at: 2026-11-15
+  captured_at: 2026-12-28
   found_count: 24
   items:
-    - { post_url: "https://www.instagram.com/p/DE9shMuJEV5/", author: "@anri.kumaki", posted_at: 2025-01-18, likes: 640, note: "看板やマスコット像、日本最古のジーンズ工場としての紹介を含む訪問記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DGh9k_fSHW-/", author: "@tuna_hiroshima", posted_at: 2025-02-26, likes: 3459, note: "広島から日帰りでジーンズ作り体験をするリール" }
+    - { post_url: "https://www.instagram.com/reel/DT2UIjeEqvF/", author: "@tuna_hiroshima", posted_at: 2026-01-23, likes: 2977, note: "オリジナルジーンズ作りの旅リール" }
+    - { post_url: "https://www.instagram.com/p/DE9shMuJEV5/", author: "@anri.kumaki", posted_at: 2025-01-18, likes: 634, note: "看板やマスコット像、日本最古のジーンズ工場としての紹介を含む訪問記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DOGc-HMDvNh/", author: "@clutchmagazinejapan", posted_at: 2025-09-02, likes: 345, note: "児島のワークショップ紹介リール" }
     - { post_url: "https://www.instagram.com/p/DGrX6FfSeEk/", author: "@bettysmith_official", posted_at: 2025-03-02, likes: 260, note: "デニム地のひな人形の展示（公式）" }
     - { post_url: "https://www.instagram.com/p/DJnlB8myN0g/", author: "@bettysmith_official", posted_at: 2025-05-14, likes: 170, note: "ジーンズミュージアムI の外観（公式）" }
-    - { post_url: "https://www.instagram.com/p/DNkzZakyHzk/", author: "@hiroyuki_matsumoto_1008ky", posted_at: 2025-08-20, likes: 140, note: "施設全体の写真ツアー（体験の看板・Betty's Store・マスコット像）" }
-    - { post_url: "https://www.instagram.com/p/DSby-zcgS51/", author: "@bettysmith_official", posted_at: 2025-12-19, likes: 130, note: "HAPPY BAG 2026 の告知（公式）" }
+    - { post_url: "https://www.instagram.com/p/DNkzZakyHzk/", author: "@hiroyuki_matsumoto_1008ky", posted_at: 2025-08-20, likes: 137, note: "施設全体の写真ツアー（体験の看板・Betty's Store・マスコット像）" }
+    - { post_url: "https://www.instagram.com/p/DSby-zcgS51/", author: "@bettysmith_official", posted_at: 2025-12-19, likes: 134, note: "HAPPY BAG 2026 の告知（公式）" }
     - { post_url: "https://www.instagram.com/p/DQgFFJHgTkS/", author: "@bettysmith_official", posted_at: 2025-11-01, likes: 94, note: "ジーンズ3型の紹介（公式）" }
     - { post_url: "https://www.instagram.com/p/DDXCoGBSG4s/", author: "@youko.nomu", posted_at: 2024-12-09, likes: 73, note: "館内の案内看板と商品の訪問記録" }
-    - { post_url: "https://www.instagram.com/p/Dd3Ee3uCYIQ/", author: "@bettysmith_tokyo", posted_at: 2026-09-29, likes: 71, note: "館内のマスコット像と来館者の写真（写真自体は児島のミュージアム館内のもの）" }
-    - { post_url: "https://www.instagram.com/p/DJD8yJthKST/", author: "@show.miya", posted_at: 2025-04-30, likes: 48, note: "ジーンズ作り体験の工程を最初から最後まで記録" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-30
+  checked_at: 2026-12-28
   note: "Googleマップに「Betty Smith Jeans Museum 1」としてピンあり（place_id 673396178187545、営業中、評価4.4）。住所は公式・観光サイト複数で倉敷市児島下の町5-2-70と一致（マップ上の番地表記は5-1-56だが同一敷地内の建物で電話番号も一致）。公式Instagramは2025-12-19まで投稿を継続。ミュージアム＆ヴィレッジは児島のこの1か所のみで別支店との混同なし。2026-11-30に公式サイトで冬時間（12月〜2月 9:30〜17:00）での営業継続と体験販売（2026-11-29〜2027-03-31）を確認"

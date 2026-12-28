@@ -31,11 +31,13 @@ related_posts:
     - { post_url: "https://www.instagram.com/p/DfOh0y8ifrS/", author: "@wild_satoshi_", posted_at: 2026-11-02, likes: 2515, note: "園内の茶店でのお抹茶セットを紹介するカルーセル" }
     - { post_url: "https://www.instagram.com/p/Df1W1M8Cchk/", author: "@wild_satoshi_", posted_at: 2026-11-17, likes: 1675, note: "園内のライトアップと岡山城を望む眺めを収めたカルーセル（出典投稿）" }
     - { post_url: "https://www.instagram.com/p/DNFSghAym_f/", author: "@okayamakorakuen", posted_at: 2025-08-08, likes: 563, note: "公式アカウントによる正門と総合案内所の紹介カルーセル" }
-    - { post_url: "https://www.instagram.com/p/DXyysauisZo/", author: "@okayamakorakuen", posted_at: 2026-05-01, likes: 244, note: "公式アカウントによる新緑の園内と春の幻想庭園の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DM4Hgi1SJyf/", author: "@chiri_cafe_gram", posted_at: 2025-08-03, likes: 540, note: "夏の幻想庭園のリール" }
+    - { post_url: "https://www.instagram.com/p/DNVBILZPP1M/", author: "@yumiko1nz", posted_at: 2025-08-14, likes: 377, note: "夏の幻想庭園ライトアップの投稿" }
+    - { post_url: "https://www.instagram.com/p/DXyysauisZo/", author: "@okayamakorakuen", posted_at: 2026-05-01, likes: 245, note: "公式アカウントによる新緑の園内と春の幻想庭園の紹介" }
     - { post_url: "https://www.instagram.com/reel/DW6UEr9kpYa/", author: "@tomidakensaku", posted_at: 2026-04-09, likes: 64, note: "池と鯉、茶室を巡る園内の散策リール" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-27
+  checked_at: 2026-12-28
   note: "住所は岡山市北区後楽園1-5（〒703-8257）でジオコーダのフルアドレスマッチ（relevance 95、北緯34.6685947・東経133.9344347）。Googleマップのピンは同住所の一致と、複数投稿の位置情報タグ「岡山後楽園」、公式アカウントの存在、GoogleマップCID（ChIJhwt8jCQGVDURabQ6FPH0nXQ）で確認。places CLIには住所検索がなく数値のplace_idは未取得。出典投稿は単独主役（後楽園）で、キャプションに池田綱政の作庭・敷地面積133,000平方メートルの記載あり。通年開園で定休日なし（公式サイト・観光情報で確認）。"

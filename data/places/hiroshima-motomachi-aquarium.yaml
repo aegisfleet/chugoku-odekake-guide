@@ -24,22 +24,26 @@ official:
 
 highlights: [8つの展示シーン, 約200種類の生きもの, アクアアライブギャラリー, テイクアウトカフェ, ミュージアムショップ]
 
+notices:
+  - { date: "2026-12-28", text: "2026年12月31日は10:00〜18:00の短縮営業（最終入場17:30）、2027年1月1日は休館、1月2日から通常営業です（公式サイトのお知らせによる）。" }
+
 related_posts:
   captured_at: 2026-11-29
   found_count: 50
   items:
-    - { post_url: "https://www.instagram.com/reel/DfXK1TwzIou/", author: "@hiroshima_kuisi", posted_at: 2026-11-05, likes: 1762, note: "館内の様子を紹介するリール（出典投稿）" }
-    - { post_url: "https://www.instagram.com/p/DdN4CbvFH1Y/", author: "@juns0129", posted_at: 2026-09-13, likes: 460, note: "訪問投稿" }
+    - { post_url: "https://www.instagram.com/reel/DQOUYomkqC4/", author: "@koinosuke_h", posted_at: 2025-10-25, likes: 9180, note: "オープン直前の館内紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DQOKRp7EomU/", author: "@ume__gourmet", posted_at: 2025-10-25, likes: 5629, note: "オープン前の紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DQdbgxak_Mc/", author: "@chapon_930", posted_at: 2025-10-31, likes: 4184, note: "オープン日の訪問カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DbTELuSTce5/", author: "@hiroshima_kuisi", posted_at: 2026-07-27, likes: 3821, note: "パセーラ内の館内紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DfXK1TwzIou/", author: "@hiroshima_kuisi", posted_at: 2026-11-05, likes: 1798, note: "館内の様子を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DdN4CbvFH1Y/", author: "@juns0129", posted_at: 2026-09-13, likes: 454, note: "訪問投稿" }
     - { post_url: "https://www.instagram.com/p/DQY75uJj68s/", author: "@pii_hiroshima.gourmet", posted_at: 2025-10-29, likes: 440, note: "訪問投稿" }
-    - { post_url: "https://www.instagram.com/reel/DQOxySBk8o5/", author: "@odekake.hiroshima", posted_at: 2025-10-25, likes: 420, note: "オープン前に紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DQOxySBk8o5/", author: "@odekake.hiroshima", posted_at: 2025-10-25, likes: 419, note: "オープン前に紹介するリール" }
     - { post_url: "https://www.instagram.com/p/Da7igNJk2dt/", author: "@miniko_hiroshima", posted_at: 2026-07-18, likes: 340, note: "訪問投稿" }
     - { post_url: "https://www.instagram.com/p/DQdxD-CEpdh/", author: "@ichigo31airu", posted_at: 2025-10-31, likes: 280, note: "オープン日の訪問投稿" }
-    - { post_url: "https://www.instagram.com/p/DfdM6n3E71Q/", author: "@upas_cir.san", posted_at: 2026-11-07, likes: 190, note: "訪問投稿" }
-    - { post_url: "https://www.instagram.com/p/DQSlc2NEj5j/", author: "@tomomo_n_dayo", posted_at: 2025-10-26, likes: 190, note: "訪問投稿" }
-    - { post_url: "https://www.instagram.com/reel/DQRR7cuEpdB/", author: "@hiroshima.asobi", posted_at: 2025-10-26, likes: 150, note: "訪問リール" }
 
 _verification:
   map_match: matched
   closed_check: not_closed
-  checked_at: 2026-11-29
+  checked_at: 2026-12-28
   note: "Googleマップにピンあり（Hiroshima Motomachi Aquarium、基町クレド・パセーラ7F、評価4.1・レビュー291件、営業中）。公式サイトで2025-10-31オープンと本日の営業時間（10:00〜19:00）を確認。出典リールの投稿地とも整合。ユーザー依頼（2026-11-29、Instagramリール指定）で追加"
