@@ -1,0 +1,53 @@
+slug: soba-cafe-isatoya
+name: SOBA-CAFE-いさと家
+kind: shop
+tags: [そば, 十割そば, 出雲そば, 古民家カフェ, グルテンフリー, ランチ]
+area: { prefecture: 島根県, label: 出雲市・大社町菱根 }
+summary: 出雲大社の近く、古民家を改装した空間で粗挽き十割そばを出す専門店です。つなぎや打ち粉を使わないそばと、黒糖を使った自家製かえしのつゆが看板で、そば粉のピザやシェイク、スイーツなどそば粉を使った創作メニューもそろいます。千葉の名店「SOBA ISBA いさと」の味を受け継ぐ店として、山陰のグルメ発信者から相次いで紹介されています。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DNHpyNMBA7f/"
+  author: "@uta.0102"
+maps_url: "https://www.google.com/maps/search/?api=1&query=SOBA-CAFE-いさと家+出雲市大社町菱根1045-4"
+maps_cid: "8924322684086912528"
+maps_place_id: "ChIJawE7Vc9dVzUREAb2tTKQ2Xs"
+featured: false
+status: active
+added_at: 2026-12-29
+
+official:
+  instagram: "@soba_cafe_isato"
+  instagram_url: "https://www.instagram.com/soba_cafe_isato/"
+  website: "https://isato-ya-2.jimdosite.com/"
+  website_label: 公式サイト
+
+highlights:
+  - 粗挽き十割そば（つなぎ・打ち粉不使用、雪室熟成そば実）
+  - 黒糖を使った自家製かえしの特製そばつゆ
+  - 山神そば（季節食材を盛り込んだ看板メニュー）
+  - SOBA pizza（そば粉と米粉で小麦粉不使用）
+  - 自家製SOBAシェイクやそば粉スイーツ（グルテンフリー）
+  - 古民家を改装した開放的な店内（店主DIY）
+
+notices:
+  - { date: "2026-12-29", text: "2027年1月18日から2月10日まで、座席拡大とグループ向け部屋の工事のため臨時休業する予定です（公式アカウントの2026年12月1日投稿で確認）。" }
+
+related_posts:
+  captured_at: 2026-12-29
+  found_count: 17
+  items:
+    - { post_url: "https://www.instagram.com/p/DNHpyNMBA7f/", author: "@uta.0102", posted_at: 2025-08-09, likes: 802, note: "十割そばと特製つゆを紹介する投稿（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DVXhDcFEdtt/", author: "@sanin_kirari", posted_at: 2026-03-02, likes: 692, note: "合鴨南蛮そばとつゆのこだわりを詳述" }
+    - { post_url: "https://www.instagram.com/p/DbspAM9ES4M/", author: "@izumo365", posted_at: 2026-08-06, likes: 622, note: "そば粉ピザ・シェイク・スイーツと写真展" }
+    - { post_url: "https://www.instagram.com/p/DONG-AtlR-Y/", author: "@tj_lazuda", posted_at: 2025-09-05, likes: 433, note: "山神そばと天然かき氷の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DWBlV1wEUxx/", author: "@mayu.cafe_shimane", posted_at: 2026-03-18, likes: 427, note: "出雲割子SOBAとSOBA pizzaのリール" }
+    - { post_url: "https://www.instagram.com/p/DUR6_LBAXua/", author: "@after.burner.jp", posted_at: 2026-02-03, likes: 281, note: "千葉の名店の継承ストーリー" }
+    - { post_url: "https://www.instagram.com/p/DYG8sMMH2Ja/", author: "@hiro_shi__desu", posted_at: 2026-05-09, likes: 134, note: "割子そば6枚の実食記録" }
+    - { post_url: "https://www.instagram.com/p/DJ1DjmxhXRi/", author: "@hare.grico", posted_at: 2025-05-19, likes: 131, note: "開店前試食会の紹介" }
+    - { post_url: "https://www.instagram.com/p/DONFf2yEcIT/", author: "@tunagu_good", posted_at: 2025-09-05, likes: 123, note: "山神そば・山神かけ蕎麦の紹介" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-29
+  note: "Maps MCP resolve_names（名称＋住所）HIGH、search_placesで名称・住所（出雲市大社町菱根1045-4）・公式IG一致。出典・関連投稿は全件投稿URL直接照会で著者・いいね数を確認。公式の2026-12-24投稿（年末年始の期間限定メニュー告知）で営業継続確認。千葉「SOBA ISBA いさと」は父の店で別店舗。永遠の豆富屋 松江店（etto）はピン初確認できたが2026-06-27最終営業で閉店のため見送り"

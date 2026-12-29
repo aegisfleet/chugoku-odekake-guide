@@ -1,0 +1,55 @@
+slug: hiruzen-jerseyland
+name: ひるぜんジャージーランド
+kind: activity
+tags: [観光牧場, ジャージー牛, ソフトクリーム, レストラン, ドッグラン, 家族向け]
+area: { prefecture: 岡山県, label: 真庭市・蒜山 }
+summary: 蒜山高原の斜面に広がる、蒜山酪農農業協同組合直営の観光牧場です。放牧シーズンには茶色いジャージー牛が牧草地でのんびり過ごす姿を間近に見られ、濃厚なジャージーミルクのソフトクリームやチーズフォンデュ、ジャージー牛肉料理も楽しめます。入場無料で、ドッグランや絶景ポイントもあり、蒜山ドライブの立ち寄り先として定番のスポットです。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DNil6-bSt48/"
+  author: "@kyoko.fuchimoto"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ひるぜんジャージーランド+真庭市蒜山中福田956-222"
+maps_cid: "15173011793516947916"
+maps_place_id: "ChIJiQSkIuqHVjURzOljDdZdkdI"
+featured: false
+status: active
+added_at: 2026-12-29
+
+official:
+  instagram: "@hiruzenjerseyland"
+  instagram_url: "https://www.instagram.com/hiruzenjerseyland/"
+  website: "https://jerseyland.hiruraku.com/"
+  website_label: 公式サイト
+
+highlights:
+  - ジャージー牛の放牧風景（例年4月末から11月上旬頃）
+  - ジャージーミルク100％のプレミアムソフトクリーム
+  - 自家製ゴーダチーズのチーズフォンデュ
+  - ジャージー牛肉のステーキやハンバーグなどのレストランメニュー
+  - 売店の乳製品・スイーツ（プリン、レアチーズケーキ、パンナコッタなど）
+  - 蒜山三座を望む絶景ポイントとドッグラン
+  - 夏のひまわり畑
+
+notices:
+  - { date: "2026-12-29", text: "2026年のジャージー牛の放牧は終了しており、放牧再開は2027年4月末頃の予定です。冬期は放牧中の牛は見られません（公式サイトで確認）。" }
+  - { date: "2026-12-29", text: "乳しぼり体験は現在行っていません。年末年始は1月1日のみ休業です（公式サイトの営業案内で確認）。" }
+
+related_posts:
+  captured_at: 2026-12-29
+  found_count: 14
+  items:
+    - { post_url: "https://www.instagram.com/p/DNil6-bSt48/", author: "@kyoko.fuchimoto", posted_at: 2025-08-19, likes: 716, note: "位置タグ付きの訪問投稿（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DT1KOIHk3-D/", author: "@seimun1210", posted_at: 2026-01-23, likes: 514, note: "冬の訪問でプレミアムソフトクリームと売店スイーツを紹介" }
+    - { post_url: "https://www.instagram.com/p/DcdxXfWq9s1/", author: "@haru_natsu_huyu", posted_at: 2026-08-25, likes: 357, note: "牧草地とジャージー牛、蒜山の山並み" }
+    - { post_url: "https://www.instagram.com/p/Dd07riAn_Jf/", author: "@tatsu_tatsu_1385", posted_at: 2026-09-28, likes: 344, note: "牧場風景のカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DPinC8ME1N3/", author: "@kagawa_lunch", posted_at: 2025-10-08, likes: 210, note: "馬・牛とのふれあいと牛乳を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DNfmDN8Ta-9/", author: "@sasprifinity2", posted_at: 2025-08-18, likes: 208, note: "夏の高原風景とソフトクリーム" }
+    - { post_url: "https://www.instagram.com/reel/Dbu4zLTSJvs/", author: "@sunenvision", posted_at: 2026-08-07, likes: 148, note: "ひまわり畑の開花状況" }
+    - { post_url: "https://www.instagram.com/p/DfVQVVPk_dz/", author: "@tomoguchi2023", posted_at: 2026-11-05, likes: 98, note: "放牧中のジャージー牛" }
+    - { post_url: "https://www.instagram.com/reel/DasB8l2vhn9/", author: "@baakochan_", posted_at: 2026-07-12, likes: 72, note: "餌やりや昼食を含む訪問リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-29
+  note: "Maps MCP resolve_names（名称＋住所）HIGH、search_placesで名称・住所（真庭市蒜山中福田956-222）・公式サイト一致。出典・関連投稿は全件投稿URL直接照会で著者・いいね数を確認。公式サイトの現行営業案内（冬季時間・放牧終了案内）で営業継続確認。JRA蒜山牧場は別施設でそちらの投稿は除外。岡山県立美術館は展示替え休館中のため見送り"

@@ -1,0 +1,53 @@
+slug: yamaguchi-prefectural-museum
+name: 山口県立山口博物館
+kind: activity
+tags: [博物館, 恐竜, 子連れ, 雨の日, 歴史, 自然科学]
+area: { prefecture: 山口県, label: 山口市・春日町 }
+summary: 山口市の春日町にある、自然科学と歴史をあわせて扱う県立の総合博物館です。ティラノサウルスの骨格標本や動植物のジオラマ、大内氏・毛利氏にまつわる資料など、分野を横断して見て回れます。屋外にはかつて山口線を走ったD60形蒸気機関車も保存展示されており、子ども連れでも半日楽しめる屋内スポットです。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DTnLs78gdZQ/"
+  author: "@yamaguchi_mikke"
+maps_url: "https://www.google.com/maps/search/?api=1&query=山口県立山口博物館+山口市春日町8-2"
+maps_cid: "11786530097601875697"
+maps_place_id: "ChIJg-y9owWXRDUR8Y4CEq0qkqM"
+featured: false
+status: active
+added_at: 2026-12-29
+
+official:
+  instagram: "@nattoyamahaku"
+  instagram_url: "https://www.instagram.com/nattoyamahaku/"
+  website: "https://www.yamahaku.pref.yamaguchi.lg.jp/index.html"
+  website_label: 公式サイト
+
+highlights:
+  - ティラノサウルスの骨格標本
+  - 屋外展示のD60形蒸気機関車（旧山口線）
+  - 動植物ジオラマ・標本展示
+  - 大内氏・毛利氏など山口の歴史資料
+  - 科学技術・天文の展示室（ロボット、隕石など）
+  - 季節ごとの企画展
+
+notices:
+  - { date: "2026-12-29", text: "年末年始は2026年12月28日から2027年1月4日まで休館し、開館は1月5日からです（公式サイトで確認）。" }
+
+related_posts:
+  captured_at: 2026-12-29
+  found_count: 10
+  items:
+    - { post_url: "https://www.instagram.com/reel/DbIXsudAMNH/", author: "@yamaguchi.guide", posted_at: 2026-07-23, likes: 174, note: "夏季の昆虫企画展を紹介する子連れ目線リール（企画展は終了済み）" }
+    - { post_url: "https://www.instagram.com/reel/DTnLs78gdZQ/", author: "@yamaguchi_mikke", posted_at: 2026-01-17, likes: 87, note: "館内・屋外展示を巡る紹介リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DXdefNzEnNV/", author: "@yamaguchi_kouhou", posted_at: 2026-04-23, likes: 72, note: "山口県公式による家族向け紹介動画" }
+    - { post_url: "https://www.instagram.com/p/DUAgMdJD2Px/", author: "@naoaki_1500", posted_at: 2026-01-27, likes: 33, note: "企画展ポスター中心の来館記録カルーセル" }
+    - { post_url: "https://www.instagram.com/p/DWOdmKEgf3X/", author: "@umizaru_rockclimb", posted_at: 2026-03-23, likes: 19, note: "入口看板と企画展バナーの写真" }
+    - { post_url: "https://www.instagram.com/reel/DbVGMLXJjYQ/", author: "@nattoyamahaku", posted_at: 2026-07-28, likes: 18, note: "公式アカウントによるマスコットと恐竜骨格のリール" }
+    - { post_url: "https://www.instagram.com/p/DM6i14QzgLf/", author: "@k_5600", posted_at: 2025-08-04, likes: 7, note: "ティラノサウルス骨格の写真" }
+    - { post_url: "https://www.instagram.com/p/DgOxVMqTTAC/", author: "@mebae_shionekan", posted_at: 2026-11-27, likes: 5, note: "来館記念のコラージュ写真" }
+    - { post_url: "https://www.instagram.com/p/DgyZ7ttE_J3/", author: "@kokoronosato.next", posted_at: 2026-12-11, likes: 2, note: "団体見学の記録カルーセル" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-29
+  note: "Maps MCP resolve_names（名称＋住所）HIGH、search_placesで名称・住所（山口市春日町8-2）・公式サイト一致。出典・関連投稿は全件投稿URL直接照会で著者・いいね数を確認。公式サイトの開催中企画展と2027年1月の講座案内で継続運営確認。山口県立美術館とは別施設。岩国城ロープウェイは2027年1〜2月長期運休のため、山口県立美術館は年末年始跨ぎ休館のため見送り"

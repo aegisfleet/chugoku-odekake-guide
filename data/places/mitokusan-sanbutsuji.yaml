@@ -1,0 +1,54 @@
+slug: mitokusan-sanbutsuji
+name: 三徳山三佛寺（奥院・投入堂）
+kind: spot
+tags: [神社仏閣, 国宝, 絶景, 登山参拝, 史跡名勝]
+area: { prefecture: 鳥取県, label: 三朝町・三徳 }
+summary: 三朝町の霊山・三徳山にある天台宗修験道の古刹で、奥院の投入堂は断崖の窪みに懸造で建つ国宝として知られます。投入堂へは鎖場や木の根をよじ登る険しい行者道を進む参拝登山となり、文殊堂・地蔵堂など山内の堂宇群も見どころです。麓の本堂と宝物殿は、登山をしない参拝でも訪れることができます。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/De3wxlHh54b/"
+  author: "@nana.media0330"
+maps_url: "https://www.google.com/maps/search/?api=1&query=三徳山三佛寺+三朝町三徳1010"
+maps_cid: "17068635595467128512"
+maps_place_id: "ChIJxekO1VvDVTURwP5n_KP53-w"
+featured: false
+status: active
+added_at: 2026-12-29
+
+official:
+  instagram: "@mitokusan_sanbutsuji"
+  instagram_url: "https://www.instagram.com/mitokusan_sanbutsuji/"
+  website: "https://www.mitokusan.jp/"
+  website_label: 公式サイト
+
+highlights:
+  - 国宝・投入堂（平安時代後期建立、断崖の窪みに建つ奥院）
+  - 文殊堂・地蔵堂（重要文化財の懸造の堂宇）
+  - 鎖場と木の根を登る三徳山行者道
+  - 結界門と宿入橋
+  - 宝物殿（投入堂に安置されていた蔵王権現像などを展示）
+  - 本堂（釈迦・阿弥陀・大日の三尊を安置）
+
+notices:
+  - { date: "2026-12-29", text: "現在、参拝登山は悪天候のため入山禁止となっています（公式サイト2026年12月25日更新）。例年12月から3月頃は積雪のため入山禁止で、本堂・宝物殿は入館できます。" }
+  - { date: "2026-12-29", text: "投入堂への参拝登山は必ず2人以上で、服装・靴のチェックがあります。幼児は登山できません。" }
+
+related_posts:
+  captured_at: 2026-12-29
+  found_count: 28
+  items:
+    - { post_url: "https://www.instagram.com/reel/De3wxlHh54b/", author: "@nana.media0330", posted_at: 2026-10-24, likes: 3263, note: "断崖に建つ国宝・投入堂を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DLipzvKTicC/", author: "@mermaidcico", posted_at: 2025-07-01, likes: 2557, note: "登山修行の記録" }
+    - { post_url: "https://www.instagram.com/p/DM2VQWOTU65/", author: "@m_tk__3.3.3", posted_at: 2025-08-02, likes: 1932, note: "藁草履での登拝記録" }
+    - { post_url: "https://www.instagram.com/p/DcNx02kkeHN/", author: "@insta_tottori", posted_at: 2026-08-19, likes: 1593, note: "鳥取県観光連盟公式による投入堂紹介" }
+    - { post_url: "https://www.instagram.com/p/DL-QNiyvfdd/", author: "@halspace", posted_at: 2025-07-12, likes: 1110, note: "投入堂登拝の記録" }
+    - { post_url: "https://www.instagram.com/p/DKrdgeYJ4F-/", author: "@grazianaomi703", posted_at: 2025-06-09, likes: 1056, note: "入山手続きから投入堂までの記録" }
+    - { post_url: "https://www.instagram.com/p/DWDrq1aktkw/", author: "@mitokusan_sanbutsuji", posted_at: 2026-03-19, likes: 650, note: "公式アカウントによる行者道の一般開山のお知らせ" }
+    - { post_url: "https://www.instagram.com/p/Dcd3LqcSJXj/", author: "@mitokusan_sanbutsuji", posted_at: 2026-08-26, likes: 551, note: "公式アカウントによる結界門と宿入橋の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DS-85PWE8RH/", author: "@315keshiki", posted_at: 2026-01-02, likes: 402, note: "投入堂登拝の再編集動画" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-29
+  note: "Maps MCP resolve_names（名称＋住所）HIGH、search_placesで名称・住所（三朝町三徳1010）・公式サイト一致。出典・関連投稿は全件投稿URL直接照会で著者・いいね数を確認。公式サイト2026-12-25更新で運営継続確認（入山禁止は冬季・天候の季節的措置）。奥院自体のピンも別に存在するが受付・本堂のある本ピンを採用。CAFE Ryuiはピン初確認で次回優先候補、Days.・Java Breakは自店ピン未確認で見送り継続"
