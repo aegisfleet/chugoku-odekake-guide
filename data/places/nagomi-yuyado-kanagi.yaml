@@ -1,0 +1,44 @@
+slug: nagomi-yuyado-kanagi
+name: なごみ湯宿かなぎ
+kind: stay
+tags: [温泉旅館, 美又温泉, 美肌の湯, 露天風呂, 貸切風呂, 会席料理]
+area: { prefecture: 島根県, label: 浜田市金城町・美又温泉 }
+summary: 浜田市金城町の美又温泉にある全18室の温泉旅館です。pH9.8のとろみのある湯は温泉総選挙の美肌部門で全国1位を重ねており、美又温泉で唯一の露天風呂を持つ宿として、川や滝を望む露天風呂と貸切風呂が投稿で繰り返し紹介されています。2024年のリニューアルで和モダンな館内になり、石見和牛とのどぐろを中心とした会席料理や地元食材の朝食、喫茶コーナーの自家製果実酒への言及も多い宿です。広島市内から車で1時間半ほどと、広島発の週末温泉旅の目的地として取り上げられることが目立ちます。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DUxcwgxGTpq/"
+  author: "@ai.a_a.onsen"
+maps_url: "https://www.google.com/maps/search/?api=1&query=なごみ湯宿かなぎ+浜田市金城町追原39-1"
+maps_cid: "4176165957940043211"
+maps_place_id: "ChIJwagwK35nWjURy10Y_s-49Dk"
+featured: false
+status: active
+added_at: 2026-12-30
+
+official:
+  instagram: "@nagomi_yuyado_kanagi"
+  instagram_url: "https://www.instagram.com/nagomi_yuyado_kanagi/"
+  website: "https://www.nagomiyuyadokanagi.jp"
+  website_label: 公式サイト
+
+highlights: [pH9.8のとろとろ美肌の湯, 美又温泉唯一の露天風呂, 貸切風呂, 石見和牛とのどぐろの会席料理, 2024年リニューアルの和モダンな館内, 自家製果実酒とコーヒーの喫茶コーナー]
+
+related_posts:
+  captured_at: 2026-12-30
+  found_count: 24
+  items:
+    - { post_url: "https://www.instagram.com/p/DUxcwgxGTpq/", author: "@ai.a_a.onsen", posted_at: 2026-02-15, likes: 1320, note: "川沿いの露天風呂と雪見風呂、地元食材の朝食の宿泊記録（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DPOLHz6E-6U/", author: "@hiroshima_kuisi", posted_at: 2025-09-30, likes: 1241, note: "美肌の湯と滝を望む露天風呂、会席料理の紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/DapvbVvTsXa/", author: "@hiroshima_kuisi", posted_at: 2026-07-11, likes: 989, note: "化粧水のような湯と貸切風呂、石見和牛・のどぐろの夕食の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DLwuGW3htnm/", author: "@tuna_hiroshima", posted_at: 2025-07-06, likes: 678, note: "とろとろの湯と、のどぐろ・石見和牛の会席を楽しむ夫婦旅" }
+    - { post_url: "https://www.instagram.com/reel/DdL4m5VzIHA/", author: "@hiroshima_kuisi", posted_at: 2026-09-12, likes: 424, note: "川のせせらぎを聞く露天風呂とリニューアル後の館内の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DV3D-17vQXF/", author: "@shimane.tabi", posted_at: 2026-03-14, likes: 295, note: "風呂上がりのアイスや果実酒など館内サービスの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DTUwihCgUxl/", author: "@nana.media0330", posted_at: 2026-01-10, likes: 161, note: "足湯から始まる美又温泉体験と、唯一の露天風呂を持つ宿への宿泊" }
+    - { post_url: "https://www.instagram.com/reel/DeD9sLWPSHE/", author: "@gohobi.trip", posted_at: 2026-10-04, likes: 155, note: "自然を望む客室とラウンジ、会席料理の宿泊記録" }
+    - { post_url: "https://www.instagram.com/p/DZ2QuQ8lGN0/", author: "@foodin4344", posted_at: 2026-06-21, likes: 104, note: "米寿祝いでの利用と細やかな心遣い、客室数の少ない静かな滞在" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-30
+  note: "出典・関連投稿はいずれもなごみ湯宿かなぎ単独主役で、住所表記（島根県浜田市金城町追原39-1）が一致。同名別施設なし。公式アカウント@nagomi_yuyado_kanagiの2026-12-19投稿で営業継続確認。Maps MCP resolve_names HIGH、search_placesで名称・住所・電話・公式サイト一致。全件投稿URL直接照会で著者・いいね数を確認"

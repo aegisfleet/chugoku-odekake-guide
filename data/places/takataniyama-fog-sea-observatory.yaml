@@ -1,0 +1,42 @@
+slug: takataniyama-fog-sea-observatory
+name: 高谷山霧の海展望台
+kind: spot
+tags: [展望台, 雲海, 霧の海, 日の出, 絶景]
+area: { prefecture: 広島県, label: 三次市・粟屋町 }
+summary: 三次市街の西、標高約490mの高谷山にある展望台です。西城川・馬洗川・可愛川が合流する三次盆地は秋から早春の冷え込んだ早朝に濃い霧に包まれやすく、展望台からは町全体を覆う「霧の海」の上に山並みが島のように浮かぶ景色と、霧を染める日の出を眺められます。毎年10月上旬にはシーズンの始まりを告げる「霧の海開き」が開かれます。自然現象のため見られるかどうかは当日の気象条件次第で、早朝の冷え込みと防寒対策が欠かせません。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DKRbIxEvs5N/"
+  author: "@kengo.dir"
+maps_url: "https://www.google.com/maps/search/?api=1&query=高谷山霧の海展望台+三次市粟屋町"
+maps_cid: "13949227689050441101"
+maps_place_id: "ChIJSYrbNRKVUDURjQXlUK2clcE"
+featured: false
+status: active
+added_at: 2026-12-30
+
+official:
+  instagram: "@miyoshidmo"
+  instagram_url: "https://www.instagram.com/miyoshidmo/"
+
+highlights: [霧の海と日の出, 展望台から見下ろす三次盆地, 秋から早春の早朝が見頃, 山頂近くの駐車場とトイレ, ライブカメラ]
+
+related_posts:
+  captured_at: 2026-12-30
+  found_count: 50
+  items:
+    - { post_url: "https://www.instagram.com/p/DKRbIxEvs5N/", author: "@kengo.dir", posted_at: 2025-05-30, likes: 1368, note: "展望デッキから霧の海と朝日を望むカルーセル（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DR67Ms_E1Ao/", author: "@n.to341", posted_at: 2025-12-06, likes: 366, note: "展望台の人影と霧の海に昇る朝日" }
+    - { post_url: "https://www.instagram.com/p/DT0Fe4qEzO4/", author: "@haru_natsu_huyu", posted_at: 2026-01-22, likes: 274, note: "盆地いっぱいに広がる霧の海の眺望" }
+    - { post_url: "https://www.instagram.com/p/DPcfJU2E-wV/", author: "@yamachan5555555", posted_at: 2025-10-06, likes: 226, note: "霧の海開き当日の日の出と光芒" }
+    - { post_url: "https://www.instagram.com/reel/DPckjSogb_M/", author: "@sangoyasan1975", posted_at: 2025-10-06, likes: 206, note: "霧に包まれる三次市街を望むリール" }
+    - { post_url: "https://www.instagram.com/p/DSnxng0EzU6/", author: "@yamachan5555555", posted_at: 2025-12-24, likes: 174, note: "多島美のように山々が浮かぶ冬の雲海" }
+    - { post_url: "https://www.instagram.com/p/DeSi75Wk_SA/", author: "@makotoku0514", posted_at: 2026-10-10, likes: 142, note: "シーズン序盤の壮大な雲海と日の出" }
+    - { post_url: "https://www.instagram.com/reel/DfeoUDqJprx/", author: "@shin.0315_", posted_at: 2026-11-08, likes: 110, note: "茜色から黄金色に変わる雲海の日の出リール" }
+    - { post_url: "https://www.instagram.com/reel/Dd4umtdy-IH/", author: "@supuremo1987", posted_at: 2026-09-30, likes: 74, note: "2026年霧の海開きの開催案内リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-30
+  note: "Maps MCP resolve_names（高谷山霧の海展望台 広島県三次市粟屋町）HIGH、search_placesで同一place_id・名称・住所一致、CID取得。みよしDMO公式投稿（2026-10-08）で2026年10月4日の霧の海開きとシーズン開始を確認、2026年10〜11月の訪問投稿もあり訪問可能。展望台単体の公式アカウントは特定できず、officialには三次観光推進機構（みよしDMO）の公式観光アカウントを記録。出典・関連9件は全件投稿URL直接照会値、まとめ投稿は除外"

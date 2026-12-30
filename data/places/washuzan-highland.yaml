@@ -1,0 +1,44 @@
+slug: washuzan-highland
+name: ブラジリアンパーク 鷲羽山ハイランド
+kind: activity
+tags: [遊園地, テーマパーク, 絶叫アトラクション, スカイサイクル, 観覧車, サンバ, 瀬戸内海, 子連れ]
+area: { prefecture: 岡山県, label: 倉敷市・下津井 }
+summary: 瀬戸大橋と瀬戸内海を見下ろす高台にある、ブラジルをテーマにした遊園地です。高所で自転車を漕ぐスカイサイクルや、囲いの少ない観覧車、立って乗るコースターなど、絶景とスリルが重なるアトラクションが名物です。園内ではサンバのステージや参加型イベントも行われ、階段の多い斜面地形も含めて個性的な一日になります。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DQ1McVBklz4/"
+  author: "@kubo_tabi_"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ブラジリアンパーク+鷲羽山ハイランド+倉敷市下津井吹上303-1"
+maps_cid: "7871707363275866344"
+maps_place_id: "ChIJXztuqN3hUzUR6IDiCyTsPW0"
+featured: false
+status: active
+added_at: 2026-12-30
+
+official:
+  instagram: "@washuzanhighland"
+  instagram_url: "https://www.instagram.com/washuzanhighland/"
+  website: "https://www.w-highland.co.jp/"
+  website_label: 公式サイト
+
+highlights: [スカイサイクル, 囲いの少ない観覧車, スタンディングコースター, サンバステージ, ビンゴ大会などの参加型イベント, バンジージャンプ, 瀬戸大橋と瀬戸内海の眺望, 階段の多い斜面の園内]
+
+related_posts:
+  captured_at: 2026-12-30
+  found_count: 23
+  items:
+    - { post_url: "https://www.instagram.com/reel/DQ1McVBklz4/", author: "@kubo_tabi_", posted_at: 2025-11-09, likes: 54542, note: "囲いの少ない観覧車に乗り、瀬戸内海と瀬戸大橋の眺めを紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/Dcfx9JIyhW1/", author: "@kubo_tabi_", posted_at: 2026-08-26, likes: 40206, note: "横向きタイプのスカイサイクルで空中を漕ぎ進む体験" }
+    - { post_url: "https://www.instagram.com/reel/DW_ZFJJiJ1z/", author: "@maru_odekake_", posted_at: 2026-04-11, likes: 22561, note: "子連れ目線で名物アトラクションと園内の階段、参加型イベントを紹介" }
+    - { post_url: "https://www.instagram.com/reel/DXJfOLICKX5/", author: "@washuzanhighland", posted_at: 2026-04-15, likes: 19808, note: "公式: 立って乗るスタンディングコースターの走行映像" }
+    - { post_url: "https://www.instagram.com/reel/DTaFBQTkk33/", author: "@washuzanhighland", posted_at: 2026-01-12, likes: 16206, note: "公式: 高所の観覧車から瀬戸内海を一望する映像" }
+    - { post_url: "https://www.instagram.com/reel/DacoMUYoLWb/", author: "@washuzanhighland", posted_at: 2026-07-06, likes: 7404, note: "公式: 足場の少ない観覧車に乗る様子を一人称視点で紹介" }
+    - { post_url: "https://www.instagram.com/reel/Dck33clSxrb/", author: "@kubo_tabi_", posted_at: 2026-08-28, likes: 3938, note: "サンバステージ、スカイサイクル、観覧車を巡る園内レポート" }
+    - { post_url: "https://www.instagram.com/reel/DQys5Z2kllA/", author: "@washuzanhighland", posted_at: 2025-11-08, likes: 3907, note: "公式: 海を見下ろす高所でスカイサイクルを漕ぐ映像" }
+    - { post_url: "https://www.instagram.com/reel/DXmFIqZCbiD/", author: "@black_chocolate_house", posted_at: 2026-04-26, likes: 2707, note: "階段を上ってスカイサイクルに挑戦する来園レポート" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-30
+  note: "Google Maps MCP: resolve_names HIGH、search_placesで同一place_id ChIJXztuqN3hUzUR6IDiCyTsPW0、名称・住所（倉敷市下津井吹上303-1）・公式URL一致、CID取得。公式Instagram @washuzanhighland の2026-12-30投稿で営業継続を確認、年中無休の案内もあり冬季休園・年末年始休園は確認されず。出典・関連9件は全件投稿URL直接照会値、まとめ投稿は除外"

@@ -1,0 +1,43 @@
+slug: cafe-ryui-wakasa
+name: CAFE Ryui
+kind: shop
+tags: [カフェ, スイーツ, コーヒー, 観葉植物, 併設カフェ]
+area: { prefecture: 鳥取県, label: 八頭郡若桜町・若桜 }
+summary: 若桜駅近くの観葉植物店「with Plants」に併設された、2026年10月オープンのカフェです。緑に囲まれた明るい店内で、かためのプリンやチョコレートケーキなどの手作りスイーツと、豆にこだわったコーヒーや紅茶を楽しめます。若桜鉄道の旅や町歩きの途中の休憩にも向く一軒です。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/Dg4zg49H-S8/"
+  author: "@tottorinoto"
+maps_url: "https://www.google.com/maps/search/?api=1&query=CAFE+Ryui+若桜町若桜315-1"
+maps_cid: "7508001047936554720"
+maps_place_id: "ChIJU6X1HwB3VTUR4NaEiyzHMWg"
+featured: false
+status: active
+added_at: 2026-12-30
+
+official:
+  instagram: "@caferyui3"
+  instagram_url: "https://www.instagram.com/caferyui3/"
+
+highlights: [かためのプリン, チョコレートケーキ, チーズケーキ, 深煎りコーヒー, ポットで出す紅茶, 観葉植物に囲まれた店内]
+
+notices:
+  - { date: "2026-12-30", text: "年末年始は2026年12月27日まで営業し、2027年1月8日から再開すると公式Instagramで案内されています。" }
+
+related_posts:
+  captured_at: 2026-12-30
+  found_count: 7
+  items:
+    - { post_url: "https://www.instagram.com/p/Dg4zg49H-S8/", author: "@tottorinoto", posted_at: 2026-12-13, likes: 152, note: "オープン紹介。植物に囲まれた店内とケーキ・ドリンク（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DfmObTID0LL/", author: "@yazurizumu", posted_at: 2026-11-11, likes: 62, note: "八頭郡公式による訪問レポ。プリンとコーヒー、併設の植物店も紹介" }
+    - { post_url: "https://www.instagram.com/p/Dfw1uGjoAO7/", author: "@charm_tottori", posted_at: 2026-11-15, likes: 56, note: "プリン・チョコレートケーキ・紅茶のカフェタイム" }
+    - { post_url: "https://www.instagram.com/p/DgTs_UgmvRA/", author: "@jijimiyuki0904", posted_at: 2026-11-29, likes: 30, note: "チョコケーキとコーヒーでひと息つく店内の様子" }
+    - { post_url: "https://www.instagram.com/p/Dgeo1mCzCsk/", author: "@yonreipan", posted_at: 2026-12-03, likes: 12, note: "深煎りブレンドとチーズケーキ" }
+    - { post_url: "https://www.instagram.com/p/DhWs067hL47/", author: "@caferyui3", posted_at: 2026-12-25, likes: 12, note: "公式の年末挨拶と年始営業日の案内" }
+    - { post_url: "https://www.instagram.com/p/DgP1QTqn0Zs/", author: "@rkadcm", posted_at: 2026-11-27, note: "若桜鉄道の旅の途中に立ち寄る紹介" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-30
+  note: "Maps MCP resolve_names（名称＋住所）HIGH、search_placesで名称・住所（若桜町若桜315）一致、CID/place_idはプール記録と同一。出典・関連投稿は全件投稿URL直接照会で著者・いいね数を確認（@rkadcmのみいいね取得不可）。公式Instagram最新投稿（2026-12-25）で営業継続と年始再開日を確認。住所315-1は出典投稿・やずりずむ・いろとっとの3投稿で一致し、鳥取市の飲食店営業許可一覧でも「若桜315-1 ウィズプランツ内 CAFE Ryui」を確認"
