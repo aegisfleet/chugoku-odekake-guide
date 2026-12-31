@@ -1,0 +1,46 @@
+slug: menya-clam-toshimatsu
+name: 麺や句來夢
+kind: shop
+tags: [ラーメン, 貝出汁, 鶏白湯, 隠れ家]
+area: { prefecture: 広島県, label: 広島市佐伯区・利松 }
+summary: 五日市方面、利松の住宅街に佇む、カフェのように洗練された店内のらぁめん店。貝の旨みを生かした貝出汁らぁめんは黒醤油と白絞り醤油の2種があり、西洋料理も経験した店主らしい上品で繊細な味の組み立てが紹介されている。濃厚鶏白湯や季節の限定麺も人気。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DhUIotmN2sh/"
+  author: "@hiroshima_gohoubi"
+maps_url: "https://www.google.com/maps/search/?api=1&query=麺や句來夢+広島市佐伯区利松1-4-6"
+maps_cid: "15046305474623953148"
+maps_place_id: "ChIJUcoYJPW9WjUR_Nj5RBw3z9A"
+featured: false
+status: active
+added_at: 2026-12-31
+
+official:
+  instagram: "@menya_clam"
+  instagram_url: "https://www.instagram.com/menya_clam/"
+
+highlights:
+  - 貝出汁らぁめんは黒醤油と白絞り醤油の2種
+  - カフェのように洗練された店内
+  - 濃厚鶏白湯や季節の限定麺も
+  - 住宅街の隠れ家的な立地
+
+related_posts:
+  captured_at: 2026-12-31
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/reel/DhUIotmN2sh/", author: "@hiroshima_gohoubi", posted_at: 2026-12-24, likes: 768, note: "貝出汁らぁめん2種を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DMhwHZsBrV-/", author: "@poco_mmy", posted_at: 2025-07-25, likes: 525, note: "住宅街の隠れ家的な店として紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DeBRFj_RGSJ/", author: "@yo__yuu.y__yoyo", posted_at: 2026-10-03, likes: 430, note: "濃厚泡鶏白湯を紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DdYhZdXn-0_/", author: "@iam._.tanmin", posted_at: 2026-09-17, likes: 363, note: "数量限定の味噌仕立ての一杯を紹介する投稿" }
+    - { post_url: "https://www.instagram.com/p/DLvhWHxBOjU/", author: "@miya1103e", posted_at: 2025-07-06, likes: 332, note: "料亭のような佇まいと貝らぁ麺を紹介するカルーセル投稿" }
+    - { post_url: "https://www.instagram.com/p/DGqSlImSkqo/", author: "@clover_maki_k", posted_at: 2025-03-01, likes: 298, note: "貝出汁と限定麺、鶏白湯を紹介するカルーセル投稿" }
+    - { post_url: "https://www.instagram.com/p/DMzN3AGTyUf/", author: "@romance_gray_ramen", posted_at: 2025-08-01, likes: 263, note: "貝出汁らぁ麺 黒醤油を紹介するカルーセル投稿" }
+    - { post_url: "https://www.instagram.com/p/DhXaNQIn3B9/", author: "@iam._.tanmin", posted_at: 2026-12-25, likes: 229, note: "トマトを使った限定ラーメンを紹介する投稿" }
+    - { post_url: "https://www.instagram.com/p/DfRWY5qmWkM/", author: "@zhitianyi5900", posted_at: 2026-11-03, likes: 161, note: "貝出汁ラーメン白を紹介するカルーセル投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-31
+  note: "Mapsはresolve_names HIGH、search_placesでも名称と広島市佐伯区利松1丁目4-6の住所・電話・公式Instagramが一致しピン採用。出典投稿（2026-12-24）と直近の関連投稿で営業継続を確認。関連投稿9件は全件instagram-cli post --url直接照会で著者・いいね数を確認（投稿日は日本時間）。found_countはInstagram検索で確認できた関連投稿の下限。"
