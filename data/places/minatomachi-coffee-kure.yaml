@@ -1,0 +1,45 @@
+slug: minatomachi-coffee-kure
+name: 港町珈琲店
+kind: shop
+tags: [カフェ, 喫茶店, ランチ, 海自カレー, テラス席]
+area: { prefecture: 広島県, label: 呉市昭和町・アレイからすこじま前 }
+summary: アレイからすこじまの向かい、潜水艦や護衛艦を間近に望むテラス席が名物の喫茶店です。呉海自カレーの「くろしお」牛すじカレーや厚焼きワッフル、自家焙煎コーヒーが楽しめ、平日ランチにはピザ食べ放題が付くという紹介が目立ちます。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DgZ_Y6rJ87G/"
+  author: "@misa.cafe_fukuyama"
+maps_url: "https://www.google.com/maps/search/?api=1&query=港町珈琲店+呉市昭和町6-17"
+maps_cid: "16970161044594379457"
+maps_place_id: "ChIJQzSkyfenWjURwUo47I4fgus"
+featured: false
+status: active
+added_at: 2026-12-31
+
+official:
+  instagram: "@minatomachi_coffee"
+  instagram_url: "https://www.instagram.com/minatomachi_coffee/"
+  website: "https://www.goodness-gb.co.jp/minatomachi_kure/"
+  website_label: 公式サイト
+
+highlights: [潜水艦を望むテラス席, くろしお特製広島風牛すじカレー, 平日ランチのピザ食べ放題, 厚焼きワッフル, 自家焙煎珈琲]
+
+related_posts:
+  captured_at: 2026-12-31
+  found_count: 10
+  items:
+    - { post_url: "https://www.instagram.com/p/DXibsD8ka2q/", author: "@pingbenakira", posted_at: 2026-04-25, likes: 320, note: "海自カレースタンプラリー1皿目として「くろしお」カレーを紹介" }
+    - { post_url: "https://www.instagram.com/p/DW0wNTxDy9V/", author: "@a_k_i_2525", posted_at: 2026-04-07, likes: 50, note: "テラス席で潜水艦を眺めるランチとピザ食べ放題、オムライス" }
+    - { post_url: "https://www.instagram.com/p/DKyMd09hTQT/", author: "@sugesumi", posted_at: 2025-06-12, likes: 24, note: "平日ランチのピザ食べ放題とテラス席からの潜水艦" }
+    - { post_url: "https://www.instagram.com/p/DhK4CkZpJP3/", author: "@maymry86", posted_at: 2026-12-20, likes: 23, note: "海自カレーシールラリーで牛すじカレーを紹介" }
+    - { post_url: "https://www.instagram.com/p/De5xso7H6VO/", author: "@dai122194362020", posted_at: 2026-10-25, likes: 20, note: "アレイからすこじま目の前で潜水艦を見ながらのランチとプリン" }
+    - { post_url: "https://www.instagram.com/reel/DX3rCCDSM2N/", author: "@chizuko_1007", posted_at: 2026-05-03, likes: 13, note: "海自カレースタンプラリー3店目の牛すじカレーと護衛艦かが" }
+    - { post_url: "https://www.instagram.com/p/DSUmFxtDz7H/", author: "@keimiii4", posted_at: 2025-12-16, note: "呉市昭和町の店で厚焼きプレーンワッフルとテラス席" }
+    - { post_url: "https://www.instagram.com/p/DPz1K2Hkgle/", author: "@ao.0704__", posted_at: 2025-10-15, likes: 6, note: "海自カレーの一皿（位置タグ「港町珈琲店」）" }
+    - { post_url: "https://www.instagram.com/p/DfFE1VztTd-/", author: "@nachi.9635", posted_at: 2026-10-29, likes: 5, note: "潜水艦を眺めながら楽しむ海自カレー" }
+    - { post_url: "https://www.instagram.com/reel/DgZ_Y6rJ87G/", author: "@misa.cafe_fukuyama", posted_at: 2026-12-01, likes: 2, note: "テラス席から潜水艦・護衛艦を眺めるランチの紹介（出典投稿）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-31
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・名称・住所（呉市昭和町6-17 シーフロントビル）一致。出典投稿・公式プロフィール・Mapsの3者で住所一致。同名類似の港町珈琲焙煎所等は別店として除外。2026-12-20と12-01の来店投稿で営業継続を確認（公式Instagramの投稿は2024-12以降止まっている）。年末年始休業はGoogleマップ表示のみで公式裏取りが取れなかったためnoticesには掲示しない。出典・関連投稿は全件投稿URL直接照会値（@keimiii4のみいいね取得不可）"

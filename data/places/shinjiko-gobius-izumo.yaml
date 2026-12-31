@@ -1,0 +1,47 @@
+slug: shinjiko-gobius-izumo
+name: 島根県立宍道湖自然館ゴビウス
+kind: activity
+tags: [水族館, 子連れ, 体験学習, 雨の日]
+area: { prefecture: 島根県, label: 出雲市園町・宍道湖西岸 }
+summary: 宍道湖の西岸にある県立の体験学習型水族館です。宍道湖・中海と島根の川にすむ淡水・汽水の生きものを中心に展示し、タッチプールや餌やりなど触れて学べる仕掛けが多くあります。館内はコンパクトで小さな子連れでも回りやすく、隣接する宍道湖グリーンパークと合わせて半日過ごせます。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DF0-qeGzx89/"
+  author: "@tottori_mitsuki_mama"
+maps_url: "https://www.google.com/maps/search/?api=1&query=島根県立宍道湖自然館ゴビウス+出雲市園町1659-5"
+maps_cid: "2455852181666069579"
+maps_place_id: "ChIJgdH716wUVzURS_wSLYzwFCI"
+featured: false
+status: active
+added_at: 2026-12-31
+
+official:
+  instagram: "@gobius_c"
+  instagram_url: "https://www.instagram.com/gobius_c/"
+  website: "https://www.gobius.jp/"
+  website_label: 公式サイト
+
+highlights: [全長18mの河川ジオラマ水槽, 大型タッチプール, ヘルメット水槽, オオサンショウウオ, 餌やり体験, 隣接する宍道湖グリーンパーク]
+
+notices:
+  - { date: "2026-12-31", text: "年末年始は2026年12月28日〜2027年1月1日が休館で、1月2日から開館します（公式Instagramの2026年12月30日投稿による）。1月2日〜4日は新春展示と来館先着プレゼントの案内があります。" }
+
+related_posts:
+  captured_at: 2026-12-31
+  found_count: 22
+  items:
+    - { post_url: "https://www.instagram.com/reel/DF0-qeGzx89/", author: "@tottori_mitsuki_mama", posted_at: 2025-02-09, likes: 108, note: "子連れ来館の紹介リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DLw3ZvyPiBt/", author: "@columbia326jp", posted_at: 2025-07-06, likes: 99, note: "孫との来館。宍道湖・中海の魚を身近に感じられる展示" }
+    - { post_url: "https://www.instagram.com/p/DS58sGckyLz/", author: "@mamasupo_park", posted_at: 2025-12-31, likes: 82, note: "未就学児無料の水族館として紹介。グリーンパークとのセット利用" }
+    - { post_url: "https://www.instagram.com/p/DUU8XzPEb73/", author: "@hugpot_saninchuo", posted_at: 2026-02-04, likes: 74, note: "体験学習型水族館としての紹介と招待券企画の告知（企画は終了済み）" }
+    - { post_url: "https://www.instagram.com/reel/Db7stTVJV2l/", author: "@nano_mama_shimane", posted_at: 2026-08-12, likes: 55, note: "餌やり・ザリガニとのふれあいとグリーンパークのはしご" }
+    - { post_url: "https://www.instagram.com/reel/Db6wWSLybyj/", author: "@acchan_r_a_a", posted_at: 2026-08-12, likes: 52, note: "淡水・汽水の生きもの中心。アルビノのカエルや特別展" }
+    - { post_url: "https://www.instagram.com/reel/DLb_PnDhBCM/", author: "@saoreal__", posted_at: 2025-06-28, likes: 46, note: "年パスで通う親子の来館記録。オオサンショウウオとタッチプール" }
+    - { post_url: "https://www.instagram.com/p/DerBByhGpp0/", author: "@asunaro2izumo", posted_at: 2026-10-19, likes: 44, note: "保育園の園外保育での来館" }
+    - { post_url: "https://www.instagram.com/reel/DcardXYB1tJ/", author: "@shimane_izumo_main", posted_at: 2026-08-24, likes: 33, note: "年間パスポートとグリーンパーク連携イベントの紹介" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-31
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・名称・住所（出雲市園町1659-5）・公式サイト一致。出典・関連投稿複数も同住所を明記。公式Instagram直近投稿（2026-12-30）で年末休館と1月2日開館を確認。出典・関連投稿は全件投稿URL直接照会値"

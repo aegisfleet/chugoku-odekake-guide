@@ -1,0 +1,47 @@
+slug: shibukawa-animal-park
+name: 渋川動物公園
+kind: activity
+tags: [動物園, ふれあい体験, えさやり, 乗馬, 犬の散歩, 子連れ]
+area: { prefecture: 岡山県, label: 玉野市・渋川 }
+summary: 玉野の山あいにある、檻や囲いをできるだけ少なくした手作りの動物園です。約80種・600頭羽の動物が土の遊歩道の近くを歩き回り、えさやりや乗馬、園内の犬との散歩など、動物との距離の近さを楽しめます。園内は自然に近い環境のため、歩きやすい靴での来園が向いています。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DILocH4yBHK/"
+  author: "@guchi_kano"
+maps_url: "https://www.google.com/maps/search/?api=1&query=渋川動物公園+玉野市渋川3丁目1077-1"
+maps_cid: "183171441006272773"
+maps_place_id: "ChIJe_w9AO_kUzURBeEsgnTBigI"
+featured: false
+status: active
+added_at: 2026-12-31
+
+official:
+  instagram: "@shibukawa.animal.park"
+  instagram_url: "https://www.instagram.com/shibukawa.animal.park/"
+  website: "https://www.shibukawazoo.com/"
+  website_label: 公式サイト
+
+highlights: [園内を自由に歩き回る動物たち, 檻や囲いの少ない手作り動物園, ヤギやウサギなどへのえさやり, 乗馬体験, 園内の犬のお散歩, 約80種・600頭羽の動物, 土の遊歩道を歩く山あいの園内]
+
+notices:
+  - { date: "2026-12-31", text: "年末年始も休まず通常通り営業する予定と公式Instagram（2026年12月13日投稿）で案内されています。訪問前に公式情報でご確認ください。" }
+
+related_posts:
+  captured_at: 2026-12-31
+  found_count: 30
+  items:
+    - { post_url: "https://www.instagram.com/reel/DUfbliNAefL/", author: "@shibukawa.animal.park", posted_at: 2026-02-08, likes: 58913, note: "公式: 動物が自然体で過ごせる園づくりを紹介" }
+    - { post_url: "https://www.instagram.com/reel/DQlqgk3iRJ7/", author: "@shibukawa.animal.park", posted_at: 2025-11-03, likes: 28808, note: "公式: えさやり・犬の散歩・乗馬などの体験を紹介" }
+    - { post_url: "https://www.instagram.com/reel/DTCvA8agfDY/", author: "@shibukawa.animal.park", posted_at: 2026-01-03, likes: 27307, note: "公式: 園長が山を開拓して始めた手作り動物園の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DILocH4yBHK/", author: "@guchi_kano", posted_at: 2025-04-08, likes: 3718, note: "自由に歩き回る動物と触れ合うデート来訪リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/Dg4gbA6tnZ6/", author: "@shibukawa.animal.park", posted_at: 2026-12-13, likes: 815, note: "公式: 年末年始も休まず営業する案内" }
+    - { post_url: "https://www.instagram.com/reel/DTU274okpDY/", author: "@harepapa_okayama", posted_at: 2026-01-10, likes: 453, note: "子連れ目線で動物との近さと足元の注意点を紹介" }
+    - { post_url: "https://www.instagram.com/reel/Da5V5THiCS8/", author: "@tuna_hiroshima", posted_at: 2026-07-17, likes: 398, note: "園内を散歩する動物へのえさやりを中心に紹介" }
+    - { post_url: "https://www.instagram.com/p/DKqQ9UDztwC/", author: "@konstagram_1986", posted_at: 2025-06-09, likes: 101, note: "家族で園内を回りウサギやヤギと触れ合ったカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DVfxdnPCdkt/", author: "@mona_odekake", posted_at: 2026-03-05, likes: 69, note: "岡山の子連れ目線で山全体の園内と乗馬体験を紹介" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-31
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・名称・住所（玉野市渋川3丁目1077-1）・公式URL一致。掲載済みの渋川マリン水族館（渋川2丁目6-1）とは別施設。公式Instagram（2026-12-13）で年末年始も通常営業と確認。出典・関連投稿は全件投稿URL直接照会値"

@@ -1,0 +1,47 @@
+slug: hagi-museum
+name: 萩博物館
+kind: activity
+tags: [博物館, 歴史, 幕末維新, 萩城下町, 吉田松陰, 高杉晋作, 企画展]
+area: { prefecture: 山口県, label: 萩市・堀内 }
+summary: 「萩まちじゅう博物館」の拠点施設です。萩城下町の歴史資料や高杉晋作・吉田松陰ら幕末の志士にまつわる資料、萩の自然・民俗までを一度に学べる総合博物館で、季節ごとの企画展も盛んです。長屋門や隅矢倉など無料スペースもあり、城下町歩きの起点にちょうどいい施設です。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/Db1_nhyTfim/"
+  author: "@uchida_misaki_kry"
+maps_url: "https://www.google.com/maps/search/?api=1&query=萩博物館+山口県萩市大字堀内355"
+maps_cid: "4695820837640165255"
+maps_place_id: "ChIJDU_pxWSvRDURh1drHCzoKkE"
+featured: false
+status: active
+added_at: 2026-12-31
+
+official:
+  instagram: "@hagihakubutsukan"
+  instagram_url: "https://www.instagram.com/hagihakubutsukan/"
+  website: "https://hagimuseum.jp/"
+  website_label: 公式サイト
+
+highlights: [萩城下町の歴史資料, 高杉晋作・吉田松陰の資料, 季節の企画展・特別展, 長屋門・隅矢倉の無料スペース, 探Qはぎ博・まち歩きステーション, レストラン・ミュージアムショップ]
+
+notices:
+  - { date: "2026-12-31", text: "年末年始は2026年12月30日〜2027年1月1日が休館で、新年は1月2日から通常開館します（公式サイト2026年12月23日付お知らせによる）。冬期新収蔵品展「幕末維新の人と書」は2026年12月26日から開催中です。" }
+
+related_posts:
+  captured_at: 2026-12-31
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/p/Db1_nhyTfim/", author: "@uchida_misaki_kry", posted_at: 2026-08-10, likes: 615, note: "夏の特別展「悪者生物展」の会場レポート（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DZbbLwBk4dV/", author: "@hagihakubutsukan", posted_at: 2026-06-11, likes: 112, note: "公式による「悪者生物展」開幕1か月前の告知" }
+    - { post_url: "https://www.instagram.com/reel/Dcaq-siiVYr/", author: "@hagihakubutsukan", posted_at: 2026-08-24, likes: 90, note: "公式リール、「悪者生物展」来場3万人突破の記念の様子" }
+    - { post_url: "https://www.instagram.com/p/Dd1HH0tky9N/", author: "@hagihakubutsukan", posted_at: 2026-09-28, likes: 64, note: "公式による「悪者生物展」閉幕と来場4万人超の報告" }
+    - { post_url: "https://www.instagram.com/p/DQS8nu3j2Q8/", author: "@hagihakubutsukan", posted_at: 2025-10-27, likes: 63, note: "公式による開館記念日（11月11日）の入館無料案内" }
+    - { post_url: "https://www.instagram.com/p/DhXnPzkTtR9/", author: "@hagihakubutsukan", posted_at: 2026-12-25, likes: 42, note: "公式による冬期新収蔵品展「幕末維新の人と書」開幕前日の案内" }
+    - { post_url: "https://www.instagram.com/p/DQOmp6aEo6j/", author: "@npomachihaku", posted_at: 2025-10-25, likes: 36, note: "NPO萩まちじゅう博物館による館内イベント「ふれあいの日」前日の様子" }
+    - { post_url: "https://www.instagram.com/reel/Dd4m-7XzdTy/", author: "@dayanishikawa", posted_at: 2026-09-30, likes: 28, note: "武家屋敷風の佇まいと幕末の志士・城下町の展示を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DcTI7wTPeor/", author: "@shiromrom", posted_at: 2026-08-21, likes: 20, note: "「悪者生物展」の寄生虫展示に注目した来館リール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-31
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・住所（萩市堀内355）・公式サイト一致。山口県立萩美術館・浦上記念館とは別施設として切り分け。公式サイトの年末年始案内（12/30〜1/1休館、1/2通常開館）と公式Instagram当日投稿で稼働確認。出典・関連投稿は全件投稿URL直接照会値"

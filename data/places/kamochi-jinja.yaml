@@ -1,0 +1,45 @@
+slug: kamochi-jinja
+name: 金持神社
+kind: spot
+tags: [神社, 金運, パワースポット, 御朱印]
+area: { prefecture: 鳥取県, label: 日野郡日野町・金持 }
+summary: 日野町の山あいに鎮座する、全国でここだけという縁起のよい社名で知られる小さな神社です。名の由来は、かつて「金（鉄）」の産地だったこの地の地名とされ、金運招福や商売繁盛を願う参拝者が全国から訪れます。石段の参道を登った先の静かな境内に、願いやお礼を記した絵馬が数多く奉納されています。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DEvgScnzP3l/"
+  author: "@sasaki_yuta_jinja"
+maps_url: "https://www.google.com/maps/search/?api=1&query=金持神社+鳥取県日野郡日野町金持1490"
+maps_cid: "8761904670960385528"
+maps_place_id: "ChIJW2JaE7TtVjUR-P1tLOCJmHk"
+featured: false
+status: active
+added_at: 2026-12-31
+
+official:
+  website: "https://www.kamochijinja.jp/"
+  website_label: 公式サイト
+
+highlights: [金運招福・商売繁盛, 石段の参道, 御朱印, 願いとお礼の絵馬, お守りなどの授与品]
+
+notices:
+  - { date: "2026-12-31", text: "参拝は自由ですが、御祈願は完全予約制です（公式サイトによる）。授与所の開所時間など最新情報は公式サイトでご確認ください。" }
+
+related_posts:
+  captured_at: 2026-12-31
+  found_count: 25
+  items:
+    - { post_url: "https://www.instagram.com/reel/DEvgScnzP3l/", author: "@sasaki_yuta_jinja", posted_at: 2025-01-13, likes: 2072, note: "社殿を静かに映すリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/DeoW8aVBbg-/", author: "@kazuking_shrine", posted_at: 2026-10-18, likes: 931, note: "参道から境内までを巡る紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DUEYACrky3V/", author: "@tsugumoco", posted_at: 2026-01-29, likes: 801, note: "石段と鳥居を登る参拝カルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DZBPYBMT9cZ/", author: "@garapagos_scenictrip", posted_at: 2026-06-01, likes: 732, note: "苔むした石段と社殿の映像" }
+    - { post_url: "https://www.instagram.com/p/DOAI9BED6p3/", author: "@mikogamirei", posted_at: 2025-08-31, likes: 603, note: "境内と金色の御朱印のカルーセル" }
+    - { post_url: "https://www.instagram.com/p/DbhVdnwxO8B/", author: "@nori.r360", posted_at: 2026-08-02, likes: 404, note: "鳥居と社殿を写した写真" }
+    - { post_url: "https://www.instagram.com/p/Dey22irmjMO/", author: "@aleir1007", posted_at: 2026-10-22, likes: 305, note: "参拝の様子を写したカルーセル" }
+    - { post_url: "https://www.instagram.com/reel/DXrUjmCS_44/", author: "@akabou.kenpapaexpress", posted_at: 2026-04-28, likes: 249, note: "絵馬の並ぶ境内の紹介リール" }
+    - { post_url: "https://www.instagram.com/reel/Det5LOzTJKd/", author: "@shushufreedom", posted_at: 2026-10-20, likes: 235, note: "石段を登って参拝する様子のリール" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2026-12-31
+  note: "Maps MCP resolve_namesはMEDIUMだが、search_placesで該当1件のみ返り名称・住所・公式サイトURLが一致しplace_idも同一のため照合一致として記録。神社の所在地は日野町金持74（法人番号公表サイト・複数投稿で一致）、Googleマップのピンは札所（売店）住所の金持1490表記で、同一神社の表記違い。公式サイト稼働と2026-12-25の参拝投稿で存続確認。出典・関連投稿は全件投稿URL直接照会値"
