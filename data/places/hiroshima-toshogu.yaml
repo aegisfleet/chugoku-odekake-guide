@@ -1,0 +1,50 @@
+slug: hiroshima-toshogu
+name: 広島東照宮
+kind: spot
+tags: [神社, 初詣, お守り]
+area: { prefecture: 広島県, label: 広島市東区・二葉の里 }
+summary: 広島駅新幹線口から徒歩圏内、二葉山の麓にある徳川家康を祀る神社。2027年1月1日からサンリオキャラクターズのお守りの頒布が始まり、ハローキティやマイメロディ、クロミなどから選べることで大きな反響を呼んでいる。境内には金光稲荷神社もあり、初詣や広島駅周辺の散策に立ち寄りやすい。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DhomN8SiKkB/"
+  author: "@tuna_hiroshima"
+maps_url: "https://www.google.com/maps/search/?api=1&query=広島東照宮+広島市東区二葉の里2-1-18"
+maps_cid: "3234836693108419549"
+maps_place_id: "ChIJ3ypysk2fWjUR3WsgX9Vy5Cw"
+featured: false
+status: active
+added_at: 2027-01-01
+
+official:
+  instagram: "@hiroshima.toshogu_official"
+  instagram_url: "https://www.instagram.com/hiroshima.toshogu_official/"
+  website: "http://www.hiroshima-toshogu.or.jp/"
+  website_label: 公式サイト
+
+highlights:
+  - 2027年1月1日からサンリオキャラクターズのお守りを頒布
+  - 広島駅新幹線口から徒歩約8分
+  - 境内には金光稲荷神社もある
+  - お守りは全種類から1人1体まで
+
+notices:
+  - date: 2027-01-01
+    text: "サンリオキャラクターズのお守りは2027年1月1日から頒布開始。全種類の中から1人1体までで、代理・予約・取り置き・郵送はなく、数に限りがあるため、最新情報は公式Instagramで確認してください。"
+
+related_posts:
+  captured_at: 2027-01-01
+  found_count: 8
+  items:
+    - { post_url: "https://www.instagram.com/p/DgwyXE5Pz9a/", author: "@hiroshima.toshogu_official", posted_at: 2026-12-10, likes: 14717, note: "公式アカウントによるサンリオキャラクターズお守りの頒布告知" }
+    - { post_url: "https://www.instagram.com/reel/DhomN8SiKkB/", author: "@tuna_hiroshima", posted_at: 2027-01-01, likes: 1729, note: "サンリオキャラクターズのお守りと初詣を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Dhg-fVVHVmt/", author: "@hiroshima.toshogu_official", posted_at: 2026-12-29, likes: 507, note: "公式アカウントによるお守り授与と整理券配布の案内" }
+    - { post_url: "https://www.instagram.com/p/Dg9I1HOPDad/", author: "@hiroshima.toshogu_official", posted_at: 2026-12-15, likes: 463, note: "公式アカウントによるお守り授与のよくある質問への案内" }
+    - { post_url: "https://www.instagram.com/p/Dhogv20H8sQ/", author: "@a.2.3.1", posted_at: 2027-01-01, likes: 3, note: "シナモロールのお守りを授かった投稿" }
+    - { post_url: "https://www.instagram.com/p/DhouTLdgAl7/", author: "@s.eta__", posted_at: 2027-01-01, likes: 1, note: "ポチャッコのお守りを授かった投稿" }
+    - { post_url: "https://www.instagram.com/p/DhpPoSBuLK7/", author: "@jindaichiharu1120", posted_at: 2027-01-01, likes: 1, note: "初詣とサンリオのお守りの投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-01
+  note: "Mapsはresolve_names HIGH、search_placesでも広島東照宮本体の名称・広島市東区二葉の里2丁目1-18の住所・公式サイトが一致しピン採用（住所付き検索では境内のふくろう像・唐門・金光稲荷神社が先に返ったため、名称のみの検索で本体を確認）。公式アカウントの2026年12月29日の案内と出典投稿で参拝・お守り頒布の継続を確認。関連投稿7件は全件instagram-cli post --url直接照会で著者・いいね数を確認（投稿日は日本時間）。found_countはInstagram検索で確認できた関連投稿の下限。"
