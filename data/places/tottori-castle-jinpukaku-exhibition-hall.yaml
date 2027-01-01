@@ -1,0 +1,47 @@
+slug: tottori-castle-jinpukaku-exhibition-hall
+name: 鳥取城跡・仁風閣 展示館
+kind: spot
+tags: [ガイダンス施設, 鳥取城跡, 仁風閣, 歴史, 日本100名城, 御城印, 宝隆院庭園]
+area: { prefecture: 鳥取県, label: 鳥取市・東町 }
+summary: 鳥取城跡の麓、仁風閣の敷地内にあるガイダンス施設です。保存修理工事で長期休館中の仁風閣に代わり、展示パネルと映像で鳥取城と仁風閣の概要や修理の進み具合を学べます。日本100名城スタンプの公式押印場所でもあり、御城印や城カードの販売、宝隆院庭園の案内も行っています。城跡散策の起点として立ち寄りたい施設です。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DMbzfTsB1sC/"
+  author: "@usamimi_gram"
+maps_url: "https://www.google.com/maps/search/?api=1&query=鳥取城跡・仁風閣展示館+鳥取県鳥取市東町2丁目341-1"
+maps_cid: "3965504167285114577"
+maps_place_id: "ChIJl4gdMQCPVTUR0UZcrgdNCDc"
+featured: false
+status: active
+added_at: 2027-01-01
+
+official:
+  instagram: "@jin46.tenjikan"
+  instagram_url: "https://www.instagram.com/jin46.tenjikan/"
+  website: "https://www.city.tottori.lg.jp/page/6242.html"
+  website_label: 鳥取市公式（仁風閣長期休館・展示館案内）
+
+highlights: [展示パネルと映像による鳥取城・仁風閣の解説, 仁風閣保存修理工事の進捗紹介, 日本100名城スタンプ公式押印場所, 御城印・城カードの販売, 宝隆院庭園の案内, 修理工事現場見学会・散策講座の受付拠点]
+
+notices:
+  - { date: "2027-01-01", text: "仁風閣本館は文化財保存修理工事のため2023年12月末から長期休館中で、公式Instagramでは2029年後半の再開館予定と案内されています。本施設はその間のガイダンス施設で、鳥取市公式によると休業日は毎週月曜日（祝日は開業）・祝日の翌日・年末年始です。訪問前に公式案内で確認してください。" }
+
+related_posts:
+  captured_at: 2027-01-01
+  found_count: 14
+  items:
+    - { post_url: "https://www.instagram.com/p/DMbzfTsB1sC/", author: "@usamimi_gram", posted_at: 2025-07-23, likes: 90, note: "展示館の概要と100名城スタンプ・御城印販売を紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DMrxtqZi4MM/", author: "@torinavi_official", posted_at: 2025-07-29, likes: 17, note: "鳥取城と仁風閣が分かるガイダンス施設として紹介" }
+    - { post_url: "https://www.instagram.com/p/DbuwQeoE5c6/", author: "@jin46.tenjikan", posted_at: 2026-08-07, likes: 17, note: "公式による2026年仁風閣修理工事現場見学会の告知（受付は展示館前）" }
+    - { post_url: "https://www.instagram.com/p/DbMzLmHARgI/", author: "@torinavi_official", posted_at: 2026-07-25, likes: 15, note: "住所付きで展示館の展示・スタンプ・御城印を紹介" }
+    - { post_url: "https://www.instagram.com/p/Dg1PivsB1nE/", author: "@jin46.tenjikan", posted_at: 2026-12-12, likes: 15, note: "公式による修理レポート、修理用木材の搬入の様子" }
+    - { post_url: "https://www.instagram.com/p/DPa0IYGE6m8/", author: "@jin46.tenjikan", posted_at: 2025-10-05, likes: 15, note: "公式による鳥取城跡の樹木と歴史の散策講座の告知（集合は展示館）" }
+    - { post_url: "https://www.instagram.com/p/DWImfsOE_dc/", author: "@jin46.tenjikan", posted_at: 2026-03-21, likes: 13, note: "公式による保存修理工事の進捗を伝える外看板の紹介" }
+    - { post_url: "https://www.instagram.com/p/DT4Vdlgk2XQ/", author: "@jin46.tenjikan", posted_at: 2026-01-24, likes: 12, note: "公式による屋根瓦取り外しなど保存修理の進捗報告" }
+    - { post_url: "https://www.instagram.com/p/DU1945fE15M/", author: "@jin46.tenjikan", posted_at: 2026-02-17, likes: 12, note: "公式による中ノ御門の積雪閉鎖解除のお知らせ" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-01
+  note: "Maps MCP resolve_names（名称＋鳥取市東町2丁目341-1）HIGH、search_placesで同一place_id・名称・住所（東町2丁目341-1）・cid一致。投稿側住所表記は東町2丁目121（仁風閣敷地）で、同一敷地内の施設として切り分け。鳥取市公式ページ（2026-03-26更新）で展示館の設置・案内内容と休業日を確認、公式Instagramの2026-12-12投稿で稼働確認。仁風閣本館自体は長期休館中のため単独掲載せず本施設として登録。出典・関連投稿は全件投稿URL直接照会値（投稿日はJST）"

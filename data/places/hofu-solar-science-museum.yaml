@@ -1,0 +1,47 @@
+slug: hofu-solar-science-museum
+name: 防府市青少年科学館ソラール
+kind: activity
+tags: [科学館, 体験型ミュージアム, 太陽望遠鏡, 子連れ, 雨の日, 企画展, 工作]
+area: { prefecture: 山口県, label: 防府市・寿町 }
+summary: 「自然と人間の調和」をテーマに、触って動かして学べる体験展示が並ぶ科学館です。西日本最大級という太陽望遠鏡の限定公開や、土日祝の工作、季節ごとの企画展・科学教室・サイエンスショーもあり、未就学児から大人まで雨の日でも一日楽しめる室内スポットです。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DU76qOwj3ZF/"
+  author: "@yamaguchi_mikke"
+maps_url: "https://www.google.com/maps/search/?api=1&query=防府市青少年科学館ソラール+山口県防府市寿町6-41"
+maps_cid: "17473358077293175504"
+maps_place_id: "ChIJ1RBZj4eSRDUR0CJD7pfWffI"
+featured: false
+status: active
+added_at: 2027-01-01
+
+official:
+  instagram: "@solargram_hofu"
+  instagram_url: "https://www.instagram.com/solargram_hofu/"
+  website: "https://solar-hofu.com/"
+  website_label: 公式サイト
+
+highlights: [触って動かせる体験展示, 太陽望遠鏡の限定公開, 土日祝のたのしい工作, 季節の企画展・特別展, 科学教室・サイエンスショー, 小さな子向けの体験コーナー]
+
+notices:
+  - { date: "2027-01-01", text: "年末年始は2026年12月28日〜2027年1月4日が休館で、新年は1月5日から開館します（防府観光協会の12月行事予定による。公式サイトの年末年始12月29日〜1月3日と月曜定休を合わせた連続休館です）。企画展「やまぐちの天気余報展」は2027年1月17日まで開催中です。" }
+
+related_posts:
+  captured_at: 2027-01-01
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/reel/DU76qOwj3ZF/", author: "@yamaguchi_mikke", posted_at: 2026-02-19, likes: 257, note: "体験展示と土日祝の工作を紹介する子連れ目線の来館リール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/Dd5YZk_Cbsx/", author: "@tenki_kry", posted_at: 2026-09-30, likes: 78, note: "気象予報士による企画展「やまぐちの天気余報展」開幕1か月前の告知" }
+    - { post_url: "https://www.instagram.com/reel/DFkq6LrTbIU/", author: "@elio_estrella_meguro", posted_at: 2025-02-02, likes: 76, note: "特別展「ポケモン化石博物館」と常設展を巡る来館リール" }
+    - { post_url: "https://www.instagram.com/p/DHUxHl6vRBh/", author: "@hofucity_butchi_stagram", posted_at: 2025-03-18, likes: 52, note: "防府市公式によるスポット展「農林業の知と技の拠点」の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DgGhN5HTcNo/", author: "@tenki_kry", posted_at: 2026-11-24, likes: 50, note: "「やまぐちの天気余報展」会場でのサイン会・常駐日の案内リール" }
+    - { post_url: "https://www.instagram.com/reel/DhXOS6jBzWa/", author: "@kry_event", posted_at: 2026-12-25, likes: 40, note: "冬休み向けに「やまぐちの天気余報展」の会期と見どころを紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DfspXdvz2as/", author: "@tenki_kry", posted_at: 2026-11-14, likes: 36, note: "雨の週末でも楽しめる企画展として来場を呼びかけるリール" }
+    - { post_url: "https://www.instagram.com/p/DeO4owgE0_c/", author: "@kry_event", posted_at: 2026-10-08, likes: 36, note: "「やまぐちの天気余報展」の会期・会場を伝える告知投稿" }
+    - { post_url: "https://www.instagram.com/p/DEbdNbBS1MJ/", author: "@kojisato0824", posted_at: 2025-01-05, likes: 32, note: "子どもと「ポケモン化石博物館」を訪れた帰省途中の来館記録" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-01
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・住所（防府市寿町6-41）・電話・公式サイト一致。公式サイトと公式Instagram（@solargram_hofu）で稼働確認、年末年始休館は防府観光協会12月行事予定（12/28〜1/4休館、1/5開館）と公式の休館日表記で裏付け。出典・関連投稿は全件投稿URL直接照会値。2スポット投稿（@kengo.dir）と、いいね非表示投稿（@hiroshima.tankentai）は関連から除外"

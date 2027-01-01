@@ -1,0 +1,44 @@
+slug: owl-resort-arifuku-onsen
+name: OWL RESORT ARIFUKU ONSEN
+kind: stay
+tags: [温泉宿, 有福温泉, 客室半露天風呂, 美人の湯, 江津市]
+area: { prefecture: 島根県, label: 江津市・有福温泉 }
+summary: 有福温泉街の中心に立つ、和モダンな温泉ホテルです。客室タイプにより桧風呂や半露天風呂が付き、単純アルカリ泉の「美人の湯」を人目を気にせず楽しめるのが魅力です（一部客室は室内風呂なし）。島根の食材を使った郷土料理と地酒を味わう宿泊のほか、食事なしの素泊まりで温泉街の外食と組み合わせる滞在も紹介されています。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DH0VG0lvq06/"
+  author: "@hiroshima_tuko"
+maps_url: "https://www.google.com/maps/search/?api=1&query=OWL+RESORT+ARIFUKU+ONSEN+島根県江津市有福温泉町695"
+maps_cid: "15197853875619869232"
+maps_place_id: "ChIJRUvaSsldWjURMLKdBJSf6dI"
+featured: false
+status: active
+added_at: 2027-01-01
+
+official:
+  instagram: "@arifuku_hotel"
+  instagram_url: "https://www.instagram.com/arifuku_hotel/"
+  website: "https://owlresort.jp/"
+  website_label: 公式サイト
+
+highlights: [客室の半露天風呂・桧風呂, 単純アルカリ泉の美人の湯, 島根食材の郷土料理と地酒, 素泊まりプラン, 有福温泉街の中心という立地]
+
+related_posts:
+  captured_at: 2027-01-01
+  found_count: 24
+  items:
+    - { post_url: "https://www.instagram.com/reel/DH0VG0lvq06/", author: "@hiroshima_tuko", posted_at: 2025-03-30, note: "客室と半露天風呂、住所・アクセスを紹介する宿泊レポート（出典投稿、いいね数は直接照会で取得不可のため省略）" }
+    - { post_url: "https://www.instagram.com/reel/DJ6YkIkh5Wk/", author: "@shimane_select", posted_at: 2025-05-21, likes: 127, note: "静かな山あいの温泉宿として館内と客室を紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DbDXVgsOVnu/", author: "@arifuku_hotel", posted_at: 2026-07-21, likes: 52, note: "公式による客室半露天風呂と記念日滞在の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DN2uKs4Xhuj/", author: "@arifuku_hotel", posted_at: 2025-08-27, likes: 49, note: "公式による素泊まりプランの案内" }
+    - { post_url: "https://www.instagram.com/reel/DEzV_oGPpRN/", author: "@arifuku_hotel", posted_at: 2025-01-14, likes: 45, note: "公式による源泉掛け流しの客室風呂と郷土料理の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DOVmWLvD0tc/", author: "@arifuku_hotel", posted_at: 2025-09-08, likes: 37, note: "公式による秋の有福温泉滞在の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DbX7-Lrhiks/", author: "@arifuku_hotel", posted_at: 2026-07-29, likes: 35, note: "公式による家族向け素泊まり滞在の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DG0AVm9vPra/", author: "@arifuku_hotel", posted_at: 2025-03-05, likes: 31, note: "公式による有福温泉の歴史と春の温泉街の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DcI0-RmprlR/", author: "@arifuku_hotel", posted_at: 2026-08-17, likes: 30, note: "公式による三世代の夏旅と客室温泉の紹介" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-01
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・住所（江津市有福温泉町695）・公式サイトowlresort.jp一致。公式サイトに2026-11-13付トピックスと宿泊予約導線あり、閉業表示なし。出典・関連投稿は全件投稿URL直接照会値（出典のみいいね取得不可で省略）。found_countは検索上位25件中、複数スポット周遊の1件を除く単独主役24件の下限"

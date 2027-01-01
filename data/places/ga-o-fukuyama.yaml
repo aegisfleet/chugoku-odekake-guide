@@ -1,0 +1,45 @@
+slug: ga-o-fukuyama
+name: ga-o（ガーオ）
+kind: shop
+tags: [ベーカリー, パン屋, ソフトクリーム, コーヒー, 福山グルメ]
+area: { prefecture: 広島県, label: 福山市新市町・戸手 }
+summary: 2026年4月に福山市新市町・戸手へ開店した、パンとソフトクリームのお店です。国産小麦を中心に焼き上げるパンがL字型の棚に並び、種類豊富な塩パンや大きなフォカッチャ、クロワッサン、ベーグル、マフィンなどがよく紹介されています。パンに合わせて作られたオリジナルブレンドコーヒーやソフトクリームも楽しめ、開店直後から行列ができる人気ぶりが複数の投稿で伝えられています。パンは売り切れ次第終了のため、早めの来店がおすすめです。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DXK_SV6D2ai/"
+  author: "@atti_kotti_lunch"
+maps_url: "https://www.google.com/maps/search/?api=1&query=ga-o+福山市新市町戸手604-1"
+maps_cid: "17526041073482224890"
+maps_place_id: "ChIJIaTR8I8bUTUR-lTQ138BOfM"
+featured: false
+status: active
+added_at: 2027-01-01
+
+official:
+  instagram: "@ga_o2026"
+  instagram_url: "https://www.instagram.com/ga_o2026/"
+
+highlights: [種類豊富な塩パン, 大きなフォカッチャ, クロワッサン・ベーグル・マフィン, ソフトクリーム, パンに合わせたオリジナルブレンドコーヒー, 温かいほうじ茶サービス, セルフ袋詰め]
+
+notices:
+  - { date: "2027-01-01", text: "年末年始休業中で、新年は2027年1月12日から営業します（公式Instagramの新年案内による。Googleマップ側にも2026年12月30日〜2027年1月10日の休業例外と1月12日の営業が表示されています）。" }
+
+related_posts:
+  captured_at: 2027-01-01
+  found_count: 21
+  items:
+    - { post_url: "https://www.instagram.com/reel/DXK_SV6D2ai/", author: "@atti_kotti_lunch", posted_at: 2026-04-16, likes: 1509, note: "開店直後の行列と塩パン・フォカッチャなど購入パンの紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DXyz8dFk5lf/", author: "@yu___.na__", posted_at: 2026-05-01, likes: 1483, note: "開店前から行列ができる様子と、ふわふわでボリュームのあるフォカッチャの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DXjGI3pDnmC/", author: "@hppcmgn", posted_at: 2026-04-25, likes: 1010, note: "話題の新店として訪問し、人気商品が早くなくなる様子を伝えるリール" }
+    - { post_url: "https://www.instagram.com/p/DXLeyy1FBfi/", author: "@yamasan6546", posted_at: 2026-04-16, likes: 700, note: "戸手高校近くに開店した店内の様子と購入パンの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DXHQ-Y9EdV7/", author: "@ga_o2026", posted_at: 2026-04-14, likes: 546, note: "公式によるグランドオープン当日の店内とパンの棚の様子" }
+    - { post_url: "https://www.instagram.com/reel/DXq-HPIgdL_/", author: "@bebechan_ko", posted_at: 2026-04-28, likes: 287, note: "甘い系から惣菜系まで並ぶ店内とベーコンポテト塩パンの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DW8_Q9qEQ7s/", author: "@ga_o2026", posted_at: 2026-04-10, likes: 194, note: "公式によるプレオープンと、パンとソフトクリームのお店を始めた経緯の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DWocUI0EZsx/", author: "@ga_o2026", posted_at: 2026-04-02, likes: 145, note: "公式による開店前の試作と店内の様子" }
+    - { post_url: "https://www.instagram.com/reel/DXCIpN1kcz5/", author: "@ga_o2026", posted_at: 2026-04-12, likes: 138, note: "公式によるグランドオープン日（2026年4月14日）の告知" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-01
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・住所（福山市新市町戸手604-1）・公式Instagram一致。一部投稿の604-4表記は公式・Mapsの604-1を正とした。公式Instagram直近投稿と新年案内（1月12日から営業）、Mapsの年末年始休業例外で稼働確認。出典・関連投稿は全件投稿URL直接照会値"

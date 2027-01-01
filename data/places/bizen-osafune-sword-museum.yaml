@@ -1,0 +1,45 @@
+slug: bizen-osafune-sword-museum
+name: 備前長船刀剣博物館
+kind: activity
+tags: [博物館, 日本刀, 備前刀, 刀剣の里, 職方の作業公開, 特別展]
+area: { prefecture: 岡山県, label: 瀬戸内市・長船 }
+summary: 日本刀の産地として知られる長船の地にある、備前刀を中心に刀剣を展示する博物館です。展示室で名刀を鑑賞できるだけでなく、敷地内の工房では刀匠をはじめとする職方の作業公開も行われ、作刀の工程を間近に見られます。季節ごとの特別展も開かれ、刀剣ファンはもちろん、ものづくりに興味がある人の半日観光にも向いています。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DO8H0xgEzBA/"
+  author: "@andoyusuke819"
+maps_url: "https://www.google.com/maps/search/?api=1&query=備前長船刀剣博物館+岡山県瀬戸内市長船町長船966"
+maps_cid: "16974160137209212921"
+maps_place_id: "ChIJL1VPathsVDUR-W_zOrZUkOs"
+featured: false
+status: active
+added_at: 2027-01-01
+
+official:
+  website: "https://www.city.setouchi.lg.jp/site/token/"
+  website_label: 公式サイト
+
+highlights: [備前刀を中心とした刀剣展示, 刀匠ら職方の作業公開, 季節ごとの特別展, 国宝「山鳥毛」の公開時期, 刀剣の里の工房・物産館]
+
+notices:
+  - { date: "2027-01-01", text: "年末年始は2026年12月28日〜2027年1月4日が休館で、新年は1月5日から開館します。冬季特別展「古備前―刀剣王国の黎明―」は2026年12月5日〜2027年2月14日の会期で開催中です（瀬戸内市公式サイトの年末年始休館のお知らせ・特別展案内による）。" }
+
+related_posts:
+  captured_at: 2027-01-01
+  found_count: 20
+  items:
+    - { post_url: "https://www.instagram.com/p/DO8H0xgEzBA/", author: "@andoyusuke819", posted_at: 2025-09-23, likes: 371, note: "館内工房の刀匠による秋季特別展「ふなっしーの刀剣展」前期終了の報告（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DMmPcKavVnV/", author: "@jarinkochie7", posted_at: 2025-07-27, likes: 336, note: "備前刀の展示と鍛刀場の見学をまとめた来館レポート" }
+    - { post_url: "https://www.instagram.com/p/DZwvRdqAX75/", author: "@kentaro.kuroishi", posted_at: 2026-06-19, likes: 140, note: "瀬戸内市長による、パリで展示された日本刀の展示開始の案内" }
+    - { post_url: "https://www.instagram.com/p/DMjU0iySL7p/", author: "@kentaro.kuroishi", posted_at: 2025-07-26, likes: 118, note: "「ふなっしーの刀剣展」開幕日の混雑と入館案内" }
+    - { post_url: "https://www.instagram.com/p/DPP0RwsAYfe/", author: "@kentaro.kuroishi", posted_at: 2025-10-01, likes: 109, note: "「ふなっしーの刀剣展」後期の開始と合作短刀の初展示の案内" }
+    - { post_url: "https://www.instagram.com/p/DXqngj6gI_N/", author: "@kentaro.kuroishi", posted_at: 2026-04-28, likes: 109, note: "国宝「山鳥毛」公開期間中の来館と安藤刀匠との対話の様子" }
+    - { post_url: "https://www.instagram.com/p/DMbUgWiJnIk/", author: "@okayama.kodomo", posted_at: 2025-07-23, likes: 94, note: "子連れ向けアカウントによる「ふなっしーの刀剣展」会期案内" }
+    - { post_url: "https://www.instagram.com/p/De6OH1Kj0h9/", author: "@k.hayato.mym", posted_at: 2026-10-25, likes: 75, note: "日本刀の展示と工房の玉鋼に触れた来館レポート" }
+    - { post_url: "https://www.instagram.com/p/DbYhbgHzR7a/", author: "@yama_naka.ma_yumi", posted_at: 2026-07-30, likes: 72, note: "家族で訪れた際に臨時休館に当たった夏休みの来館記録" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-01
+  note: "Maps MCP resolve_namesはMEDIUMだったが、search_places（ja/JP/pageSize5）で名称・住所（瀬戸内市長船町長船966）・公式サイトURLが完全一致し同一place_idを確認、cidはplaceUrlから取得。公式サイト（瀬戸内市）に年末年始休館のお知らせと冬季特別展「古備前」（2026-12-05〜2027-02-14、12/28〜1/4休館）の案内があり、閉館ではなく通常の年末年始休館と判断。出典・関連投稿は全件投稿URL直接照会値（いいね・著者・日付はJST換算）"
