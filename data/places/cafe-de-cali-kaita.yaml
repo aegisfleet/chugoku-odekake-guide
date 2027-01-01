@@ -1,0 +1,46 @@
+slug: cafe-de-cali-kaita
+name: café de cali
+kind: shop
+tags: [カフェ, バスクチーズケーキ, スイーツ, テイクアウト]
+area: { prefecture: 広島県, label: 安芸郡海田町・三迫 }
+summary: 海田町の住宅街に潜む、完全予約制のバスクチーズケーキを中心としたテイクアウトカフェ。看板メニューの「チカバスチー」は飲めそうなくらいとろとろで、プレーンやチョコ、ほうじ茶、抹茶など9種類の味が紹介されている。週1回程度の営業で、予約は公式Instagramから。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DhnGLuIT3jU/"
+  author: "@cheemon.gram"
+maps_url: "https://www.google.com/maps/search/?api=1&query=café+de+cali+安芸郡海田町三迫2丁目8-45-16"
+maps_cid: "1722050672280740716"
+maps_place_id: "ChIJq7dGXgB1UDURbCOEbvbz5Rc"
+featured: false
+status: active
+added_at: 2027-01-01
+
+official:
+  instagram: "@cafe_de_cali"
+  instagram_url: "https://www.instagram.com/cafe_de_cali/"
+
+highlights:
+  - 看板メニューはとろとろの「チカバスチー」
+  - バスクチーズケーキは9種類の味
+  - 完全予約制・週1回程度の営業
+  - 住宅街の隠れ家的な西海岸スタイルの店
+
+related_posts:
+  captured_at: 2027-01-01
+  found_count: 14
+  items:
+    - { post_url: "https://www.instagram.com/reel/DWyieC8j02h/", author: "@cafe_de_cali", posted_at: 2026-04-06, likes: 1896, note: "公式アカウントによる店舗外観のお披露目と開店告知のリール" }
+    - { post_url: "https://www.instagram.com/reel/DXB52DpDqnr/", author: "@morika_hiroshima", posted_at: 2026-04-12, likes: 1619, note: "店舗オープンを紹介するリール" }
+    - { post_url: "https://www.instagram.com/p/DXEX-XZmHa-/", author: "@morika_hiroshima", posted_at: 2026-04-13, likes: 1546, note: "店舗オープンを紹介するカルーセル投稿" }
+    - { post_url: "https://www.instagram.com/reel/DXJo-TCk49Z/", author: "@chikuwa_no_chiwawa", posted_at: 2026-04-15, likes: 744, note: "新店舗とチカバスチーを紹介するリール" }
+    - { post_url: "https://www.instagram.com/reel/DhnGLuIT3jU/", author: "@cheemon.gram", posted_at: 2026-12-31, likes: 412, note: "バスクチーズケーキ9種類を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/reel/Df14B2vBx0m/", author: "@cafe_de_cali", posted_at: 2026-11-17, likes: 280, note: "公式アカウントによる店内とメニューの紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DRRVZk1j-GB/", author: "@cafe_de_cali", posted_at: 2025-11-20, likes: 97, note: "公式アカウントによるバスクチーズケーキの投稿" }
+    - { post_url: "https://www.instagram.com/reel/DQMTkphDwdD/", author: "@cafe_de_cali", posted_at: 2025-10-24, likes: 96, note: "公式アカウントによる飲めるバスクチーズケーキの紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DhfbFdGhAB7/", author: "@cafe_de_cali", posted_at: 2026-12-28, likes: 93, note: "公式アカウントによる年末の挨拶投稿" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-01
+  note: "Mapsはresolve_names HIGH、search_placesでも名称と安芸郡海田町三迫2丁目8-45-16の住所が一致しピン採用。公式アカウントの2026年12月28日の投稿と出典投稿で営業継続を確認。関連投稿9件は全件instagram-cli post --url直接照会で著者・いいね数を確認（投稿日は日本時間）。found_countはInstagram検索で確認できた関連投稿の下限。"
