@@ -8,9 +8,9 @@ source:
   platform: instagram
   post_url: "https://www.instagram.com/reel/DctK1uVh7bF/"
   author: "@taka_tabi9"
-maps_url: "https://www.google.com/maps/search/?api=1&query=浦富海岸+鳥取県岩美町"
-maps_cid: "10899833464234306969"
-maps_place_id: "ChIJP1Q8wqeAVTURme2ZMsn8Q5c"
+maps_url: "https://www.google.com/maps/search/?api=1&query=浦富海岸+鳥取県岩美町&query_place_id=ChIJoyGIcwAp_l8RohbI47PVfm0"
+maps_cid: "7889978565797090978"
+maps_place_id: "ChIJoyGIcwAp_l8RohbI47PVfm0"
 featured: false
 status: active
 added_at: 2027-01-02
@@ -44,4 +44,4 @@ _verification:
   map_match: matched
   closed_check: not_closed
   checked_at: 2027-01-02
-  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・名称「浦富海水浴場」・住所（鳥取県岩美郡岩美町浦富）一致。海岸自体に閉鎖なし。遊覧船は冬季運休（大型船3月1日〜11月30日が基本）のためnoticesに明記。出典・関連投稿は全件投稿URL直接照会値（著者・いいね数確認済み、投稿日はJST）"
+  note: "2027-01-02にユーザー提供のGoogle Maps共有リンクで「浦富海岸」自体のplace_id（ChIJoyGIcwAp_l8RohbI47PVfm0）へ修正。当初はsearch_placesが返した「浦富海水浴場」のplace_idを登録していた。海岸自体に閉鎖なし。遊覧船は冬季運休（大型船3月1日〜11月30日が基本）のためnoticesに明記。出典・関連投稿は全件投稿URL直接照会値（著者・いいね数確認済み、投稿日はJST）"
