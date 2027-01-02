@@ -1,0 +1,43 @@
+slug: subaru-coffee-kure-honten
+name: 昴珈琲店 呉本店（SUBARU COFFEE）
+kind: shop
+tags: [カフェ, 珈琲専門店, 自家焙煎, テイクアウト, 呉グルメ, 老舗]
+area: { prefecture: 広島県, label: 呉市中通 }
+summary: 1959年に呉で創業した自家焙煎の珈琲専門店です。店内には種類豊富なコーヒー豆やカップオンの「フレッシュバッグ」が並び、試飲しながら好みの一杯を選べることが来店投稿でよく紹介されています。名物の「海軍さんの珈琲」や、コーヒーゼリー入りのボトルドリンク「生カフェオレジュレ」、手軽なテイクアウトコーヒーも人気で、呉の街歩きの途中に立ち寄る人が多いお店です。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/p/DbQV0qHk0D7/"
+  author: "@otowayabando"
+maps_url: "https://www.google.com/maps/search/?api=1&query=昴珈琲店+呉本店+呉市中通2-5-3"
+maps_cid: "3779808024449212813"
+maps_place_id: "ChIJpajLSzMIUDURjWF3OF-TdDQ"
+featured: false
+status: active
+added_at: 2027-01-02
+
+official:
+  instagram: "@subarucoffee_store"
+  instagram_url: "https://www.instagram.com/subarucoffee_store/"
+  website: "https://www.subarucoffee.co.jp/%E5%91%89%E6%9C%AC%E5%BA%97/"
+  website_label: 公式サイト（呉本店）
+
+highlights: [海軍さんの珈琲, 生カフェオレジュレ, 種類豊富なフレッシュバッグ, 自家焙煎コーヒー豆, 試飲, テイクアウトコーヒー]
+
+notices:
+  - { date: "2027-01-02", text: "年末は2026年12月31日まで営業し、新年は2027年1月4日から営業します（公式Instagramの年末年始・1月営業日の案内による）。" }
+
+related_posts:
+  captured_at: 2027-01-02
+  found_count: 5
+  items:
+    - { post_url: "https://www.instagram.com/p/DbQV0qHk0D7/", author: "@otowayabando", posted_at: 2026-07-26, likes: 488, note: "呉本店を訪れて店内で購入相談をした様子の紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DPyRT56ERlZ/", author: "@mori.629", posted_at: 2025-10-14, note: "呉本店の豆の種類の多さと試飲、生カフェオレジュレの紹介（いいね数は直接照会で取得不可のため省略）" }
+    - { post_url: "https://www.instagram.com/p/DUNpd01kfYE/", author: "@ebisu_gohanto_osake", posted_at: 2026-01-04, note: "呉観光の朝に呉本店でテイクアウトコーヒーと豆を買った来店記録（いいね数は直接照会で取得不可のため省略）" }
+    - { post_url: "https://www.instagram.com/reel/DTZDV1VEgz1/", author: "@misa.cafe_fukuyama", posted_at: 2026-01-12, likes: 43, note: "呉の商店街で見つけた呉本店と生カフェオレジュレミルクの紹介リール" }
+    - { post_url: "https://www.instagram.com/p/DeCP4jkE43Y/", author: "@ibutanman", posted_at: 2026-10-03, likes: 13, note: "呉散策の途中で呉本店に立ち寄り生カフェオレジュレを飲んだ記録" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-02
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・住所（呉市中通2丁目5-3）・公式サイト一致。広Days店（広本町2丁目14-46）の投稿と支店不明・両店併記の公式カレンダー投稿は関連投稿から除外。公式Instagram直近投稿（2027-01-01）で新年1月4日初売りを確認。出典・関連投稿は全件投稿URL直接照会で著者確認、@mori.629と@ebisu_gohanto_osakeはいいね数取得不可のため省略"

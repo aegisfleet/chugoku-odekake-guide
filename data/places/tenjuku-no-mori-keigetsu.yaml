@@ -1,0 +1,44 @@
+slug: tenjuku-no-mori-keigetsu
+name: 天宿の杜 桂月
+kind: stay
+tags: [温泉旅館, 湯の口温泉, 露天風呂付き客室, サウナ, 日帰り入浴, 美祢市]
+area: { prefecture: 山口県, label: 美祢市美東町・湯の口温泉 }
+summary: 美祢市美東町の山あい、飛鳥時代から続くとされる湯の口温泉にある全8室の温泉旅館です。客室はすべて露天風呂または半露天風呂付きで、温泉を楽しみながら星空を眺められる静かな滞在が複数の投稿で紹介されています。大浴場にはセルフロウリュのサウナや水風呂、外気浴スペースもあり、日帰り入浴でも利用できます。食事は日本海・瀬戸内海など山海の幸を使った創作会席が好評で、何もしない時間をゆっくり過ごしたい旅に向いた宿です。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DdGNc6FToCt/"
+  author: "@tabechan.gourmet"
+maps_url: "https://www.google.com/maps/search/?api=1&query=天宿の杜+桂月+美祢市美東町真名1071"
+maps_cid: "16020238110618727566"
+maps_place_id: "ChIJxTLy1o2cRDURjrSayK5RU94"
+featured: false
+status: active
+added_at: 2027-01-02
+
+official:
+  instagram: "@tenjyukunomori.keigetsu"
+  instagram_url: "https://www.instagram.com/tenjyukunomori.keigetsu/"
+  website: "http://tenjukunomori.com/"
+  website_label: 公式サイト
+
+highlights: [全8室の露天・半露天風呂付き客室, 湯の口温泉, セルフロウリュサウナ, 水風呂と外気浴スペース, 山海の幸の創作会席, 星空を眺める露天風呂, 日帰り入浴]
+
+related_posts:
+  captured_at: 2027-01-02
+  found_count: 10
+  items:
+    - { post_url: "https://www.instagram.com/reel/DdGNc6FToCt/", author: "@tabechan.gourmet", posted_at: 2026-09-09, likes: 1056, note: "湯の口温泉の全8室の宿として、客室の露天風呂やサウナ、会席料理を紹介するリール（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DQ5cdSxkuzU/", author: "@masatoshi.umeda", posted_at: 2025-11-10, likes: 674, note: "家族旅行での宿泊記録。広い客室と露天風呂、朝食の満足度を伝える投稿" }
+    - { post_url: "https://www.instagram.com/p/Da2PhYwky49/", author: "@aco.co_m", posted_at: 2026-07-16, likes: 205, note: "半露天風呂付きスイートへの宿泊と、サウナ・水風呂・外気浴、日帰り入浴の紹介" }
+    - { post_url: "https://www.instagram.com/p/DPU0xpbkx64/", author: "@you1.m.0205", posted_at: 2025-10-02, likes: 77, note: "家族でのお盆休み宿泊記録。客室や夕朝食、お夜食の様子を紹介" }
+    - { post_url: "https://www.instagram.com/p/DM7nl2KS7DA/", author: "@itmn_xx", posted_at: 2025-08-04, likes: 32, note: "露天風呂付き客室とコース料理を楽しむ誕生日旅行の記録" }
+    - { post_url: "https://www.instagram.com/p/DZSCIOvE66x/", author: "@shanguzhongfu7757", posted_at: 2026-06-07, likes: 3, note: "家族宿泊の記録。サウナや料理、景色と星空が魅力と紹介" }
+    - { post_url: "https://www.instagram.com/p/Dfuf_XfktWf/", author: "@sauna_miki", posted_at: 2026-11-14, note: "サウナ旅としての訪問記録（いいね数は直接照会で取得不可のため省略）" }
+    - { post_url: "https://www.instagram.com/reel/DbaQVu3BiXo/", author: "@kisumi0315", posted_at: 2026-07-30, note: "半露天風呂付きスイートでの滞在と星空の露天風呂、サウナを紹介するリール（いいね数は直接照会で取得不可のため省略）" }
+    - { post_url: "https://www.instagram.com/p/DSThNw0ksri/", author: "@nwh_n.shige", posted_at: 2025-12-15, note: "家族旅行での宿泊記録。客室と館内の様子を紹介（いいね数は直接照会で取得不可のため省略）" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-02
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・住所（山口県美祢市美東町真名1071）一致。公式Instagramプロフィールでも同住所・公式サイト一致。Mapsの営業時間表示、公式サイトの現行表示、2026年9月・11月の宿泊投稿で稼働確認。出典・関連投稿は全件投稿URL直接照会値（いいね取得不可の3件はlikes省略、他者投稿紹介のリポスト1件は関連一覧から除外）"

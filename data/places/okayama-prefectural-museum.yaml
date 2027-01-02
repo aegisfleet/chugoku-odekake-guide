@@ -1,0 +1,45 @@
+slug: okayama-prefectural-museum
+name: 岡山県立博物館
+kind: activity
+tags: [博物館, 歴史博物館, 古代吉備, 刀剣, 備前焼, 後楽園, 岡山市北区]
+area: { prefecture: 岡山県, label: 岡山市北区・後楽園 }
+summary: 岡山後楽園の正門前に立つ、岡山の歴史と文化を伝える県立の歴史博物館です。古代吉備の考古資料から幕末維新までの岡山の歴史、民俗資料などを展示し、備前刀などの刀剣や備前焼といった岡山ゆかりの文化財もよく紹介されています。テーマ展や特別展が定期的に入れ替わり、学芸員による展示解説も行われるため、後楽園や岡山城とあわせて立ち寄りやすい施設です。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DTzqEumk-X2/"
+  author: "@okayamapref_japan"
+maps_url: "https://www.google.com/maps/search/?api=1&query=岡山県立博物館+岡山市北区後楽園1-5"
+maps_cid: "7023726207867915833"
+maps_place_id: "ChIJfbggSjsGVDUROY6R08VJeWE"
+featured: false
+status: active
+added_at: 2027-01-02
+
+official:
+  website: "https://www.pref.okayama.jp/site/kenhaku/"
+  website_label: 公式サイト
+
+highlights: [古代吉備の考古資料, 幕末維新までの岡山の歴史, 岡山の民俗資料, 備前刀などの刀剣, 備前焼, 入れ替わるテーマ展・特別展, 学芸員による展示解説]
+
+notices:
+  - { date: "2027-01-02", text: "2027年1月4日から8日まで展示替えのため休館します。テーマ展「あこがれの京都～洛中洛外図を中心に～」は1月3日までで、1月9日から特別展「桃山陶」が始まる予定です（岡山県の公式発表とGoogleマップの休館例外表示による）。" }
+
+related_posts:
+  captured_at: 2027-01-02
+  found_count: 10
+  items:
+    - { post_url: "https://www.instagram.com/p/DOixLdMkgH4/", author: "@kibitsujinja", posted_at: 2025-09-13, likes: 281, note: "吉備津神社展で展示された大太刀・秀幸の紹介" }
+    - { post_url: "https://www.instagram.com/reel/DTzqEumk-X2/", author: "@okayamapref_japan", posted_at: 2026-01-22, likes: 270, note: "開館55年記念に岡山を代表する文化財を集めた展覧会の紹介（出典投稿）" }
+    - { post_url: "https://www.instagram.com/p/DR9LHO9Ep9_/", author: "@kibitsujinja", posted_at: 2025-12-07, likes: 209, note: "特別展で展示された全長377.3cmの大太刀・法光の紹介" }
+    - { post_url: "https://www.instagram.com/p/DSdtwwSkrct/", author: "@kibitsujinja", posted_at: 2025-12-20, likes: 147, note: "大太刀・法光の展示最終盤を知らせる投稿" }
+    - { post_url: "https://www.instagram.com/p/DdbtIAtJXkK/", author: "@oota.masataka", posted_at: 2026-09-19, likes: 32, note: "特別展「宇喜多直家と秀家」の開幕と書状・刀剣甲冑などの紹介" }
+    - { post_url: "https://www.instagram.com/p/DEy3Uabpnjb/", author: "@fmokayama", posted_at: 2025-01-14, likes: 12, note: "後楽園正門前の立地とテーマ展「博物館で推し活！」の紹介" }
+    - { post_url: "https://www.instagram.com/p/DZJ3CBRESOU/", author: "@okayamabunka", posted_at: 2026-06-04, likes: 7, note: "テーマ展「奉納された刀と剣」の告知" }
+    - { post_url: "https://www.instagram.com/p/DN7R0qfknEk/", author: "@hiroshi5817", posted_at: 2025-08-29, likes: 7, note: "無料開館日に吉備津神社ゆかりの文書などの特別展を見た記録" }
+    - { post_url: "https://www.instagram.com/p/DZeVlffCexy/", author: "@okayama_bunka", posted_at: 2026-06-12, likes: 2, note: "テーマ展「奉納された刀と剣」と奉納刀剣の見どころ紹介" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-02
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・住所（岡山市北区後楽園1-5）・公式サイト一致。岡山県公式発表（2026-12-17付、1月1日無料開館・テーマ展は1月3日まで）とMapsの1月4〜8日休館例外で稼働確認。公式Instagramは確認できず公式サイトのみ記録。出典・関連投稿は全件投稿URL直接照会値。県立美術館・複数館巡り・後楽園主役の投稿は除外"

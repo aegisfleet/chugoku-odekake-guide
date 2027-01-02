@@ -1,0 +1,47 @@
+slug: uradome-coast-iwami
+name: 浦富海岸
+kind: spot
+tags: [海岸, 絶景, 遊覧船, 遊歩道, 山陰海岸ジオパーク, 岩美ブルー]
+area: { prefecture: 鳥取県, label: 岩美町・浦富海岸 }
+summary: 鳥取砂丘の東、岩美町に広がるリアス式の岩礁海岸です。透明度の高い青い海（岩美ブルー）と、松をいただく小島や洞門・断崖が続き、山陰海岸ジオパークの景観を代表する場所として紹介されています。楽しみ方は大きく2つで、海側からは島めぐり遊覧船で洞門や入江に近づき、陸側からは遊歩道を歩いて展望台や岬から眺めることができます。浦富宮島展望台へは駐車場から遊歩道で数分とされ、階段を降りた先の眺めが人気の投稿で伝えられています。
+source:
+  platform: instagram
+  post_url: "https://www.instagram.com/reel/DctK1uVh7bF/"
+  author: "@taka_tabi9"
+maps_url: "https://www.google.com/maps/search/?api=1&query=浦富海岸+鳥取県岩美町"
+maps_cid: "10899833464234306969"
+maps_place_id: "ChIJP1Q8wqeAVTURme2ZMsn8Q5c"
+featured: false
+status: active
+added_at: 2027-01-02
+
+official:
+  instagram: "@iwami_kanko"
+  instagram_url: "https://www.instagram.com/iwami_kanko/"
+  website: "http://www.iwamikanko.org/"
+  website_label: 岩美町観光協会 公式サイト
+
+highlights: [岩美ブルーの透明な海, 島めぐり遊覧船（大型船・小型船うらどめ号）, 洞門・洞窟と岩礁の景観, 海岸沿いの遊歩道, 浦富宮島展望台, 浦富海水浴場]
+
+notices:
+  - { date: "2027-01-02", text: "島めぐり遊覧船は冬季運休中で、大型船の基本運航期間は3月1日〜11月30日です（小型船は期間が異なります）。冬季は遊歩道や展望台からの眺望が中心になります。運航再開や当日の運航可否は公式案内でご確認ください。" }
+
+related_posts:
+  captured_at: 2027-01-02
+  found_count: 37
+  items:
+    - { post_url: "https://www.instagram.com/reel/DctK1uVh7bF/", author: "@taka_tabi9", posted_at: 2026-08-31, likes: 2548, note: "浦富宮島展望台から眺める透明な海の絶景を紹介するリール（出典投稿、位置タグは浦富海岸）" }
+    - { post_url: "https://www.instagram.com/p/DY6m7A7EYiU/", author: "@insta_tottori", posted_at: 2026-05-29, likes: 526, note: "鳥取県観光連盟公式による、浦富海岸の遊歩道を歩くハイキングの紹介" }
+    - { post_url: "https://www.instagram.com/reel/DXSpvkNEl9_/", author: "@cafebloom530", posted_at: 2026-04-19, likes: 206, note: "浦富海岸の波の音と、崖の上のベンチから海を眺める静かな景色" }
+    - { post_url: "https://www.instagram.com/reel/DbngC6kT6Os/", author: "@uradomeyourun", posted_at: 2026-08-04, likes: 146, note: "遊覧船公式による、透明度の高い浦富海岸の船上映像" }
+    - { post_url: "https://www.instagram.com/reel/DHTeJmLhU_R/", author: "@iwamitchy", posted_at: 2025-03-17, likes: 128, note: "3月中旬の晴れた日の浦富海岸の景色（位置タグは浦富海岸）" }
+    - { post_url: "https://www.instagram.com/p/DJglrzoBW0x/", author: "@uradomeyourun", posted_at: 2025-05-11, likes: 121, note: "遊覧船公式による、小型船うらどめ号の船上から海を眺める様子" }
+    - { post_url: "https://www.instagram.com/p/DRuFsc4k_8n/", author: "@quruquruqu", posted_at: 2025-12-01, likes: 63, note: "シーズン最終日の島めぐり遊覧船に乗船した記録" }
+    - { post_url: "https://www.instagram.com/reel/DNQbXBIJrL3/", author: "@tottorinoto", posted_at: 2025-08-12, likes: 55, note: "島めぐり遊覧船の現地レポート。洞門・洞窟や松の景観を間近に見る様子" }
+    - { post_url: "https://www.instagram.com/p/DeMJS0ij_RK/", author: "@solan1966", posted_at: 2026-10-07, likes: 21, note: "大型船で島や入江を巡る遊覧船の乗船記録" }
+
+_verification:
+  map_match: matched
+  closed_check: not_closed
+  checked_at: 2027-01-02
+  note: "Maps MCP resolve_names HIGH、search_placesで同一place_id・名称「浦富海水浴場」・住所（鳥取県岩美郡岩美町浦富）一致。海岸自体に閉鎖なし。遊覧船は冬季運休（大型船3月1日〜11月30日が基本）のためnoticesに明記。出典・関連投稿は全件投稿URL直接照会値（著者・いいね数確認済み、投稿日はJST）"
