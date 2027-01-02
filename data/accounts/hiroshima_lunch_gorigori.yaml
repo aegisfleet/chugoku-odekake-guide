@@ -10,13 +10,21 @@ genres:
   - カフェ
   - ランチ
 note: "広島のカフェやランチ、新店を中心に紹介する地域グルメアカウント。十日市町の新店など、開店直後のお店の紹介も早い。"
-followers: 22457
-posts: 218
-captured_at: "2026-12-19"
+followers: 22747
+posts: 222
+captured_at: "2027-01-02"
 popular_posts:
-  captured_at: "2026-12-19"
+  captured_at: "2027-01-02"
   items:
+    - post_url: https://www.instagram.com/reel/DgYnjoByXDG/
+      likes: 1093
+      posted_at: "2026-11-30"
+      note: "宮島の老舗旅館敷地内にある和カフェ千景で過ごすひと息時間を紹介するリール"
     - post_url: https://www.instagram.com/reel/DhCnv-JxxGr/
-      likes: 489
-      posted_at: "2026-12-17"
+      likes: 656
+      posted_at: "2026-12-16"
       note: "十日市町に12月オープンしたLULU CAFEを紹介するリール"
+    - post_url: https://www.instagram.com/reel/Dgwr4pbz6RU/
+      likes: 541
+      posted_at: "2026-12-10"
+      note: "広島市西区庚午北の旬食材を使ったランチ「まりも食堂」を紹介するリール"
